@@ -1,0 +1,1154 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2026-11-29",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T05:30:00.000Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief",
+  "dek": "Starlink i Irans krigsførelse, en sårbarhed der rammer 2 milliarder, og COP31's sammenbrud i Antalya",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-iran-starlink-2026-11-29",
+      "eventKey": "iran-starlink-military-use-us-forces-2026-11",
+      "materialFacts": [
+        "WaPo: Iran brugte Starlink til kommando/kontrol og overvågning af angrebsdroner mod amerikanske styrker",
+        "SpaceX fandt selv to uautoriserede anvendelser af Starlink-terminaler kædet til iransk militær aktivitet",
+        "Forsvarsministeriet siger, det ikke kender den rapport, historien bygger på"
+      ],
+      "section": "Geopolitik",
+      "headline": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+      "primarySourceUrl": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+      "subheadline": "SpaceX fandt selv uautoriseret iransk brug af satellitnettet",
+      "body": [
+        "Iran brugte ifølge Washington Post Starlink til at koordinere droneangreb mod amerikanske styrker efter angrebene på Iran i februar. SpaceX fandt selv to uautoriserede anvendelser af terminalerne og kobler dem til iransk militær aktivitet."
+      ],
+      "whyItMatters": "Sagen viser, hvor svært satellitinternet er at kontrollere i en krigszone - selv for ejeren.",
+      "analysis": "Starlink er samtidig iraneres livline mod censur - et dobbelt formål, SpaceX ikke fuldt kan styre.",
+      "counterpoint": "Forsvarsministeriet siger, det ikke kender den rapport, Washington Post bygger historien på.",
+      "topics": [
+        "usa",
+        "iran",
+        "geopolitik",
+        "teknologi",
+        "sikkerhed"
+      ],
+      "entities": [
+        "Iran",
+        "SpaceX",
+        "Elon Musk",
+        "Starlink",
+        "Washington Post",
+        "USA's forsvarsministerium"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 88,
+        "decisionValue": 55,
+        "novelty": 80,
+        "sourceQuality": 78,
+        "personalRelevance": 40,
+        "contrast": 72
+      },
+      "claims": [
+        {
+          "text": "Iran brugte Starlink til kommando/kontrol og overvågning af enmands-angrebsdroner mod amerikanske styrker, ifølge Washington Post",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+            "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Det amerikanske forsvarsministerium siger, det ikke er bekendt med den rapport til forsvarsministeren, som Washington Post bygger historien på",
+          "sourceUrls": [
+            "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+          "publishedAt": "2026-11-28T23:25:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+          "publisher": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
+          "publishedAt": "2026-11-28T20:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-11-29/01-92d63a44.jpg",
+        "credit": "Foto: Getty Images / CNBC",
+        "alt": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+        "sourceUrl": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+        "origin": "article",
+        "fingerprint": "8ec30989e078936e8693099ce068b3db83890c9ce0e83d9b11c81c9ae4ec7c3108d41c9ae5caec3494561e59c44ecbec",
+        "lookedAt": "8ec30989e078936e8693099ce068b3db83890c9ce0e83d9b11c81c9ae4ec7c3108d41c9ae5caec3494561e59c44ecbec",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108247979-1767604279292-gettyimages-2224911086-raa-starlink250719_np4C3.jpeg?v=1779316795&w=1920&h=1080",
+        "focus": {
+          "x": 0.357,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-digit-sqli-2026-11-29",
+      "eventKey": "digit-egov-sql-injection-2bn-users-2026-11",
+      "materialFacts": [
+        "CVE-2026-136706 (CVSS 9,3), SQL-injection i DIGIT's adgangsstyring",
+        "DIGIT dækker over 2 mia. mennesker i Indien og ni andre lande",
+        "eGov India udsendte rettet version 27. november; over 1.000 installationer kører stadig den sårbare udgave",
+        "Ingen bekræftet udnyttelse fundet endnu"
+      ],
+      "section": "Cybersikkerhed",
+      "headline": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
+      "primarySourceUrl": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/",
+      "subheadline": "Kritisk sårbarhed i indisk DIGIT-platform bruges i ti lande",
+      "body": [
+        "En uautentificeret SQL-injection (CVE-2026-136706, CVSS 9,3) i DIGIT's adgangsstyring kan lade angribere læse, ændre eller slette data i systemer, der dækker over 2 mia. mennesker. eGov India har rettet fejlen, men over 1.000 installationer kører stadig den sårbare udgave."
+      ],
+      "whyItMatters": "Et enkelt hul i et digitalt offentligt gode kan ramme borgerregistre i ti lande på én gang.",
+      "analysis": "Ingen udnyttelse er bekræftet endnu, men den lange rettelsestid viser, hvor sårbar delt infrastruktur er.",
+      "topics": [
+        "cybersikkerhed",
+        "teknologi",
+        "udvikling"
+      ],
+      "entities": [
+        "DIGIT",
+        "eGov India",
+        "CERT-In",
+        "Indien",
+        "Nigeria",
+        "Indonesien",
+        "Sri Lanka"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 40,
+        "novelty": 75,
+        "sourceQuality": 70,
+        "personalRelevance": 15,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "CVE-2026-136706 (CVSS 9.3) er en uautentificeret SQL-injection i DIGIT-platformens bruger- og adgangsstyringskomponent",
+          "sourceUrls": [
+            "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/",
+            "https://mallory.ai/stories/01a21ac0-6846-7505-9386-d22f2274906c"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "DIGIT bruges af alle indiske stater/territorier og 20.000+ lokale myndigheder samt ni andre lande, samlet over 2 mia. mennesker",
+          "sourceUrls": [
+            "https://mallory.ai/stories/01a21ac0-6846-7505-9386-d22f2274906c"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Free e-government platform that serves two billion people in ten countries has critical SQL injection bug",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/",
+          "publishedAt": "2026-11-27T10:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Critical SQL Injection Vulnerability in DIGIT E-Government Platform",
+          "publisher": "Mallory.ai",
+          "url": "https://mallory.ai/stories/01a21ac0-6846-7505-9386-d22f2274906c",
+          "publishedAt": "2026-11-27T12:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://mallory-core-public-images.s3.us-east-2.amazonaws.com/critical-sql-injection-flaw-in-digit-e-government-platform-prompts-urgent-patching.png",
+          "fingerprint": "049af93a2a2e3310199a783a2a4eb31018a978796b4ed33029a9585d594fd373297cdcd9d8db9b716cdc9eb8d9999b99",
+          "reason": "chart-or-text-card"
+        }
+      ]
+    },
+    {
+      "id": "story-georgia-rally-2026-11-29",
+      "eventKey": "georgia-tbilisi-pro-eu-rally-anniversary-2026-11",
+      "materialFacts": [
+        "Titusinder demonstrerede i Tbilisi på 2-årsdagen for regeringens pause af EU-forhandlinger",
+        "Fem oppositionspartier, regeringen søger forbudt, stod bag opråbet",
+        "Krav: nyvalg, løsladelse af politiske fanger, ophævelse af love",
+        "Bruxelles kalder Georgien 'kandidat kun i navnet'"
+      ],
+      "section": "Demokrati",
+      "headline": "Tens of thousands rally in Tbilisi as Georgia's EU path stalls",
+      "primarySourceUrl": "https://www.arabnews.pk/world/tens-of-thousands-rally-in-georgia-for-eu-3008376",
+      "subheadline": "Titusinder markerede 2-årsdagen for regeringens pause af EU-forhandlinger",
+      "body": [
+        "Fem oppositionspartier, som regeringen søger forbudt ved forfatningsdomstolen, stod bag opråbet i Tbilisi. Demonstranterne krævede nyvalg, løsladelse af politiske fanger og ophævelse af love, de kalder undertrykkende. Bruxelles har denne måned kaldt Georgien 'kandidat kun i navnet'."
+      ],
+      "whyItMatters": "Protesten viser, at et EU-kandidatland kan miste sit folkelige mandat uden at miste sin formelle status.",
+      "analysis": "At demonstrationerne fortsætter to år efter regeringens kursskifte, taler mod en hurtig politisk løsning.",
+      "topics": [
+        "demokrati",
+        "eu",
+        "geopolitik"
+      ],
+      "entities": [
+        "Georgien",
+        "Tbilisi",
+        "EU",
+        "Irakli Kobakhidze"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 20,
+        "novelty": 55,
+        "sourceQuality": 62,
+        "personalRelevance": 10,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Titusinder demonstrerede i Tbilisi på 2-års-dagen for regeringens pause af EU-forhandlinger, med krav om nyvalg og løsladelse af politiske fanger",
+          "sourceUrls": [
+            "https://www.arabnews.pk/world/tens-of-thousands-rally-in-georgia-for-eu-3008376",
+            "https://www.newsminimalist.com/articles/tens-of-thousands-rally-in-tbilisi-as-georgias-eu-path-stalls-59e26731"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tens of thousands rally in Tbilisi as Georgia's EU path stalls",
+          "publisher": "Arab News",
+          "url": "https://www.arabnews.pk/world/tens-of-thousands-rally-in-georgia-for-eu-3008376",
+          "publishedAt": "2026-11-29T06:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Tens of thousands rally in Tbilisi as Georgia's EU path stalls",
+          "publisher": "Newsminimalist",
+          "url": "https://www.newsminimalist.com/articles/tens-of-thousands-rally-in-tbilisi-as-georgias-eu-path-stalls-59e26731",
+          "publishedAt": "2026-11-29T05:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-11-29/03-e1856300.jpg",
+        "credit": "Kilde: Arab News",
+        "alt": "Tens of thousands rally in Tbilisi as Georgia's EU path stalls",
+        "sourceUrl": "https://www.arabnews.pk/world/tens-of-thousands-rally-in-georgia-for-eu-3008376",
+        "origin": "article",
+        "fingerprint": "a193c95935240c6d11929c1525264c2d329b9cb42466464c3b8a9cb46662c24e291e1a22e24a4bda0d1a3a6b43dbcb89",
+        "lookedAt": "a193c95935240c6d11929c1525264c2d329b9cb42466464c3b8a9cb46662c24e291e1a22e24a4bda0d1a3a6b43dbcb89",
+        "originalUrl": "https://assets.maestronewsroom.com/media/system/proxies/9e9dc215-6b6c-426f-854f-bfe32c6c494f.webp",
+        "focus": {
+          "x": 0.657,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-google-mcp-2026-11-29",
+      "eventKey": "google-workspace-mcp-mandate-2026-11",
+      "materialFacts": [
+        "Fra 1. februar 2027 skal eksterne AI-agenter bruge Googles MCP-servere, ikke REST-API'er, til Gmail/Drev/Kalender",
+        "Nye krav: agent-identiteter, menneskelig godkendelse af følsomme handlinger, screening mod prompt injection",
+        "Betalt brug over gratis-grænse fra 1. april 2027"
+      ],
+      "section": "AI og infrastruktur",
+      "headline": "Google Mandates MCP For Workspace AI Agents From February 2027",
+      "primarySourceUrl": "https://dataconomy.com/2026/11/25/google-mandates-mcp-for-workspace-ai-agents-from-february/",
+      "subheadline": "Fra februar skal AI-agenter nå Gmail og Drev via MCP",
+      "body": [
+        "Eksterne AI-agenter skal fra 1. februar 2027 bruge Googles hostede MCP-servere i stedet for REST-API'er for at nå Gmail, Drev og Kalender. Google indfører samtidig agent-identiteter og krav om menneskelig godkendelse af følsomme handlinger."
+      ],
+      "whyItMatters": "Ændringen flytter kontrollen med, hvordan AI-agenter arbejder i virksomhedsdata, til Google selv.",
+      "analysis": "For udviklere, der bygger agenter på Workspace, betyder det en reel ombygning inden februar.",
+      "topics": [
+        "ai",
+        "teknologi",
+        "usa",
+        "industripolitik"
+      ],
+      "entities": [
+        "Google",
+        "Google Workspace",
+        "MCP",
+        "Cloud Agent Gateway"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 65,
+        "novelty": 60,
+        "sourceQuality": 58,
+        "personalRelevance": 55,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Fra 1. februar 2027 skal eksterne AI-agenter bruge Googles hostede Workspace MCP-servere i stedet for REST-API'er til Gmail, Drev og Kalender",
+          "sourceUrls": [
+            "https://dataconomy.com/2026/11/25/google-mandates-mcp-for-workspace-ai-agents-from-february/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Google Mandates MCP For Workspace AI Agents From February 2027",
+          "publisher": "Dataconomy",
+          "url": "https://dataconomy.com/2026/11/25/google-mandates-mcp-for-workspace-ai-agents-from-february/",
+          "publishedAt": "2026-11-25T09:00:00.000Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-embo-robotics-2026-11-29",
+      "eventKey": "embo-robotics-seed-funding-world-models-2026-11",
+      "materialFacts": [
+        "Embo rejste 110 mio. dollar i seed ledt af a16z, med Khosla, DST Global og Nvidia som medinvestorer",
+        "Bygger verdensmodeller for robotter trænet på internetvideo og simulering",
+        "CEO Danijar Hafner stod bag Dreamer-modellerne hos Google DeepMind; CTO Wilson Yan skabte VideoGPT"
+      ],
+      "section": "Venturekapital",
+      "headline": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+      "primarySourceUrl": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+      "subheadline": "a16z og Nvidia støtter en robot-hjerne bygget på internetvideo",
+      "body": [
+        "Embo kom ud af stealth med en seed-runde på 110 millioner dollar ledt af Andreessen Horowitz, med Khosla Ventures, DST Global og Nvidia som medinvestorer. Selskabet bygger verdensmodeller, der lærer robotter fra internetvideo og simulering."
+      ],
+      "whyItMatters": "Verdensmodeller ses af flere investorer som den afgørende flaskehals for robotteknologi.",
+      "analysis": "Den store kapital fra dag ét viser, hvor meget robotkapløbet nu ligner AI-kapløbet om sprogmodeller.",
+      "topics": [
+        "ai",
+        "robotteknologi",
+        "venturekapital",
+        "usa"
+      ],
+      "entities": [
+        "Embo",
+        "Andreessen Horowitz",
+        "Danijar Hafner",
+        "Wilson Yan",
+        "Khosla Ventures",
+        "DST Global",
+        "Nvidia"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 48,
+        "decisionValue": 60,
+        "novelty": 70,
+        "sourceQuality": 58,
+        "personalRelevance": 70,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Embo rejste 110 mio. dollar i seed ledt af a16z, med Khosla Ventures, DST Global og Nvidia som medinvestorer",
+          "sourceUrls": [
+            "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+          "publishedAt": "2026-11-23T10:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-11-29/05-e096e6a5.jpg",
+        "credit": "Kilde: Robot24",
+        "alt": "Embos humanoide robot med blottede elektroniske komponenter og ledninger, ophængt i en rigg",
+        "sourceUrl": "https://robot24.com/embo-raises-usd110-million-to-develop-ai-models-for-humanoid-robots",
+        "origin": "coverage",
+        "fingerprint": "36594d0c160c24643b5c4c0c164e1c463adadc0eb68e4e56ba9e9e0ea3960e56599c9c0e2f330f5f1d1d5d2f2f71164f",
+        "lookedAt": "36594d0c160c24643b5c4c0c164e1c463adadc0eb68e4e56ba9e9e0ea3960e56599c9c0e2f330f5f1d1d5d2f2f71164f",
+        "originalUrl": "https://cdn.sanity.io/images/h746i9zm/production/151e1fbf709fa942622219a417fd874ca3be3f26-3840x2160.jpg?w=3840&h=2160&fit=crop&auto=format&q=75",
+        "focus": {
+          "x": 0.209,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-gpt6-protein-2026-11-29",
+      "eventKey": "openai-gpt6-protein-design-2026-11",
+      "materialFacts": [
+        "OpenAI: GPT-6 designer proteiner med ræsonnement og kode, uden specialiserede bio-værktøjer",
+        "43,7 pct. succes på motiv-scaffolding mod 27,8 pct. for RFdiffusion",
+        "10,9 pct. af 322 testede minibindere viste bindingsevidens i laboratorietest med Onava",
+        "Ingen uafhængig ekstern validering"
+      ],
+      "section": "AI og videnskab",
+      "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "primarySourceUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "subheadline": "OpenAI siger, modellen designer proteiner uden bio-værktøjer",
+      "body": [
+        "OpenAI siger, GPT-6 kan designe proteinstrukturer alene med ræsonnement og kode. På motiv-scaffolding opnåede modellen 43,7 pct. succes mod 27,8 pct. for RFdiffusion. I test med partneren Onava viste 10,9 pct. af 322 minibindere bindingsevidens."
+      ],
+      "whyItMatters": "Hvis AI matcher specialiserede bio-værktøjer, ændrer det, hvem der kan forske i protein.",
+      "analysis": "Tallene er fra OpenAI selv og peger på et skifte i, hvor proteinforskning kan foregå.",
+      "counterpoint": "OpenAI erkender selv, at binding ikke beviser nytte, og ingen uafhængig part har efterprøvet tallene.",
+      "topics": [
+        "ai",
+        "biotek",
+        "videnskab",
+        "usa"
+      ],
+      "entities": [
+        "OpenAI",
+        "GPT-6",
+        "Onava"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 45,
+        "novelty": 68,
+        "sourceQuality": 60,
+        "personalRelevance": 55,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "OpenAI siger GPT-6 kan designe proteinstrukturer og -sekvenser alene med ræsonnement og kode; på motiv-scaffolding 43,7 pct. succes mod 27,8 pct. for RFdiffusion",
+          "sourceUrls": [
+            "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "I laboratorietest med Onava viste 10,9 pct. af 322 testede minibindere mod 5 proteinmål bindingsevidens",
+          "sourceUrls": [
+            "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "publishedAt": "2026-11-24T18:00:00.000Z",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "story-qant-photonic-2026-11-29",
+      "eventKey": "qant-photonic-ai-chip-ionos-2026-11",
+      "materialFacts": [
+        "Q.ANT har rullet fotoniske NPU-kort ud til IONOS' datacentre i et pilotprojekt",
+        "Chippen bygger på tyndfilm-lithiumniobat, fremstillet med 90nm-teknologi",
+        "CEO: reel besparelse er 4-5x i simulering, ikke de markedsførte 30x, og endnu ikke vist på rigtig hardware"
+      ],
+      "section": "Deeptech",
+      "headline": "Q.ANT's Photonic Chips Use Waves of Light to Run AI Models",
+      "primarySourceUrl": "https://mezha.net/eng/news/mezha-383eceae28d7376133a5aa6a_q-ant-s_photonic_chips/",
+      "subheadline": "Tysk fotonisk chip er i pilottest i et europæisk datacenter",
+      "body": [
+        "Det tyske firma Q.ANT har rullet fotoniske processorkort ud til IONOS' datacentre i et pilotprojekt. Chippen bruger lys i stedet for elektroner og kan fremstilles med 90-nanometer-teknologi fra 2000'erne."
+      ],
+      "whyItMatters": "Energiforbruget til AI-beregning er et selvstændigt flaskehalsproblem for datacentre i Europa.",
+      "analysis": "At en etableret producent vælger lys frem for elektroner, viser, hvor langt jagten på energieffektivitet går.",
+      "counterpoint": "CEO Förtsch siger selv, besparelsen reelt er 4-5 gange, ikke de markedsførte 30, og ikke vist på rigtig hardware endnu.",
+      "topics": [
+        "teknologi",
+        "ai",
+        "eu",
+        "quantum"
+      ],
+      "entities": [
+        "Q.ANT",
+        "IONOS",
+        "Michael Förtsch"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 50,
+        "novelty": 72,
+        "sourceQuality": 55,
+        "personalRelevance": 60,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Q.ANT har rullet fotoniske NPU-kort ud til IONOS' datacentre i et pilotprojekt; chippen bygger på tyndfilm-lithiumniobat og kan fremstilles med 90nm-teknologi",
+          "sourceUrls": [
+            "https://mezha.net/eng/news/mezha-383eceae28d7376133a5aa6a_q-ant-s_photonic_chips/",
+            "https://dailyai.report/story/64b046d3-f597-4e8b-be78-39d2f870e05c"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "CEO Michael Förtsch siger til Wired, at den målte energibesparelse er 4-5x i simulering og endnu ikke vist på rigtig hardware, mod et markedsført 30x-krav",
+          "sourceUrls": [
+            "https://mezha.net/eng/news/mezha-383eceae28d7376133a5aa6a_q-ant-s_photonic_chips/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Q.ANT's Photonic Chips Use Waves of Light to Run AI Models",
+          "publisher": "Mezha.net",
+          "url": "https://mezha.net/eng/news/mezha-383eceae28d7376133a5aa6a_q-ant-s_photonic_chips/",
+          "publishedAt": "2026-11-27T08:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Q.ANT deploys photonic AI chips at IONOS data centers",
+          "publisher": "DailyAI",
+          "url": "https://dailyai.report/story/64b046d3-f597-4e8b-be78-39d2f870e05c",
+          "publishedAt": "2026-11-27T09:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-11-29/07-a03e2650.jpg",
+        "credit": "Kilde: Q.ANT",
+        "alt": "Q.ANTs fotoniske computerhardware installeret i et serverrack hos et IONOS-datacenter",
+        "sourceUrl": "https://qant.com/",
+        "origin": "source",
+        "fingerprint": "8b8f8acfc96f9fdecbcf8dadcd4f0f9fcf4d0da5c5c96f9f4d4e4d6484cd4f3f4c4d4c6646cccd6fcdccccc7c24c04cd",
+        "lookedAt": "8b8f8acfc96f9fdecbcf8dadcd4f0f9fcf4d0da5c5c96f9f4d4e4d6484cd4f3f4c4d4c6646cccd6fcdccccc7c24c04cd",
+        "originalUrl": "https://qant.com/assets/news/q-ant-and-ionos-launch-photonic-computing-pilot-600.webp",
+        "focus": {
+          "x": 0.1,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://dailyai.report/api/og/card?headline=Q.ANT%20deploys%20photonic%20AI%20chips%20at%20IONOS%20data%20centers&tag=hardware&tagLabel=Hardware&source=Wired%20AI",
+          "fingerprint": "0820c199b8421080002089b9b4089000404188b8318800000051087c3080100000400c7cb20000008a516dbe71488000",
+          "reason": "chart-or-text-card"
+        },
+        {
+          "url": "https://media.wired.com/photos/6b073e1d34813a006d725bef/191:100/w_1280,c_limit/QANT-CEO-QandA-Business.jpg",
+          "reason": "chart-or-text-card"
+        }
+      ]
+    },
+    {
+      "id": "story-wlfi-crash-2026-11-29",
+      "eventKey": "world-liberty-financial-wlfi-crash-2026-11",
+      "materialFacts": [
+        "WLFI-tokenet faldt ca. 50 pct. til en rekordlav kurs, efter Binance afviklede futures-positioner automatisk",
+        "World Liberty solgte selv ca. 20 mio. dollar ether med forlis for at understøtte et lån sikret af WLFI",
+        "Tabet udvider et fald på over 90 pct. siden handelsstart i september 2025"
+      ],
+      "section": "Krypto og politik",
+      "headline": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "primarySourceUrl": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "subheadline": "Tokenet faldt 50 pct., da Binance lukkede futures automatisk",
+      "body": [
+        "World Liberty Financial siger, Binance automatisk afviklede futures-positioner i selskabets eget WLFI-token. Selskabet solgte samtidig egen ether for ca. 20 mio. dollar med forlis for at redde et lån sikret af WLFI. Faldet udvider et tab på over 90 pct. siden 2025."
+      ],
+      "whyItMatters": "Sagen rammer et projekt tæt på Trump-familien, mens en retssag anklager det for korrupt profit.",
+      "analysis": "At selskabet selv må sælge aktiver for at redde et lån i egen token, er et dårligt likviditetstegn.",
+      "topics": [
+        "usa",
+        "krypto",
+        "politik"
+      ],
+      "entities": [
+        "World Liberty Financial",
+        "Donald Trump",
+        "Binance",
+        "WLFI"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 35,
+        "novelty": 65,
+        "sourceQuality": 55,
+        "personalRelevance": 30,
+        "contrast": 65
+      },
+      "claims": [
+        {
+          "text": "WLFI-tokenet faldt ca. 50 pct. til ca. 0,018 dollar; tabet er over 90 pct. siden handelsstart i september 2025",
+          "sourceUrls": [
+            "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "World Liberty Financial siger, Binance automatisk afviklede futures-positioner i WLFI; selskabet solgte selv ca. 20 mio. dollar ether med forlis",
+          "sourceUrls": [
+            "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+            "https://finance.yahoo.com/markets/crypto/articles/trump-backed-world-liberty-crypto-185535795.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+          "publisher": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+          "publishedAt": "2026-11-28T14:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Trump-backed World Liberty crypto token plunges 50% amid Binance scrutiny",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/trump-backed-world-liberty-crypto-185535795.html",
+          "publishedAt": "2026-11-28T13:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-11-29/08-464081c3.jpg",
+        "credit": "Foto: Getty Images / The Block",
+        "alt": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+        "sourceUrl": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+        "origin": "article",
+        "fingerprint": "a1abb12cacc8cdaaa9a3a0ac6cc9cdccad236c2c6c49cd8e69736c6c6cc98c8c69f36c4e46c8989eb0676ccfc6cc181e",
+        "lookedAt": "a1abb12cacc8cdaaa9a3a0ac6cc9cdccad236c2c6c49cd8e69736c6c6cc98c8c69f36c4e46c8989eb0676ccfc6cc181e",
+        "originalUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2229940199.jpg",
+        "focus": {
+          "x": 0.343,
+          "y": 0.596
+        }
+      }
+    },
+    {
+      "id": "story-novo-nordisk-2026-11-29",
+      "eventKey": "novo-nordisk-victoza-withdrawal-outlook-2026-11",
+      "materialFacts": [
+        "Victoza trækkes tilbage globalt pga. skiftende efterspørgsel og generiske alternativer",
+        "Tredje opjustering af 2026-guidance i år, nu -2 til +2 pct. resultatvækst",
+        "Wegovy-pillen lanceres i Sverige 24. december uden tilskud"
+      ],
+      "section": "Dansk erhverv",
+      "headline": "Novo Nordisk Just Raised Its Outlook for the Third Time This Year. Is the Comeback Real?",
+      "primarySourceUrl": "https://www.fool.com/investing/2026/11/28/novo-nordisk-just-raised-its-outlook-for-the-third-time-this-year-is-the-comeback-real/",
+      "subheadline": "Victoza trækkes tilbage, mens selskabet opjusterer igen",
+      "body": [
+        "Novo Nordisk har trukket Victoza tilbage globalt pga. skiftende efterspørgsel og generiske alternativer. Selskabet har hævet 2026-guidance for tredje gang i år til -2 til +2 pct. resultatvækst. Wegovy-pillen lanceres i Sverige 24. december uden tilskud."
+      ],
+      "whyItMatters": "Tredje opjustering på et år tyder på, at selskabets comeback efter en svær periode er reelt.",
+      "analysis": "At Sverige-lanceringen sker uden tilskud, bliver en direkte test af, om patienter selv vil betale.",
+      "topics": [
+        "danmark",
+        "erhverv",
+        "sundhed"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "Victoza",
+        "Wegovy"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 42,
+        "decisionValue": 40,
+        "novelty": 50,
+        "sourceQuality": 55,
+        "personalRelevance": 40,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Novo Nordisk har trukket Victoza tilbage globalt og har hævet sin 2026-guidance for tredje gang i år til -2 til +2 pct. resultatvækst",
+          "sourceUrls": [
+            "https://www.fool.com/investing/2026/11/28/novo-nordisk-just-raised-its-outlook-for-the-third-time-this-year-is-the-comeback-real/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Novo Nordisk Just Raised Its Outlook for the Third Time This Year. Is the Comeback Real?",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/11/28/novo-nordisk-just-raised-its-outlook-for-the-third-time-this-year-is-the-comeback-real/",
+          "publishedAt": "2026-11-28T12:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-11-29/09-7a92ad53.jpg",
+        "credit": "Foto: Reuters / CNBC",
+        "alt": "Novo Nordisk-repræsentant taler foran selskabets logo ved et strategimøde",
+        "sourceUrl": "https://www.cnbc.com/2026/11/04/novo-q3-earnings-wegovy-sales.html",
+        "origin": "coverage",
+        "fingerprint": "875c6d5240e11fe7badcedb258e10defbaccaaa3ace009efb1ae6aa3ace000e8ac4f69432ce00228adcdd1432fe4c000",
+        "lookedAt": "875c6d5240e11fe7badcedb258e10defbaccaaa3ace009efb1ae6aa3ace000e8ac4f69432ce00228adcdd1432fe4c000",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108363060-17894839612026-09-15t144408z_337262591_rc2qjnastcrh_rtrmadp_0_novo-nordisk-strategy-townhall.jpeg?v=1789490308&w=1920&h=1080",
+        "focus": {
+          "x": 0.773,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F796cc6ad8f50e4d8b4e011663a8a303a01020166-2000x1333.jpg&w=1200&op=resize",
+          "fingerprint": "c6e7c6c6e4f4ec35c7e7c7cee4f6e435e3a787cbe6f6a6a4e38783cbc6e2b724474747cdc667756645450794c7e7f737",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "id": "story-cop31-collapse-2026-11-29",
+      "eventKey": "cop31-antalya-collapse-no-deal-2026-11",
+      "materialFacts": [
+        "COP31 i Antalya endte uden aftale efter to uger plus to overtidsdage",
+        "Sammenbrud over sprog om fossile brændstoffer; EU afviste et slutforslag uden det",
+        "Første sammenbrud siden København 2009",
+        "Danmark og Australien annoncerede et separat klima- og energipartnerskab"
+      ],
+      "section": "Klima",
+      "headline": "COP31 talks fail to reach an agreement on fossil fuel language",
+      "primarySourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+      "subheadline": "Første sammenbrud i FN's klimatopmøder siden 2009",
+      "body": [
+        "To uger plus to overtidsdage i Antalya endte uden aftale, da EU afviste et slutforslag uden sprog om fossile brændstoffer. Saudi-Arabien og Rusland modsatte sig formuleringer om omstilling fra kul, olie og gas. Danmark og Australien lancerede separat et klimapartnerskab."
+      ],
+      "whyItMatters": "Et sammenbrud uden fælles sprog om fossile brændstoffer svækker grundlaget for fremtidige forhandlinger.",
+      "analysis": "At sidepartnerskaber rykker frem, mens hovedsporet bryder sammen, viser, hvor klimadiplomatiet reelt flytter sig til.",
+      "topics": [
+        "klima",
+        "geopolitik",
+        "eu",
+        "danmark"
+      ],
+      "entities": [
+        "COP31",
+        "FN",
+        "Antonio Guterres",
+        "EU",
+        "Saudi-Arabien",
+        "Rusland",
+        "Danmark",
+        "Australien"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 20,
+        "novelty": 60,
+        "sourceQuality": 70,
+        "personalRelevance": 20,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "COP31 i Antalya sluttede uden en samlet klimaaftale efter sammenbrud over sproget om fossile brændstoffer - det første sammenbrud siden København 2009",
+          "sourceUrls": [
+            "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+            "https://news.un.org/en/story/2026/11/1168855"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Danmark og Australien annoncerede et separat klima- og energipartnerskab om havvind, batterier og vedvarende hydrogen",
+          "sourceUrls": [
+            "https://news.un.org/en/story/2026/11/1168855"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "COP31 talks fail to reach an agreement on fossil fuel language",
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+          "publishedAt": "2026-11-28T18:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "COP31 ends without climate pact as UN chief warns there is 'no ambiguity in the science'",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168855",
+          "publishedAt": "2026-11-28T16:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-11-29/10-f8bd5973.jpg",
+        "credit": "Kilde: NPR",
+        "alt": "COP31 talks fail to reach an agreement on fossil fuel language",
+        "sourceUrl": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+        "origin": "article",
+        "fingerprint": "3fdfcdcbcccccc8c7fd5cdd9ccce8e8e9f9695dddc8e8e8e959695dc9e9e8e8e2a9a95949e9f070f2b3635b59d1b171f",
+        "lookedAt": "3fdfcdcbcccccc8c7fd5cdd9ccce8e8e9f9695dddc8e8e8e959695dc9e9e8e8e2a9a95949e9f070f2b3635b59d1b171f",
+        "originalUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4007x2254+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fc7%2Fc29cb7ef4ed28f536dbb8f2a223f%2Fap26324395910618.jpg",
+        "focus": {
+          "x": 0.802,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "headline": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "text": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "url": "https://www.shango.media/bbc-dwp-confirms-cyber-attack-forced-it-to-take-pension-and-benefits-systems-offline-12096506",
+      "publisher": "BBC",
+      "section": "Cybersikkerhed",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "Det britiske arbejds- og pensionsministerium bekræfter et uautoriseret adgangsforsøg; flere tjenester er offline, ingen tegn på datakompromittering.",
+      "topics": [
+        "cybersikkerhed",
+        "uk"
+      ]
+    },
+    {
+      "headline": "Allstate suffers multiday tech outage ahead of Thanksgiving",
+      "text": "Allstate suffers multiday tech outage ahead of Thanksgiving",
+      "url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
+      "publisher": "TechCrunch",
+      "section": "Erhverv",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "summary": "Forsikringsgiganten har i flere dage haft nedbrud, der har forhindret kunder i at anmelde skader og bestille vejhjælp.",
+      "topics": [
+        "erhverv",
+        "usa"
+      ]
+    },
+    {
+      "headline": "Rockstar workers vote overwhelmingly against union recognition",
+      "text": "Rockstar workers vote overwhelmingly against union recognition",
+      "url": "https://www.pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition/",
+      "publisher": "PC Gamer",
+      "section": "Erhverv",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "summary": "75 pct. af Rockstars britiske ansatte stemte nej til fagforeningsanerkendelse under lanceringen af GTA VI.",
+      "topics": [
+        "erhverv",
+        "teknologi"
+      ]
+    },
+    {
+      "headline": "Trustly Raises $60 Million For AI-Driven Financial Intel",
+      "text": "Trustly Raises $60 Million For AI-Driven Financial Intel",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/trustly-raises-60-million-for-ai-driven-financial-intel/",
+      "publisher": "PYMNTS",
+      "section": "Venturekapital",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "summary": "Nordic Capital og BlackRock-forvaltede fonde støtter en kapitaltilførsel til svensk betalingsselskab, der skal bygge AI-produkter på betalingsdata.",
+      "topics": [
+        "venturekapital",
+        "ai"
+      ]
+    },
+    {
+      "headline": "Belarus to Restrict Spotify Access From 1 December Over VAT Debt",
+      "text": "Belarus to Restrict Spotify Access From 1 December Over VAT Debt",
+      "url": "https://en.lb.ua/news/2026/11/28/51908_belarus_restrict_spotify_access.html",
+      "publisher": "LB.ua",
+      "section": "Teknologi",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "Belarus blokerer Spotify fra 1. december pga. ubetalt moms; abonnenter opfordres til at søge refusion.",
+      "topics": [
+        "teknologi",
+        "geopolitik"
+      ]
+    },
+    {
+      "headline": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+      "text": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+      "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+      "publisher": "France 24",
+      "section": "Geopolitik",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "Netanyahu foreslår en rotationsaftale, hvor rivalen Eisenkot bliver statsminister først; Eisenkot inviterer til hastesamtaler.",
+      "topics": [
+        "geopolitik"
+      ]
+    },
+    {
+      "headline": "Lithuanian president says hybrid war understates Russia's actions",
+      "text": "Lithuanian president says hybrid war understates Russia's actions",
+      "url": "https://www.dailynorthern.com/40840/lithuanian-president-says-hybrid-war-understates-russias-actions/",
+      "publisher": "Daily Northern",
+      "section": "Geopolitik",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "Litauens præsident Nauseda råder Danmark til straks at identificere og styrke sine svagheder mod russisk pres.",
+      "topics": [
+        "geopolitik",
+        "danmark"
+      ]
+    },
+    {
+      "headline": "Microsoft puts OpenAI's GPT-6.2 Sol in Copilot worldwide as MAI models push in",
+      "text": "Microsoft puts OpenAI's GPT-6.2 Sol in Copilot worldwide as MAI models push in",
+      "url": "https://startupfortune.com/microsoft-puts-openais-gpt-62-sol-in-copilot-worldwide-as-mai-models-push-in/",
+      "publisher": "Startup Fortune",
+      "section": "AI",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "summary": "Microsoft ruller GPT-6.2 Sol ud globalt i Copilot som standardmodel; det dyrere Astra forbeholdes avancerede opgaver.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ]
+    },
+    {
+      "headline": "Trusselsbilledet skærper krav til CPR-systemet",
+      "text": "Trusselsbilledet skærper krav til CPR-systemet",
+      "url": "https://fudm.dk/aktuelt/pressemeddelelser",
+      "publisher": "Forsknings- og Uddannelsesministeriet",
+      "section": "Danmark",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "summary": "Ministeriet skærper kravene til CPR-systemets sikkerhed efter et skærpet trusselsbillede.",
+      "topics": [
+        "danmark",
+        "cybersikkerhed"
+      ]
+    },
+    {
+      "headline": "Over halvdelen af danske unge er blevet tilbudt stoffer: Her er de mest udbredte",
+      "text": "Over halvdelen af danske unge er blevet tilbudt stoffer: Her er de mest udbredte",
+      "url": "https://www.dr.dk/nyheder/indland/over-halvdelen-af-danske-unge-er-blevet-tilbudt-stoffer-her-er-de-mest-udbredte",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "summary": "Ny Rockwool-rapport: over halvdelen af 15-25-årige er blevet tilbudt stoffer, oftest hash, kokain og ADHD-medicinen Ritalin - mest i det fysiske rum.",
+      "topics": [
+        "danmark"
+      ]
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "forklaringens-pris",
+    "title": "Forklaringens pris",
+    "thesis": "En simpel forklaring vinder ofte over en sand, fordi simplicitet er let at dømme, og sandhed ikke er.",
+    "horizon": "Ved næste forhåndsregistrerede forsøg om simplicitet og prædiktion",
+    "body": [
+      "Occams ragekniv er en tommelfingerregel for gætning, ikke et bevis for verdens indretning."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis et forhåndsregistreret forsøg finder, at dommere, der vurderer konkurrerende hypoteser alene på simplicitet, rammer lige så godt som dem, der vurderer efter faktisk prædiktiv succes over tid; det ville vise, at simplicitet er en god nok stedfortræder for sandhed, og ikke blot en bekvem proxy.",
+    "topics": [
+      "videnskabsfilosofi",
+      "epistemologi"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-tivoli-gregory-porter-2026-11-29",
+      "tier": "featured",
+      "mode": "experience",
+      "kind": "Koncert",
+      "status": "upcoming",
+      "title": "Gregory Porter - Christmas Wish",
+      "creator": "Gregory Porter",
+      "provider": "Tivoli",
+      "url": "https://www.tivoli.dk/en/programme/jazz-in-tivoli",
+      "availability": "1.-2. december 2026, Tivolis Koncertsal, København. Billetter fra 545 kr.",
+      "commitment": "Ca. 90 min",
+      "description": "Jazz-, soul- og gospelsangeren Gregory Porter spiller sin Grammy-nominerede julealbum 'Christmas Wish' live i Tivolis Koncertsal 1.-2. december.",
+      "rationale": "En konkret, tidsbegrænset koncertoplevelse frem for endnu en skærmtime - jazz er et felt, der tidligere har fået positiv vægt, mens gallerikunst har fået det modsatte, og live musik er den tydeligste måde at følge den forskel.",
+      "topics": [
+        "musik",
+        "kultur"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-11-29/r01-8a0faf41.jpg",
+        "credit": "Tivoli",
+        "alt": "Gregory Porter på scenen",
+        "sourceUrl": "https://www.tivoli.dk/en/programme/jazz-in-tivoli",
+        "originalUrl": "https://cdn.tivoli.dk/media/favnlw2e/2606-jazz-gregoryporter-teaser-1100x1650px.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec-sep-apriorism-2026-11-29",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Encyklopædiartikel",
+      "status": "new",
+      "title": "A Priorism in Moral Epistemology",
+      "creator": "Elijah Chudnoff",
+      "provider": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/moral-epistemology-a-priori/",
+      "commitment": "30-40 min",
+      "note": "Argumenterer for, at nogle moralske domme kan retfærdiggøres af fornuften alene, uafhængigt af intuition eller erfaring - en analytisk position, intuitionisten/eksistentialisten typisk vil være skeptisk over for.",
+      "topics": [
+        "filosofi",
+        "etik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-nber-behavioral-policies-2026-11-29",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Working paper",
+      "status": "new",
+      "title": "The Value of Behavioral Policies",
+      "creator": "John A. List, Matthias Rodemeier, Sutanuka Roy, Gregory K. Sun",
+      "provider": "NBER",
+      "url": "https://www.nber.org/papers/w35567",
+      "commitment": "35 min",
+      "note": "Et metodisk paper om, hvornår adfærdsøkonomiske indgreb reelt skaber værdi versus blot flytter den - økonomi proper er helt afsent fra hans læste titler.",
+      "topics": [
+        "økonomi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-training-data-mecka-2026-11-29",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "available",
+      "title": "Inside the Robot Data Factory: How Mecka Sensorizes Humans to Train Robots",
+      "creator": "Training Data (Sonya Huang med Josh Gao)",
+      "provider": "Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/inside-the-robot-data-factory-how-mecka-sensorizes-humans-to-train-robots",
+      "commitment": "45 min",
+      "note": "Investor-samtale om, hvordan robotdata faktisk indsamles - en konkret, teknisk modvægt til dagens Embo-historie om verdensmodeller for robotter.",
+      "topics": [
+        "robotteknologi",
+        "ai"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-training-data-crusoe-2026-11-29",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "available",
+      "title": "Crusoe CEO Chase Lochmiller: Turning Stranded Energy Into Intelligence",
+      "creator": "Training Data (Brian Halligan med Chase Lochmiller)",
+      "provider": "Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crusoe-ceo-chase-lochmiller-turning-stranded-energy-into-intelligence",
+      "commitment": "50 min",
+      "note": "Om at bygge datacentre på overskudsenergi - en investeringssamtale om den energi-flaskehals, dagens Q.ANT-historie også rammer.",
+      "topics": [
+        "energi",
+        "venturekapital"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-claude-ship-2026-11-29",
+      "tier": "short",
+      "mode": "try",
+      "kind": "Værktøj",
+      "status": "available",
+      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+      "creator": "Anthropic",
+      "provider": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+      "commitment": "15 min at prøve",
+      "note": "Nyt agent-sæt til kodegennemsyn og -godkendelse via '/ship' i Claude Code - direkte afprøvbart for enhver, der bygger med Claude.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-epoch-data-insights-2026-11-29",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Data",
+      "status": "available",
+      "title": "Data Insights",
+      "creator": "Epoch AI",
+      "provider": "Epoch AI",
+      "url": "https://epoch.ai/data-insights",
+      "commitment": "15 min",
+      "note": "Løbende, kildebelagte data om AI-compute, chips og datacentre - den slags tal, man kan følge over tid i stedet for at læse en enkelt nyhed om dem.",
+      "topics": [
+        "ai",
+        "data"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-pragmatic-engineer-anthropic-2026-11-29",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Nyhedsbrev",
+      "status": "available",
+      "title": "How Anthropic builds software in 2026",
+      "creator": "Katelyn Lesse (interviewet af Gergely Orosz)",
+      "provider": "The Pragmatic Engineer",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+      "commitment": "20 min",
+      "note": "Anthropics egen platform-chef om, hvordan de genskrev deres API-infrastruktur - konkret ingeniørpraksis, ikke strategisnak.",
+      "topics": [
+        "ai",
+        "software"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-fotografisk-center-ydp-2026-11-29",
+      "tier": "short",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "available",
+      "title": "Young Danish Photography '26",
+      "provider": "Fotografisk Center",
+      "url": "https://www.fotografiskcenter.dk/en",
+      "availability": "19. november 2026 - 17. januar 2027, København",
+      "commitment": "45 min",
+      "note": "Årlig udstilling med ny dansk fotografi - det format (fotografi, ikke video-/konceptkunst), der tidligere har fået positiv vægt.",
+      "topics": [
+        "fotografi",
+        "kultur"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 88,
+    "freshness": 90,
+    "novelty": 80,
+    "perspectiveBalance": 78,
+    "render": 100
+  }
+}
