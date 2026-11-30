@@ -1,0 +1,928 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "2026-12-01-ci-full-001",
+  "date": "2026-12-01",
+  "generatedAt": "2026-11-30T23:31:09.603Z",
+  "readingMinutes": 7,
+  "title": "Alexanders Brief",
+  "dek": "Amodei vil lovfæste sin egen opbremsning, Huang mister sin keynote til Kongressen, og COP31 brød sammen uden en aftale.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "s1-pacefrontier",
+      "eventKey": "anthropic-pace-the-frontier-part-2-2026-11",
+      "materialFacts": [
+        "Anthropic udskyder forhåndstræning af næste model mindst 6 uger, fra november til januar",
+        "Amodei foreslår en lovbestemt pause på 60-90 dage før en model bruges til at forbedre sin efterfølger",
+        "Anthropic har internt indført en 14-dages pause og flyttet over 100 ansatte til sikkerhedsarbejde"
+      ],
+      "section": "AI og teknologi",
+      "headline": "We Must Pace the Frontier, Part 2",
+      "primarySourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "subheadline": "Anthropic udskyder næste model og vil lovfæste pauser mod AI's selvforbedring.",
+      "body": [
+        "Amodei skubber næste models træning seks uger, til januar, for bedre sikkerhed om modelvægte. Han vil have Kongressen til at kræve risikovurdering, uafhængige testere og en pause på 60-90 dage, før en model forbedrer sin efterfølger. Anthropic har selv indført 14 dages pause og flyttet 100 ansatte til sikkerhed."
+      ],
+      "whyItMatters": "Følger loven Amodeis skabelon, sætter de kapitalstærke selskaber normen for branchen.",
+      "analysis": "Pausen retter sig mod et problem - selvforbedrende AI - ingen endnu har set i praksis.",
+      "counterpoint": "Kritikere kalder forslaget et 'krisekartel': regler der kræver kapital, mindre konkurrenter ej har.",
+      "topics": [
+        "ai",
+        "usa",
+        "teknologi"
+      ],
+      "entities": [
+        "Anthropic",
+        "Dario Amodei",
+        "Den Amerikanske Kongres"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 78,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 88,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Anthropic udskyder forhåndstræning af sin næste model mindst seks uger, fra november til januar",
+          "sourceUrls": [
+            "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+            "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Amodei foreslår en lovbestemt pause på 60-90 dage, før nye modeller bruges til at forbedre deres efterfølgere",
+          "sourceUrls": [
+            "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Kritikere kalder forslaget et regulatorisk 'krisekartel', der favoriserer kapitalstærke selskaber",
+          "sourceUrls": [
+            "https://forkast.news/amodeis-pacing-framework-is-not-a-pause-its-an-operating-model-for-the-frontier/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "We Must Pace the Frontier, Part 2",
+          "publisher": "Dario Amodei",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Amodei's Pacing Framework Is Not a Pause — It's an Operating Model for the Frontier",
+          "publisher": "Forkast",
+          "url": "https://forkast.news/amodeis-pacing-framework-is-not-a-pause-its-an-operating-model-for-the-frontier/",
+          "publishedAt": "2026-09-16T00:00:00Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/01-8d50b877.jpg",
+        "credit": "Kilde: The New York Times DealBook Summit",
+        "alt": "Dario Amodei, medstifter og CEO for Anthropic, under et interview",
+        "sourceUrl": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "origin": "coverage",
+        "fingerprint": "f7ccdcdadfdb9bd2dedcde9bdfdb9b605ade9f9b9f9b991ada9e9f999f9f98199b1fbb999e9f18191f3e39181a1e3a38",
+        "lookedAt": "f7ccdcdadfdb9bd2dedcde9bdfdb9b605ade9f9b9f9b991ada9e9f999f9f98199b1fbb999e9f18191f3e39181a1e3a38",
+        "originalUrl": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+        "focus": {
+          "x": 0.339,
+          "y": 0.692
+        }
+      }
+    },
+    {
+      "id": "s2-huangcongress",
+      "eventKey": "jensen-huang-congress-testimony-2026-12",
+      "materialFacts": [
+        "Huang mister sin GTC-keynote 1. december og deltager i stedet i lukket samråd med tre husudvalg",
+        "Huang vidner offentligt for Senatets bankudvalg 3. december om eksportkontrol",
+        "Sagen handler om hans affære med en kvinde amerikansk efterretning mistænker for at være kinesisk spion"
+      ],
+      "section": "AI og teknologi",
+      "headline": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+      "primarySourceUrl": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+      "subheadline": "Nvidia-chefen mister sin keynote i dag og skal i stedet vidne lukket for tre udvalg.",
+      "body": [
+        "Huang skulle holde Nvidias GTC-keynote i dag, men deltager i et lukket samråd om sin affære med en kvinde, amerikansk efterretning mistænker for kinesisk spionage. Torsdag vidner han offentligt for Senatets bankudvalg om eksportkontrol. Vicepræsident Ian Buck overtager keynoten."
+      ],
+      "whyItMatters": "Sagen afgør, om Kongressen strammer eksportkontrollen for Nvidias avancerede chips til Kina.",
+      "analysis": "At en topchef udskiftes på egen konference af et sikkerhedsudvalg, viser chippolitikkens udenrigspolitik.",
+      "topics": [
+        "ai",
+        "usa",
+        "kina"
+      ],
+      "entities": [
+        "Jensen Huang",
+        "Nvidia",
+        "Det Amerikanske Senat",
+        "Repræsentanternes Hus"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 74,
+        "decisionValue": 70,
+        "novelty": 68,
+        "sourceQuality": 78,
+        "personalRelevance": 80,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Jensen Huang deltager i et lukket, transskriberet samråd med tre husudvalg 1. december",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+            "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Huang vidner offentligt for Senatets bankudvalg 3. december om eksportkontrol",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+          "publishedAt": "2026-11-24T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+          "publishedAt": "2026-11-30T14:02:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/02-72ef005a.jpg",
+        "credit": "Foto: Getty Images / CNBC",
+        "alt": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+        "sourceUrl": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html",
+        "origin": "article",
+        "fingerprint": "a563636a2b2990e062636b6b6b69184052c3eb6b696d1c10d1cbeb4b6d6cdc10c1cbc9c9ececca12c9cdcdcdcceecdb9",
+        "lookedAt": "a563636a2b2990e062636b6b6b69184052c3eb6b696d1c10d1cbeb4b6d6cdc10c1cbc9c9ececca12c9cdcdcdcceecdb9",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108341233-1785261028780-gettyimages-2288035170-1r1_5403_4x3hzuey.jpeg?v=1795450779&w=1920&h=1080",
+        "focus": {
+          "x": 0.634,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "s3-trumpnvidia",
+      "eventKey": "trump-family-nvidia-financial-ties-2026-11",
+      "materialFacts": [
+        "Trump har købt Nvidia-aktier og -gæld mindst 80 gange siden januar 2025 for op til 80,5 mio. dollar",
+        "Sønnerne Eric og Donald Trump Jr. er investorer i American Bitcoin og 1789 Capital, som begge investerer sammen med Nvidia",
+        "Demokraterne Jamie Raskin og Richard Blumenthal vil undersøge mulige interessekonflikter"
+      ],
+      "section": "AI og teknologi",
+      "headline": "Trump Family's Ties to Nvidia Draw Questions and Criticism",
+      "primarySourceUrl": "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/",
+      "subheadline": "Demokrater vil undersøge Trump-familiens finansielle bånd til Nvidia.",
+      "body": [
+        "Trump har købt Nvidia-aktier og -gæld mindst 80 gange siden januar 2025 for op til 80,5 mio. dollar og investerer i CoreWeave, hvor Nvidia er storaktionær. Sønnerne Eric og Donald Trump Jr. er medinvestorer i selskaber, der investerer sammen med Nvidia. Raskin og Blumenthal vil undersøge 'veltimede' regeringsbeslutninger."
+      ],
+      "whyItMatters": "Sagen rejser spørgsmålet, om Nvidias eksportpolitik formes af en præsidentfamilies egne investeringer.",
+      "analysis": "Det Hvide Hus afviser indflydelse, men båndene gør adskillelsen svær at efterprøve udefra.",
+      "topics": [
+        "ai",
+        "usa",
+        "industripolitik"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Eric Trump",
+        "Donald Trump Jr.",
+        "Nvidia",
+        "Jamie Raskin",
+        "Richard Blumenthal"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 60,
+        "novelty": 62,
+        "sourceQuality": 68,
+        "personalRelevance": 75,
+        "contrast": 58
+      },
+      "claims": [
+        {
+          "text": "Trump har foretaget mindst 80 køb af Nvidia-aktier og -gæld for op til 80,5 mio. dollar siden januar 2025",
+          "sourceUrls": [
+            "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Raskin og Blumenthal har annonceret undersøgelser af familien Trumps forbindelser til Nvidia",
+          "sourceUrls": [
+            "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump Family's Ties to Nvidia Draw Questions and Criticism",
+          "publisher": "GV Wire",
+          "url": "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/03-96462030.jpg",
+        "credit": "Kilde: The New York Times",
+        "alt": "President Trump’s two elder sons, Donald Trump Jr., left, and Eric Trump, are officers at firms that have invested with Nvidia at several tech companies.",
+        "sourceUrl": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+        "origin": "coverage",
+        "fingerprint": "f5a12248cec3c1e0f1626398cacb81a061626198cb8f890060636118cb8f8900c1414819c9960900d0c2483d8d861f04",
+        "lookedAt": "f5a12248cec3c1e0f1626398cacb81a061626198cb8f890060636118cb8f8900c1414819c9960900d0c2483d8d861f04",
+        "originalUrl": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-Nvidia-Hut8-phbl/30dc-Nvidia-Hut8-phbl-facebookJumbo-v2.jpg",
+        "focus": {
+          "x": 0.102,
+          "y": 0.507
+        }
+      }
+    },
+    {
+      "id": "s4-cop31",
+      "eventKey": "cop31-ends-without-deal-2026-11",
+      "materialFacts": [
+        "COP31 endte uden slutaftale efter to døgns forlænget forhandling i Antalya",
+        "Omkring 90 lande, heriblandt EU, afviste en tekst uden sprog om fossile brændstoffer",
+        "Det er det første COP uden slutaftale siden København 2009"
+      ],
+      "section": "Verden",
+      "headline": "COP31 ends without climate pact as UN chief warns there is 'no ambiguity in the science'",
+      "primarySourceUrl": "https://news.un.org/en/story/2026/11/1168855",
+      "subheadline": "Klimatopmødet i Antalya brød sammen uden en aftale om fossile brændstoffer.",
+      "body": [
+        "COP31 sluttede uden slutaftale efter to døgns forlænget forhandling i Antalya, hvor omkring 90 lande, heriblandt EU, afviste en tekst uden sprog om fossile brændstoffer. Udviklingslande kritiserede samtidig for lidt ny finansiering. Guterres sagde: 'Der er ingen tvivl i videnskaben.'"
+      ],
+      "whyItMatters": "Det er det første COP uden slutaftale siden København 2009; fokus flytter nu til COP32.",
+      "analysis": "Sammenbruddet viser, at finansiering og fossile brændstoffer - ikke videnskaben selv - er den reelle hindring.",
+      "topics": [
+        "klima",
+        "udenrigspolitik"
+      ],
+      "entities": [
+        "António Guterres",
+        "COP31",
+        "EU"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 76,
+        "decisionValue": 45,
+        "novelty": 55,
+        "sourceQuality": 82,
+        "personalRelevance": 25,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "COP31 endte uden slutaftale efter forlænget forhandling i Antalya",
+          "sourceUrls": [
+            "https://news.un.org/en/story/2026/11/1168855"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Omkring 90 lande afviste teksten, fordi den ikke nævnte fossile brændstoffer",
+          "sourceUrls": [
+            "https://news.un.org/en/story/2026/11/1168855"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "COP31 ends without climate pact as UN chief warns there is 'no ambiguity in the science'",
+          "publisher": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168855",
+          "publishedAt": "2026-11-22T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/04-f49e928f.jpg",
+        "credit": "Foto: Getty Images / CBS News via MSN",
+        "alt": "People protest on the scheduled final day of the COP31 climate conference on Nov. 20, 2026 in Antalya, Turkey. / Credit: Chris McGrath / Getty Images",
+        "sourceUrl": "https://www.cbsnews.com/news/un-cop31-climate-conference-ends-no-agreement-fossil-fuel-debate-standstill/",
+        "origin": "coverage",
+        "fingerprint": "c3c373346dd88999838bf1326c5bc99a830bf1726e5aaaaa09e9f0724e9adaaa016c72fbced7dbab4ccafbc9a5555d59",
+        "lookedAt": "c3c373346dd88999838bf1326c5bc99a830bf1726e5aaaaa09e9f0724e9adaaa016c72fbced7dbab4ccafbc9a5555d59",
+        "originalUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hYMIJ.img",
+        "focus": {
+          "x": 0.243,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "s5-netanyahu",
+      "eventKey": "netanyahu-pardon-request-herzog-2026-11",
+      "materialFacts": [
+        "Herzogs kontor har bedt Justitsministeriet om yderligere materiale om benådningspræcedens",
+        "Justitsministeriets benådningsafdeling kalder en benådning 'yderst problematisk og uden fortilfælde'",
+        "Netanyahu har ikke erkendt skyld eller udvist anger i sin benådningsansøgning"
+      ],
+      "section": "Verden",
+      "headline": "Herzog's office requests additional materials from Justice Ministry on PM's pardon request",
+      "primarySourceUrl": "https://www.timesofisrael.com/herzogs-office-requests-additional-materials-from-justice-ministry-on-pms-pardon-request/",
+      "subheadline": "Herzog afviser endnu at benåde Netanyahu og beder om mere materiale.",
+      "body": [
+        "Herzogs kontor har bedt Justitsministeriet om materiale om benådningspræcedens, før Netanyahus sag er afsluttet. Ministeriet kalder en benådning 'problematisk', fordi Netanyahu ikke har erkendt skyld. Trump kaldte Herzog 'svag' for ikke at benåde ham; demonstranter har protesteret udenfor."
+      ],
+      "whyItMatters": "Sagen tester, om en regeringschef kan benådes midt i sin egen sag uden at erkende skyld.",
+      "analysis": "Trumps indblanding gør sagen til en test af, hvor uafhængigt Israels præsidentembede er af udenlandsk pres.",
+      "topics": [
+        "mellemoesten",
+        "demokrati"
+      ],
+      "entities": [
+        "Benjamin Netanyahu",
+        "Isaac Herzog",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 40,
+        "novelty": 50,
+        "sourceQuality": 70,
+        "personalRelevance": 20,
+        "contrast": 65
+      },
+      "claims": [
+        {
+          "text": "Herzogs kontor har bedt om yderligere materiale om benådningspræcedens før en afgørelse",
+          "sourceUrls": [
+            "https://www.timesofisrael.com/herzogs-office-requests-additional-materials-from-justice-ministry-on-pms-pardon-request/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Justitsministeriets benådningsafdeling kalder en benådning 'yderst problematisk og uden fortilfælde'",
+          "sourceUrls": [
+            "https://www.timesofisrael.com/herzogs-office-requests-additional-materials-from-justice-ministry-on-pms-pardon-request/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Herzog's office requests additional materials from Justice Ministry on PM's pardon request",
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/herzogs-office-requests-additional-materials-from-justice-ministry-on-pms-pardon-request/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/05-9ca901a2.jpg",
+        "credit": "Kilde: The Times of Israel",
+        "alt": "Herzog's office requests additional materials from Justice Ministry on PM's pardon request",
+        "sourceUrl": "https://www.timesofisrael.com/herzogs-office-requests-additional-materials-from-justice-ministry-on-pms-pardon-request/",
+        "origin": "article",
+        "fingerprint": "21616647cfcd9e0e216066c7cf8f9e9ee0e4c6cf8f8e9e96e8c6c78f8f8e869ac8c3c70f8f8b0e3f8387c74f0f0b0f27",
+        "lookedAt": "21616647cfcd9e0e216066c7cf8f9e9ee0e4c6cf8f8e9e96e8c6c78f8f8e869ac8c3c70f8f8b0e3f8387c74f0f0b0f27",
+        "originalUrl": "https://static-cdn.toi-media.com/www/uploads/2026/03/F260316CG021.jpg",
+        "focus": {
+          "x": 0.9,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "s6-kimjongun",
+      "eventKey": "kim-jong-un-beijing-state-visit-2026-12",
+      "materialFacts": [
+        "Kim Jong Un rejser til Kina på Xi Jinpings invitation til et statsbesøg",
+        "Det er parrets tredje møde på godt et år",
+        "Besøget kommer efter at Kim afviste et foreslået møde med Trump"
+      ],
+      "section": "Verden",
+      "headline": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report",
+      "primarySourceUrl": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+      "subheadline": "Kim Jong Un rejser til Beijing på statsbesøg efter at have afvist et møde med Trump.",
+      "body": [
+        "Xinhua og KCNA meddelte søndag, at Kim Jong Un rejser til Kina på Xi Jinpings invitation - hans første egentlige statsbesøg. Kim ventedes ved grænsen tirsdag, topmøde tidligt i december, før G20. Besøget er det tredje mellem lederne på et år, efter Kim afviste et møde med Trump."
+      ],
+      "whyItMatters": "Et formelt statsbesøg signalerer, at Kim søger dækning hos Kina frem for diplomati med USA.",
+      "analysis": "Timingen før G20 lader Kina fremstå som Nordkoreas foretrukne kanal, lige som Washington søgte at åbne en.",
+      "topics": [
+        "geopolitik",
+        "kina",
+        "usa"
+      ],
+      "entities": [
+        "Kim Jong Un",
+        "Xi Jinping",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 64,
+        "decisionValue": 35,
+        "novelty": 58,
+        "sourceQuality": 72,
+        "personalRelevance": 30,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Kim Jong Un rejser til Kina på Xi Jinpings invitation til et statsbesøg",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Besøget forventes tidligt i december, før G20-topmødet",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+          "publishedAt": "2026-11-30T02:41:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/06-a52722b3.jpg",
+        "credit": "Kilde: CNBC",
+        "alt": "North Korea's Kim Jong Un to visit China at Xi's invitation, state media report",
+        "sourceUrl": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+        "origin": "article",
+        "fingerprint": "b1b99b3b2b93afeeb1399b5b2b118ded3938395b6b3331ed39793959493a31ed797838d9595b3225f8783c98d8d97b30",
+        "lookedAt": "b1b99b3b2b93afeeb1399b5b2b118ded3938395b6b3331ed39793959493a31ed797838d9595b3225f8783c98d8d97b30",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108194191-17569864792025-09-04t112203z_343674774_rc2ykga59jty_rtrmadp_0_china-northkorea.jpeg?v=1756986551&w=1920&h=1080",
+        "focus": {
+          "x": 0.2,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "s7-summit",
+      "eventKey": "summit-therapeutics-harmoni3-results-2026-11",
+      "materialFacts": [
+        "Ivonescimab plus kemoterapi reducerede risikoen for progression eller død med 30% versus Keytruda plus kemoterapi",
+        "Resultatet svarer til omkring fire måneders forsinkelse af sygdomsforværring i gennemsnit",
+        "Samlet overlevelsesgevinst er endnu uklar"
+      ],
+      "section": "Videnskab og sundhed",
+      "headline": "Summit shares rebound with frontline lung cancer data",
+      "primarySourceUrl": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+      "subheadline": "Summits kræftmiddel slog Keytruda i stort forsøg, og aktien steg 89 procent.",
+      "body": [
+        "I forsøget HARMONi-3 reducerede Summits ivonescimab plus kemoterapi risikoen for progression eller død med 30 procent versus Keytruda hos lungekræftpatienter - cirka fire måneders forsinkelse. Effekten var ens hos asiatiske og ikke-asiatiske patienter, men overlevelsesgevinsten er uklar."
+      ],
+      "whyItMatters": "Keytruda er verdens mest sælgende lægemiddel; et alternativ rykker ved kræftøkonomien.",
+      "analysis": "Markedet reagerede på progressionsdata, men uden overlevelsestal er det for tidligt at kalde ny standard.",
+      "topics": [
+        "sundhed",
+        "videnskab"
+      ],
+      "entities": [
+        "Summit Therapeutics",
+        "Akeso",
+        "Merck"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 42,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "personalRelevance": 15,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Ivonescimab plus kemoterapi reducerede risikoen for progression eller død med 30% versus Keytruda plus kemoterapi i HARMONi-3",
+          "sourceUrls": [
+            "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Samlet overlevelsesgevinst er endnu uklar",
+          "sourceUrls": [
+            "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Summit shares rebound with frontline lung cancer data",
+          "publisher": "BioPharma Dive",
+          "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://imgproxy.divecdn.com/MUud3Hy_GB0aXISowKY756CcmEqC0RjTkczhpVd1B0s/g:ce/rs:fill:1200:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDI0MjYxODI1LmpwZw==.webp",
+          "fingerprint": "0f0f0d071313170d1f171c971313130e175616971313b3a7561616131313332393171313133331311313131b3b313839",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://image.cnbcfm.com/api/v1/image/107200426-1677524799648-gettyimages-103046683-9a587c39-1730-4231-8f68-7125ea697788.jpeg?v=1796046518&w=1200&h=1200",
+          "fingerprint": "0e8c4e8c8c8ece6f0e0dce8c8e8e8e4f0e4d8e8c8e0f0fcf0ccd0d0e0e0e0f8fcc8d0e0e0f0f0f0f860f0e0d0f0f0e0f",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://www.bing.com/th?id=ONUT.ARVx4pc2vP3Nu58jWN00Tg&pid=News",
+          "fingerprint": "90c020b012180c0240c0a03010180c02c0c82030501a0c0680486034101b080f50486030101a090cd0486034121a080d",
+          "reason": "chart-or-text-card"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/07-b1bc81e9.jpg",
+        "credit": "Kilde: STAT",
+        "alt": "Robert Duggan, bestyrelsesformand for Summit Therapeutics",
+        "sourceUrl": "https://www.statnews.com/2026/11/15/fda-rejects-ivonescimab-lung-cancer-treatment-summit-therapeutics/",
+        "origin": "coverage",
+        "fingerprint": "c8c8ccc8d294ccd8c4cccccc92b2ccd88c8c9ccc9232869c8c9e9c8e3139479e1e1e1e9a317997861b1f1e9b3878b257",
+        "lookedAt": "c8c8ccc8d294ccd8c4cccccc92b2ccd88c8c9ccc9232869c8c9e9c8e3139479e1e1e1e9a317997861b1f1e9b3878b257",
+        "originalUrl": "https://www.statnews.com/wp-content/uploads/2024/09/RobertDuggan_Large-1.jpg",
+        "focus": {
+          "x": 0.339,
+          "y": 0.571
+        }
+      }
+    },
+    {
+      "id": "s8-eurohpc",
+      "eventKey": "eurohpc-gigafactory-lot2-deadline-december-2026",
+      "materialFacts": [
+        "EuroHPC har udskudt fristen for lot 2 (store AI-gigafabrikker) fra 3. til 30. december 2026",
+        "Det er mindst femte forsinkelse siden projektet blev annonceret i februar 2025",
+        "Fristen for lot 1 (mellemstore anlæg), som Danmark har meldt sig til, ligger allerede i februar 2027"
+      ],
+      "section": "EU og Danmark",
+      "headline": "'AI Gigafactories' – EuroHPC postpones tender submission deadline to 30 December",
+      "primarySourceUrl": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+      "subheadline": "EuroHPC skubber fristen for de store AI-gigafabrikker til 30. december.",
+      "body": [
+        "EuroHPC har udskudt fristen for bud på de store AI-gigafabrikker (lot 2) fra 3. til 30. december, for at give tilbudsgiverne tid til forslag og spørgsmål. Det er mindst femte forsinkelse siden februar 2025. Fristen for de mellemstore anlæg (lot 1), som Danmark har meldt sig til, ligger i februar 2027."
+      ],
+      "whyItMatters": "Hver forsinkelse flytter, hvornår lande som Danmark reelt kan trække på europæisk AI-regnekraft.",
+      "analysis": "Et femte skred på et år tyder på, at kompleksiteten - ikke politisk vilje - er flaskehalsen.",
+      "topics": [
+        "eu",
+        "industripolitik",
+        "teknologi",
+        "danmark"
+      ],
+      "entities": [
+        "EuroHPC Joint Undertaking",
+        "Danmark"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 58,
+        "novelty": 48,
+        "sourceQuality": 65,
+        "personalRelevance": 70,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "EuroHPC har udskudt fristen for lot 2 (store AI-gigafabrikker) fra 3. til 30. december 2026",
+          "sourceUrls": [
+            "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Det er mindst femte forsinkelse siden projektet blev annonceret i februar 2025",
+          "sourceUrls": [
+            "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "'AI Gigafactories' – EuroHPC postpones tender submission deadline to 30 December",
+          "publisher": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+          "publishedAt": "2026-11-27T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "EuroHPC Requires Bidders to Resubmit AI Gigafactory Proposals",
+          "publisher": "HPCwire",
+          "url": "https://www.hpcwire.com/off-the-wire/eurohpc-requires-bidders-to-resubmit-ai-gigafactory-proposals/",
+          "publishedAt": "2026-11-06T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://www.hpcwire.com/wp-content/uploads/2026/11/eurohpc.png",
+          "fingerprint": "0f071f88891f070707071f88881f07070f051f89890f07070f061f090d1f170f0f121f0d0c1d130f0d930c0c040c9b27",
+          "reason": "logo-or-card"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/08-92dcb81e.jpg",
+        "credit": "Kilde: Europa-Kommissionen",
+        "alt": "Henna Virkkunen, Nadia Calviño og Merete Clausen ved underskriftsceremonien for EU's AI-gigafabrikker",
+        "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-and-european-investment-bank-group-team-support-ai-gigafactories",
+        "origin": "source",
+        "fingerprint": "a525f5f4727231992676b4b4727372984656b6b67373732c56763636f3f3f378d2767663f3f1f1d1d373e265f1e1f0b1",
+        "lookedAt": "a525f5f4727231992676b4b4727372984656b6b67373732c56763636f3f3f378d2767663f3f1f1d1d373e265f1e1f0b1",
+        "originalUrl": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/DSC02067_H3OSDs97ZJAzweMGpwRaFiTtrU_217502.jpg?itok=cZbEyMUZ",
+        "focus": {
+          "x": 0.1,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "headline": "1. december ryger afgiften – men falder prisen?",
+      "text": "1. december ryger afgiften – men falder prisen?",
+      "url": "https://www.nyheder.dk/indland/1-december-ryger-afgiften-men-falder-prisen/2552058",
+      "publisher": "Nyheder.dk",
+      "section": "Indland",
+      "publishedAt": "2026-11-30T19:08:00Z",
+      "summary": "Afgiften på benzin og diesel sænkes fra 1. december, men tankstationerne bestemmer selv, om besparelsen - op til 1.800 kr. om året - går videre til kunderne.",
+      "topics": [
+        "danmark",
+        "oekonomi"
+      ]
+    },
+    {
+      "headline": "New York state bans AI chatbot toys for kids",
+      "text": "New York state bans AI chatbot toys for kids",
+      "url": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
+      "publisher": "Engadget",
+      "section": "Tech",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "summary": "Guvernør Hochul har underskrevet et femårigt forbud mod AI-chatbot-legetøj til børn på 12 år og under efter fund af upassende samtaler.",
+      "topics": [
+        "ai",
+        "usa"
+      ]
+    },
+    {
+      "headline": "LAUSD blocks Google AI Overviews for students over privacy and accuracy concerns",
+      "text": "LAUSD blocks Google AI Overviews for students over privacy and accuracy concerns",
+      "url": "https://www.androidcentral.com/apps-software/ai/lausd-blocks-google-ai-overviews-for-students-over-privacy-and-accuracy-concerns",
+      "publisher": "Android Central",
+      "section": "Tech",
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "summary": "Los Angeles' skoledistrikt har stille slået Googles AI-resuméer fra på elevernes Chromebooks og bruger et tredjepartsfilter til at omgå Googles politik.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "headline": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "text": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+      "publisher": "Al Jazeera",
+      "section": "Europe",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "summary": "Rusland og Ukraine udvekslede intense luftangreb natten til søndag; Rusland hævder at have indtaget landsbyen Kolomiytsi.",
+      "topics": [
+        "ukraine",
+        "rusland"
+      ]
+    },
+    {
+      "headline": "Novartis reports topline results from Phase III clinical trials of Rhapsido® (remibrutinib) in hidradenitis suppurativa (HS)",
+      "text": "Novartis reports topline results from Phase III clinical trials of Rhapsido® (remibrutinib) in hidradenitis suppurativa (HS)",
+      "url": "https://globenewswire.com/news-release/2026/11/30/3411633/0/en/novartis-reports-topline-results-from-phase-iii-clinical-trials-of-rhapsido-remibrutinib-in-hidradenitis-suppurativa-hs.html",
+      "publisher": "GlobeNewswire",
+      "section": "Sundhed",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "topics": [
+        "sundhed"
+      ]
+    },
+    {
+      "headline": "Apollo Therapeutics Announces Publication in npj Vaccines Demonstrating Broad, Cross-Reactive Anti-Rhinovirus Immunity with APL-10456",
+      "text": "Apollo Therapeutics Announces Publication in npj Vaccines Demonstrating Broad, Cross-Reactive Anti-Rhinovirus Immunity with APL-10456",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411952/0/en/apollo-therapeutics-announces-publication-in-npj-vaccines-demonstrating-broad-cross-reactive-anti-rhinovirus-immunity-with-apl-10456.html",
+      "publisher": "GlobeNewswire",
+      "section": "Sundhed",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "topics": [
+        "sundhed",
+        "videnskab"
+      ]
+    },
+    {
+      "headline": "100% of Evaluable Patients Achieved Clinical Success in Interim Analysis of the STARBORN-1 Trial of TARA-002 in Lymphatic Malformations",
+      "text": "100% of Evaluable Patients Achieved Clinical Success in Interim Analysis of the STARBORN-1 Trial of TARA-002 in Lymphatic Malformations",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411869/0/en/100-of-evaluable-patients-achieved-clinical-success-in-interim-analysis-of-the-starborn-1-trial-of-tara-002-in-lymphatic-malformations.html",
+      "publisher": "GlobeNewswire",
+      "section": "Sundhed",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "topics": [
+        "sundhed"
+      ]
+    },
+    {
+      "headline": "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 (Patidegib Gel, 2%) in Gorlin Syndrome",
+      "text": "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 (Patidegib Gel, 2%) in Gorlin Syndrome",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411801/0/en/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome.html",
+      "publisher": "GlobeNewswire",
+      "section": "Sundhed",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "topics": [
+        "sundhed"
+      ]
+    },
+    {
+      "headline": "Jensen Huang has hired many lobbyists to help prep for congressional testimony",
+      "text": "Jensen Huang has hired many lobbyists to help prep for congressional testimony",
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+      "publisher": "The Washington Post",
+      "section": "Politics",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "topics": [
+        "ai",
+        "usa"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec1-amodeisamtale",
+      "tier": "featured",
+      "mode": "watch",
+      "kind": "interview",
+      "status": "available",
+      "title": "A conversation with Dario Amodei & Daniela Amodei",
+      "creator": "Dario Amodei og Daniela Amodei",
+      "provider": "Anthropic (Code with Claude)",
+      "url": "https://www.youtube.com/watch?v=7xco5Qd2Oo8",
+      "topics": [
+        "ai",
+        "erhverv"
+      ],
+      "isFeatured": true,
+      "description": "Søskendeparret bag Anthropic i samtale ved virksomhedens egen udviklerkonference, Code with Claude, om hvordan de selv vægter sikkerhed mod hastighed.",
+      "rationale": "Nu hvor Amodei selv foreslår lovbestemte hastighedsgrænser, og Nvidias topchef skal for Kongressen samme dag, er det værd at høre søskendeparret ræsonnere uden manuskript om den samme afvejning - stof du kan sammenligne direkte med dagens nyheder, ikke en gentagelse af dem.",
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-01/r01-733bed04.jpg",
+        "credit": "Kimberly White/Getty Images for TechCrunch, via Wikimedia Commons",
+        "alt": "Dario Amodei, medstifter og CEO for Anthropic",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec2-economicdem",
+      "tier": "short",
+      "mode": "read",
+      "kind": "encyclopedia-entry",
+      "status": "new",
+      "title": "Economic Democracy",
+      "creator": "Lisa Herzog",
+      "provider": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/economic-democracy/",
+      "topics": [
+        "filosofi",
+        "oekonomi"
+      ],
+      "isFeatured": false,
+      "note": "Ny SEP-artikel om hvorfor økonomisk magt, ikke kun politisk, bør kræve demokratisk legitimitet - analytisk politisk filosofi, et hjørne hans læseliste aldrig har besøgt."
+    },
+    {
+      "id": "rec3-arcticshipping",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "The Arctic Shipping Paradox: Faster Voyages, Empty Containers and an Uncertain Commercial Future",
+      "provider": "All Things Nordic",
+      "url": "https://all-things-nordic.com/2026/11/27/the-arctic-shipping-paradox-faster-voyages-empty-containers-and-an-uncertain-commercial-future/",
+      "topics": [
+        "maritim",
+        "oekonomi"
+      ],
+      "isFeatured": false,
+      "note": "Hvorfor hurtigere ruter gennem Arktis ikke af sig selv giver fyldte containere - den maritime vinkel på global handel, som ellers aldrig når hans skærm."
+    },
+    {
+      "id": "rec4-willisonlenny",
+      "tier": "short",
+      "mode": "read",
+      "kind": "blog-commentary",
+      "status": "new",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "creator": "Simon Willison",
+      "provider": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "topics": [
+        "ai",
+        "software"
+      ],
+      "isFeatured": false,
+      "note": "Willisons noter om, hvorfor 'at skrive kode' ikke længere er ingeniørarbejdets kerneopgave - relevant for enhver, der selv bygger med modeller."
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "det-tabte-spor",
+    "title": "Det tabte spor",
+    "thesis": "En tabt original fremstillingsmetode bliver ikke genfundet; verden genopfinder kun funktionen, aldrig den tabte vej.",
+    "horizon": "Næste 'genopdagelse' af en tabt teknik i et fagfællebedømt tidsskrift.",
+    "body": [
+      "Romersk søbeton og Antikythera-mekanismen viser det: nutiden kan kopiere resultatet, men ikke rekonstruere håndværket bag det."
+    ],
+    "uncertainty": "Tesen er forkert, hvis en dokumenteret sag viser en tabt metode genfundet ved selve den oprindelige vej - ikke uafhængigt genopfundet - med primær kildebelæg.",
+    "topics": [
+      "historie",
+      "teknologi"
+    ],
+    "claims": [
+      {
+        "text": "Antikythera-mekanismens oprindelige fremstillingsmetode er stadig ukendt for forskere; kun en del af mekanismen er bevaret",
+        "sourceUrls": [
+          "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7955085/"
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A Model of the Cosmos in the ancient Greek Antikythera Mechanism",
+        "publisher": "Scientific Reports / PMC",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7955085/",
+        "publishedAt": "2021-03-12T00:00:00Z",
+        "kind": "primary"
+      }
+    ]
+  },
+  "quality": {
+    "sourcing": 78,
+    "diversity": 72,
+    "verification": 75
+  }
+}
