@@ -1,0 +1,874 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2026-12-02-full-01",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T23:55:00Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief – 2. december 2026",
+  "dek": "Kim i Beijing uden aftaler, EU strammer grebet om AI-nøgenbilleder, og OpenAI sænker prisen på sig selv.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-kim-xi-2026-12-02",
+      "eventKey": "kim-xi-beijing-state-visit-held-2026-12",
+      "materialFacts": [
+        "Kims første statsbesøg i Kina som leder siden 2011, hans syvende besøg i alt",
+        "Velkomstceremoni i Folkets Store Hal 1. december",
+        "Xi lover uændret venskab og tættere økonomiske bånd, ingen aftaler offentliggjort",
+        "Ca. 98 pct. af Nordkoreas officielle handel går til Kina"
+      ],
+      "section": "Geopolitik",
+      "headline": "Xi gives North Korea's Kim a lavish welcome in Beijing, pledges closer economic ties",
+      "primarySourceUrl": "https://wtop.com/world/2026/12/north-koreas-kim-heads-to-china-for-first-state-visit",
+      "subheadline": "Kims første statsbesøg som leder er fuld pomp, ingen aftaler.",
+      "body": [
+        "Kim Jong Un blev modtaget med en storslået ceremoni i Beijing 1. december - hans første statsbesøg i Kina som leder siden 2011. Xi lovede tættere økonomiske bånd, men ingen aftale blev offentliggjort. Cirka 98 pct. af Nordkoreas handel går til Kina."
+      ],
+      "whyItMatters": "Besøget styrker Nordkoreas status som atommagt før mulige samtaler med Washington.",
+      "analysis": "Beijing investerer ikke for alvor, så længe systemet er uændret - det sætter en grænse for venskabets værdi.",
+      "counterpoint": "Hyun-seung Lee: besøget er plaster på såret, efter Kim blev holdt ude af Shenzhen-topmødet med Trump-Putin.",
+      "topics": [
+        "geopolitik",
+        "nordkorea",
+        "kina"
+      ],
+      "entities": [
+        "Kim Jong Un",
+        "Xi Jinping",
+        "Kina",
+        "Nordkorea",
+        "Donald Trump",
+        "Vladimir Putin"
+      ],
+      "isLead": true,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 40,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 25,
+        "contrast": 75
+      },
+      "claims": [
+        {
+          "text": "Det er Kim Jong Uns første statsbesøg i Kina som leder siden 2011 og hans syvende besøg i alt.",
+          "sourceUrls": [
+            "https://wtop.com/world/2026/12/north-koreas-kim-heads-to-china-for-first-state-visit"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Xi lovede uændret venskab og tættere økonomiske bånd ved ceremonien 1. december, uden at offentliggjorte aftaler blev nævnt.",
+          "sourceUrls": [
+            "https://wtop.com/world/2026/12/north-koreas-kim-heads-to-china-for-first-state-visit"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Xi gives North Korea's Kim a lavish welcome in Beijing, pledges closer economic ties",
+          "publisher": "The Associated Press (via WTOP)",
+          "url": "https://wtop.com/world/2026/12/north-koreas-kim-heads-to-china-for-first-state-visit",
+          "publishedAt": "2026-12-01T22:42:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Xi's red carpet for Kim Jong Un: consolation prize, not a breakthrough",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Voices/2026/12/01/perspective-kim-Jone-Un-China-visit/2271796152287/",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/01-fbfd78fc.jpg",
+        "credit": "Kilde: Getty Images (via CNBC)",
+        "alt": "Kim Jong Un ved forhandlingsbordet i Beijing, flankeret af nordkoreanske og kinesiske flag",
+        "sourceUrl": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+        "origin": "coverage",
+        "fingerprint": "41616574661d250341416472625c7425c0e06463e35e7a66c0e0e6e3eb973aeac0c6e663c9973bfbc3c7c3c9c9a73bf9",
+        "lookedAt": "41616574661d250341416472625c7425c0e06463e35e7a66c0e0e6e3eb973aeac0c6e663c9973bfbc3c7c3c9c9a73bf9",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108561393-1796129732219-gettyimages-2307655410-vcg111686101768.jpeg?v=1796132286&w=1920&h=1080",
+        "focus": {
+          "x": 0.644,
+          "y": 0.014
+        }
+      }
+    },
+    {
+      "id": "story-openai-val-2026-12-02",
+      "eventKey": "openai-valuation-cut-funding-round-2026-12",
+      "materialFacts": [
+        "Værdiansættelsesmål sænket fra 1.400 til 1.250 mia. dollar",
+        "Runde-mål sænket fra 30 til op til 20 mia. dollar",
+        "Anthropics Nasdaq-debut: 1.500 mia. dollar, rejste 107 mia. dollar",
+        "OpenAI: 13,5 mia. dollar driftstab sidste kvartal; Anthropic: 567 mio."
+      ],
+      "section": "AI og kapital",
+      "headline": "OpenAI struggles to close $20 billion round after cutting valuation",
+      "primarySourceUrl": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+      "subheadline": "OpenAI sænker værdiansættelse og rundestørrelse efter Anthropics Nasdaq-debut.",
+      "body": [
+        "OpenAI har sænket sit mål fra 1.400 til 1.250 mia. dollar og rundestørrelsen fra 30 til op til 20 mia. Det sker, efter Anthropics debut landede på 1.500 mia. og rejste 107 mia. - under ventede 2.000 mia. OpenAI tabte 13,5 mia. dollar sidste kvartal inkl. aktieløn, mod Anthropics 567 mio."
+      ],
+      "whyItMatters": "Investorer er begyndt at prissætte de to AI-labs forskelligt, ikke som samme væddemål.",
+      "analysis": "Anthropics lavere tab gør en høj pris lettere at forsvare, mens OpenAIs tab nu kræver en forklaring.",
+      "topics": [
+        "ai",
+        "investeringer",
+        "usa"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 65,
+        "novelty": 75,
+        "sourceQuality": 70,
+        "personalRelevance": 80,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "OpenAI har sænket sit værdiansættelsesmål fra 1.400 til 1.250 mia. dollar og runde-målet fra 30 til op til 20 mia. dollar, efter Anthropics Nasdaq-debut til 1.500 mia. dollar.",
+          "sourceUrls": [
+            "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "OpenAI struggles to close $20 billion round after cutting valuation",
+          "publisher": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+          "publishedAt": "2026-12-01T12:11:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/02-35b234b7.jpg",
+        "credit": "GeekWire Photo / Todd Bishop",
+        "alt": "OpenAI-direktør Sam Altman (til højre) sammen med AWS-direktør Matt Garman på scenen ved AWS re:Invent",
+        "sourceUrl": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
+        "origin": "coverage",
+        "fingerprint": "80416565654c6c258255d45454cc6c6c01c4d4d4c2d2cc6c80a2a4c2c292cc4c8001a2a2852a944e00028001a2013956",
+        "lookedAt": "80416565654c6c258255d45454cc6c6c01c4d4d4c2d2cc6c80a2a4c2c292cc4c8001a2a2852a944e00028001a2013956",
+        "originalUrl": "https://cdn.geekwire.com/wp-content/uploads/2026/12/altman-garman.jpg",
+        "focus": {
+          "x": 0.125,
+          "y": 0.061
+        }
+      }
+    },
+    {
+      "id": "story-infleqtion-2026-12-02",
+      "eventKey": "infleqtion-nvaqc-neutral-atom-2026-12",
+      "materialFacts": [
+        "Infleqtions Sqale-neutral-atom-kvantecomputer installeres på Nvidias NVAQC",
+        "Kobles til Nvidia GB200 NVL72 via NVQLink",
+        "Første neutral-atom-QPU på centret",
+        "Infleqtion grundlagt 2007 i Colorado"
+      ],
+      "section": "Quantum",
+      "headline": "Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center",
+      "primarySourceUrl": "https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center/",
+      "subheadline": "Nvidia kobler sit første neutral-atom-kvantesystem til sin GPU-forskning.",
+      "body": [
+        "Infleqtion installerer sin Sqale-kvantecomputer med neutrale atomer på Nvidias Accelerated Quantum Research Center, koblet til en GB200 NVL72-maskine via NVQLink. Forskerne bruger Nvidias CUDA-Q til kvantefejlretning og hybrid GPU-kvante-udvikling."
+      ],
+      "whyItMatters": "GPU-producenter ser nu kvantehardware som en del af fremtidens regnecentre, ikke en konkurrent.",
+      "analysis": "Nvidia får et konkret kvante-aktiv midt i kursrallyet, Infleqtion får adgang til Nvidias udviklere.",
+      "topics": [
+        "quantum",
+        "ai",
+        "deeptech"
+      ],
+      "entities": [
+        "Infleqtion",
+        "Nvidia"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 50,
+        "novelty": 70,
+        "sourceQuality": 65,
+        "personalRelevance": 70,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Infleqtion installerer sin Sqale-neutral-atom-kvantecomputer på Nvidias Accelerated Quantum Research Center, koblet til en GB200 NVL72-maskine via NVQLink.",
+          "sourceUrls": [
+            "https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center/",
+            "https://infleqtion.com/newsroom/announcements/infleqtion-neutral-atom-quantum-computer-at-nvidia-nvaqc/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Infleqtion to Install Neutral-Atom Quantum Computer at NVIDIA Research Center",
+          "publisher": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/01/infleqtion-install-neutral-atom-quantum-computer-nvidia-research-center/",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quantum Supercomputing",
+          "publisher": "Infleqtion",
+          "url": "https://infleqtion.com/newsroom/announcements/infleqtion-neutral-atom-quantum-computer-at-nvidia-nvaqc/",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_16-19.png",
+          "fingerprint": "000044c96a1b3fff0021858de95967ff00229d8c6ab9a73f00439d8d4b4997ff00a5140dcd4ca59340215ec4855ca453",
+          "reason": "logo-or-card"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/03-d467a3e4.jpg",
+        "credit": "Kilde: Infleqtion",
+        "alt": "Infleqtions glascelle med neutrale atomer monteret på kvantehardware",
+        "sourceUrl": "https://infleqtion.com/about/",
+        "origin": "source",
+        "fingerprint": "052d353697d972e60524243697d9f1e6242426271791d0e2266666663393c8f36e666666333b8a90cbcbe7c3733b323c",
+        "lookedAt": "052d353697d972e60524243697d9f1e6242426271791d0e2266666663393c8f36e666666333b8a90cbcbe7c3733b323c",
+        "originalUrl": "https://infleqtion.com/wp-content/uploads/2026/09/AboutINFQ707x478.jpg",
+        "focus": {
+          "x": 0.289,
+          "y": 0.057
+        }
+      }
+    },
+    {
+      "id": "story-eu-aiact-2026-12-02",
+      "eventKey": "eu-ai-act-nudifier-ban-effective-2026-12",
+      "materialFacts": [
+        "Fra 2. december forbyder AI-forordningen nudificerings-apps og AI-CSAM",
+        "Bøder op til 35 mio. euro eller 7 pct. af global omsætning",
+        "Ingen overgangsperiode for eksisterende produkter",
+        "Del af forenklingspakken fra maj 2026"
+      ],
+      "section": "EU-regulering",
+      "headline": "EU AI nudify app ban puts image model safeguards to the test on December 2",
+      "primarySourceUrl": "https://startupfortune.com/eu-ai-nudify-app-ban-puts-image-model-safeguards-to-the-test-on-december-2/",
+      "subheadline": "Forbud mod nudificerings-apps i AI-forordningen træder i kraft i dag.",
+      "body": [
+        "Fra 2. december forbyder AI-forordningen apps, der uden samtykke genererer intime billeder af en identificerbar person, samt AI-genereret børnemisbrugsmateriale. Bøder op til 35 mio. euro eller 7 pct. af omsætning. Ingen overgangsperiode. Del af forenklingspakken fra maj 2026; Kommissionen vil håndhæve fra dag ét."
+      ],
+      "whyItMatters": "Det er den første håndfaste prøve på, om EU's nye håndhævelse bider.",
+      "analysis": "Uden overgang skal ethvert billedmodel-produkt i EU have fjernet funktionen nu, ikke når det passer udbyderen.",
+      "topics": [
+        "ai",
+        "eu",
+        "regulering"
+      ],
+      "entities": [
+        "Europa-Kommissionen",
+        "EU"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 55,
+        "novelty": 50,
+        "sourceQuality": 65,
+        "personalRelevance": 55,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Fra 2. december 2026 forbyder AI-forordningen nudificerings-apps og AI-genereret misbrugsmateriale af børn, med bøder op til 35 mio. euro eller 7 pct. af global omsætning.",
+          "sourceUrls": [
+            "https://startupfortune.com/eu-ai-nudify-app-ban-puts-image-model-safeguards-to-the-test-on-december-2/",
+            "https://www.europarl.europa.eu/news/en/press-room/20260427IPR42011/ai-act-deal-on-simplification-measures-ban-on-nudifier-apps"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EU AI nudify app ban puts image model safeguards to the test on December 2",
+          "publisher": "Startup Fortune",
+          "url": "https://startupfortune.com/eu-ai-nudify-app-ban-puts-image-model-safeguards-to-the-test-on-december-2/",
+          "publishedAt": "2026-11-28T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "AI Act: deal on simplification measures, ban on \"nudifier\" apps",
+          "publisher": "European Parliament",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20260427IPR42011/ai-act-deal-on-simplification-measures-ban-on-nudifier-apps",
+          "publishedAt": "2026-04-27T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://startupfortune.com/wp-content/uploads/2026/11/grok-spacex-ai-act.jpg",
+          "fingerprint": "6f6e4759795b1b9b6f6e2f5ab8d80a196fef2f5975594b394bdb4b5974745959db538d99b4b499d9d9e64d1cb23616d8",
+          "reason": "stock-or-ai"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/04-2626130a.jpg",
+        "credit": "Kilde: Silicon Republic",
+        "alt": "Henna Virkkunen, EU-Kommissionens næstformand med ansvar for tech-politik, taler ved European Parliament",
+        "sourceUrl": "https://www.siliconrepublic.com/enterprise/eu-agrees-to-simpler-ai-rules-and-complete-nudification-ban",
+        "origin": "coverage",
+        "fingerprint": "6bcb8b1b0b1b191a494bcb19091919194a4b4d19010d191d5b45250d010d1c1c5985320404060c1c846d160608020e0c",
+        "lookedAt": "6bcb8b1b0b1b191a494bcb19091919194a4b4d19010d191d5b45250d010d1c1c5985320404060c1c846d160608020e0c",
+        "originalUrl": "https://www.siliconrepublic.com/wp-content/uploads/2025/10/Henna-Virkkunen_2025.jpg",
+        "focus": {
+          "x": 0.668,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-eifo-bii-2026-12-02",
+      "eventKey": "eifo-bii-deeptech-partnership-2026-11",
+      "materialFacts": [
+        "EIFO afsætter 255 mio. kr. over tre år sammen med BII",
+        "Over 50 startups i målgruppen",
+        "Anden fase: op til 13 mio. kr. pr. selskab (8 mio. lån, 5 mio. egenkapital)",
+        "EIFO har tidligere investeret i 23 BII-relaterede selskaber"
+      ],
+      "section": "Dansk erhverv",
+      "headline": "EIFO vil investere en kvart milliard i startups fra BII",
+      "primarySourceUrl": "https://via.ritzau.dk/pressemeddelelse/15316346/eifo-vil-investere-en-kvart-milliard-i-startups-fra-bii?lang=da",
+      "subheadline": "255 mio. kr. over tre år skal give over 50 danske startups bedre vilkår.",
+      "body": [
+        "EIFO og BioInnovation Institute (BII) afsætter 255 mio. kr. over tre år til over 50 startups fra BIIs innovationsmiljø. I anden fase kan selskaber få op til 13 mio. kr.: 8 mio. som lån fra BII, 5 mio. som egenkapital fra EIFO. Dækker life science, biosolutions, grøn teknologi, sundhedsteknologi, AI og quantum."
+      ],
+      "whyItMatters": "Det er en konkret, beløbssat udvidelse af kapitalkæden fra forskning til marked.",
+      "analysis": "Beløbet er mindre end Tekever-investeringen i Odense, men rammer en bredere base af tidlige selskaber.",
+      "topics": [
+        "danmark",
+        "deeptech",
+        "investeringer"
+      ],
+      "entities": [
+        "EIFO",
+        "BioInnovation Institute"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 55,
+        "novelty": 65,
+        "sourceQuality": 60,
+        "personalRelevance": 85,
+        "contrast": 10
+      },
+      "claims": [
+        {
+          "text": "EIFO afsætter 255 mio. kr. over tre år i partnerskab med BioInnovation Institute til over 50 deeptech- og life science-startups.",
+          "sourceUrls": [
+            "https://via.ritzau.dk/pressemeddelelse/15316346/eifo-vil-investere-en-kvart-milliard-i-startups-fra-bii?lang=da"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EIFO vil investere en kvart milliard i startups fra BII",
+          "publisher": "Ritzau",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15316346/eifo-vil-investere-en-kvart-milliard-i-startups-fra-bii?lang=da",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "EIFO and BII Launch New Partnership: Allocate Hundreds of Millions to Startups",
+          "publisher": "TechSavvy",
+          "url": "https://techsavvy.media/en/eifo-and-bii-launch-new-partnership-allocate-hundreds-of-millions-to-startups/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/05-2d4cdc3d.jpg",
+        "credit": "Kilde: Ritzau",
+        "alt": "Jens Nielsen, adm. direktør i BII (tv), og Peder Lundquist, adm. direktør i EIFO, ved lanceringen af partnerskabet",
+        "sourceUrl": "https://via.ritzau.dk/pressemeddelelse/15316346/eifo-vil-investere-en-kvart-milliard-i-startups-fra-bii?lang=da",
+        "origin": "article",
+        "fingerprint": "4b363662f2f6666649266663f3d6f666662666d5d5d6d666e727f3d1d5f6d6d66767d3d2b2b292d267e59392923a7b13",
+        "lookedAt": "4b363662f2f6666649266663f3d6f666662666d5d5d6d666e727f3d1d5f6d6d66767d3d2b2b292d267e59392923a7b13",
+        "originalUrl": "https://via.ritzau.dk/data/images/public/13560118/15316346/4ede858d-eb12-42c9-9d8c-10aa0cb3a3e8-w_960.jpg",
+        "focus": {
+          "x": 0.711,
+          "y": 0.129
+        }
+      }
+    },
+    {
+      "id": "story-gaza-2026-12-02",
+      "eventKey": "gaza-stabilization-force-deaths-2026-12",
+      "materialFacts": [
+        "Mindst fem dræbt af israelsk beskydning 1. december",
+        "Netanyahu godkendte søndag en pilotudrulning af International Stabilization Force",
+        "Hamas accepterer at opmagasinere våben, kræver først israelsk overholdelse af 2025-aftalen",
+        "Over 1.700 dræbt siden våbenhvilen, siger Gazas sundhedsministerium"
+      ],
+      "section": "Mellemøsten",
+      "headline": "Israeli fire kills five in Gaza despite deal to send in foreign peacekeepers",
+      "primarySourceUrl": "https://www.al-monitor.com/originals/2026/12/israeli-fire-kills-five-gaza-despite-deal-send-foreign-peacekeepers",
+      "subheadline": "Mindst fem dræbt, samme uge Israel godkender en første, begrænset fredsstyrke.",
+      "body": [
+        "Israelsk beskydning dræbte mindst fem palæstinensere i Gaza 1. december, siger sundhedsmyndighederne der. Netanyahu godkendte søndag en pilotudrulning af en USA-støttet stabiliseringsstyrke. Hamas accepterer at opmagasinere våben, men kræver først israelsk overholdelse af 2025-aftalen. Over 1.700 er dræbt siden våbenhvilen."
+      ],
+      "whyItMatters": "En 'våbenhvile' på papiret har ikke stoppet dødelig ild.",
+      "analysis": "Uenigheden om rækkefølgen - afvæbning før eller efter tilbagetrækning - har blokeret planen siden 2025.",
+      "topics": [
+        "mellemøsten",
+        "krig",
+        "humanitært"
+      ],
+      "entities": [
+        "Israel",
+        "Hamas",
+        "Benjamin Netanyahu",
+        "Donald Trump",
+        "Gaza"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 85,
+        "decisionValue": 25,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "personalRelevance": 10,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Israelsk beskydning dræbte mindst fem palæstinensere 1. december ifølge sundhedsmyndighederne i Gaza, samme dag som en pilotudrulning af en international stabiliseringsstyrke er godkendt.",
+          "sourceUrls": [
+            "https://www.al-monitor.com/originals/2026/12/israeli-fire-kills-five-gaza-despite-deal-send-foreign-peacekeepers"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Israeli fire kills five in Gaza despite deal to send in foreign peacekeepers",
+          "publisher": "Al-Monitor (Reuters)",
+          "url": "https://www.al-monitor.com/originals/2026/12/israeli-fire-kills-five-gaza-despite-deal-send-foreign-peacekeepers",
+          "publishedAt": "2026-12-01T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/06-2b10042c.jpg",
+        "credit": "Kilde: Al-Monitor (Reuters)",
+        "alt": "Funeral of Shorouq Ashour, 30, and Sila Ashour, 5, who were killed in an Israeli strike, according to medics, in Khan Younis",
+        "sourceUrl": "https://www.al-monitor.com/originals/2026/12/israeli-fire-kills-five-gaza-despite-deal-send-foreign-peacekeepers",
+        "origin": "article",
+        "fingerprint": "8363972767e2bcfc0347976767e3bcbc23c2136767e1e4bc630213e7e7e1e16c431b33e7c7e5d5640b13f3c3c7e2d4b0",
+        "lookedAt": "8363972767e2bcfc0347976767e3bcbc23c2136767e1e4bc630213e7e7e1e16c431b33e7c7e5d5640b13f3c3c7e2d4b0",
+        "originalUrl": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-01T134217Z_1_LYNXMPEMB03CI_RTROPTP_3_ISRAEL-PALESTINIANS-GAZA.JPG?h=aba66419&itok=AzgIBYKD",
+        "focus": {
+          "x": 0.536,
+          "y": 0.304
+        }
+      }
+    },
+    {
+      "id": "story-dsrb-2026-12-02",
+      "eventKey": "defence-security-resilience-bank-founded-2026-11",
+      "materialFacts": [
+        "Ni lande underskrev stiftelsesaftalen 30. november i Luxembourg",
+        "100 mia. euro i autoriseret kapital",
+        "Hovedkvarter i Canada, europæisk hub i Luxembourg",
+        "Drift ventes i 2027 efter ratifikation"
+      ],
+      "section": "Forsvar og finans",
+      "headline": "Ukraine and Eight Other Nations Launch €100 Billion Defence, Security and Resilience Bank",
+      "primarySourceUrl": "https://militarnyi.com/en/news/ukraine-and-eight-other-nations-launch-100-billion-defence-bank/",
+      "subheadline": "Ni lande stiftede 30. november en ny forsvarsbank i Luxembourg.",
+      "body": [
+        "Ni lande - bl.a. Ukraine, Canada, Belgien og Tyrkiet - underskrev 30. november stiftelsesaftalen for Defence, Security and Resilience Bank i Luxembourg. Banken får 100 mia. euro i kapital, hovedkvarter i Canada og hub i Luxembourg. Skal trække kapital til forsvarsproduktion, operationel i 2027."
+      ],
+      "whyItMatters": "Forsvarsopbygningen finansieres i stigende grad via nye institutioner, ikke kun budgetter.",
+      "analysis": "Hovedkvarter i Canada frem for EU holder banken uden for EU's traktatbegrænsninger på forsvarsudlån.",
+      "topics": [
+        "forsvar",
+        "finans",
+        "geopolitik"
+      ],
+      "entities": [
+        "Ukraine",
+        "Canada",
+        "Luxembourg"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 45,
+        "novelty": 75,
+        "sourceQuality": 55,
+        "personalRelevance": 50,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Ni lande, inkl. Ukraine og Canada, underskrev 30. november i Luxembourg stiftelsesaftalen for Defence, Security and Resilience Bank med 100 mia. euro i autoriseret kapital.",
+          "sourceUrls": [
+            "https://militarnyi.com/en/news/ukraine-and-eight-other-nations-launch-100-billion-defence-bank/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ukraine and Eight Other Nations Launch €100 Billion Defence, Security and Resilience Bank",
+          "publisher": "Militarnyi",
+          "url": "https://militarnyi.com/en/news/ukraine-and-eight-other-nations-launch-100-billion-defence-bank/",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/07-289231b3.jpg",
+        "credit": "AP Photo/Virginia Mayo (via Al Jazeera)",
+        "alt": "Repræsentanter fra Grækenland, Luxembourg, Canada, Tyrkiet, Letland og Ukraine ved underskrivelsen af chartret for Defence, Security and Resilience Bank i Luxembourg",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank",
+        "origin": "coverage",
+        "fingerprint": "3f3e9e96a7b6929b3f3eae1625b6b25b7f2f2e032525335b6f7f2bab56653331af6f2923562c3731afef6939d764f522",
+        "lookedAt": "3f3e9e96a7b6929b3f3eae1625b6b25b7f2f2e032525335b6f7f2bab56653331af6f2923562c3731afef6939d764f522",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0dcdc1b68b7-1796066753.jpg?w=770&resize=770%2C513&quality=80",
+        "focus": {
+          "x": 0.295,
+          "y": 0.021
+        }
+      }
+    },
+    {
+      "id": "story-neuralink-2026-12-02",
+      "eventKey": "neuralink-link-pivotal-trial-als-2026-11",
+      "materialFacts": [
+        "FDA godkender LINK Pivotal Study",
+        "20 ALS-deltagere skal styre enheder med tanken",
+        "Bygger på 30+ deltagere i tidligere forsøg i USA, Canada og Storbritannien",
+        "Tilmelding åben nu"
+      ],
+      "section": "Biotech",
+      "headline": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patients",
+      "primarySourceUrl": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/",
+      "subheadline": "Første pivotale forsøg med en hjerne-computer-grænseflade i USA er godkendt.",
+      "body": [
+        "FDA har godkendt Neuralinks LINK Pivotal Study - det første pivotale forsøg med en implantabel hjerne-computer-grænseflade i USA. Studiet tester, om 20 ALS-patienter kan styre enheder med tanken, og bygger på 30+ deltagere i tidligere forsøg i USA, Canada og Storbritannien."
+      ],
+      "whyItMatters": "En pivotal status er den kliniske milepæl, der går forud for en kommerciel FDA-godkendelse.",
+      "analysis": "Konkurrenter måles nu op mod, hvor tæt de er på samme status, ikke kun antal implanterede patienter.",
+      "topics": [
+        "biotech",
+        "deeptech"
+      ],
+      "entities": [
+        "Neuralink",
+        "FDA"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 35,
+        "novelty": 65,
+        "sourceQuality": 70,
+        "personalRelevance": 45,
+        "contrast": 15
+      },
+      "claims": [
+        {
+          "text": "FDA har godkendt Neuralinks LINK Pivotal Study, det første pivotale forsøg med en implantabel hjerne-computer-grænseflade i USA, for 20 ALS-patienter.",
+          "sourceUrls": [
+            "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/",
+            "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patients",
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/",
+          "publishedAt": "2026-11-25T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study",
+          "publisher": "Neuralink",
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+          "publishedAt": "2026-11-25T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/08-24ca29e1.jpg",
+        "credit": "Neuralink (via X), gengivet af Interesting Engineering",
+        "alt": "Neuralinks hjerneimplantat-chips under samling",
+        "sourceUrl": "https://interestingengineering.com/health/neuralink-fda-approval-link-pivotal-brain-implant-trial",
+        "origin": "coverage",
+        "fingerprint": "6c6e58cc8fb9db5e6c67d88e8f3989db66cd98c60d5a2999e78d384fad5a0d3dc69c38cf2cb38d2c063c69854e73996e",
+        "lookedAt": "6c6e58cc8fb9db5e6c67d88e8f3989db66cd98c60d5a2999e78d384fad5a0d3dc69c38cf2cb38d2c063c69854e73996e",
+        "originalUrl": "https://cms.interestingengineering.com/wp-content/uploads/2026/10/Untitled-Design-55-1.jpg",
+        "focus": {
+          "x": 0.9,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://content.neuralink.com/images/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/preview.jpg",
+          "fingerprint": "0000000c4101407b000000041111c07900000404851040500000040692120400000006069250008000000616231b1000",
+          "reason": "chart-or-text-card"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "headline": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "text": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "publisher": "CNBC",
+      "section": "USA",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "Lukket høring i Repræsentanternes Hus varede over otte timer; demokraten Hakeem Jeffries siger, Huang 'ikke har været så åbenhjertig', som sagen kræver. Offentlig høring i Senatets bankudvalg ventes torsdag.",
+      "topics": [
+        "usa",
+        "ai"
+      ]
+    },
+    {
+      "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+      "text": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "publisher": "TechCrunch",
+      "section": "AI",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "1,1 billioner parametre, mixture-of-experts med 55 mia. aktive parametre og en kontekst på 1 mio. tokens; kører på Amazons eget Trainium3-chip.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "headline": "Amazon is entering the AI price wars—and taking direct aim at AI giants",
+      "text": "Amazon is entering the AI price wars—and taking direct aim at AI giants",
+      "url": "https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model",
+      "publisher": "Axios",
+      "section": "AI",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "Ergo Turbo når op til 2.200 tokens i sekundet på det nye Trainium3SR-chipsystem - et tal fra Amazon selv, uden uafhængig benchmark.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "headline": "With 'Greenlight,' AWS is using math to keep AI agents from going rogue",
+      "text": "With 'Greenlight,' AWS is using math to keep AI agents from going rogue",
+      "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/",
+      "publisher": "GeekWire",
+      "section": "AI",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "Automatiseret ræsonnement omsætter regler til deterministisk logik, der godkender eller blokerer en agents handlinger, før de udføres.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "headline": "Apple Announces Agreements With CNN, BBC, AP And Other News Publishers For Use Of Content In Siri AI",
+      "text": "Apple Announces Agreements With CNN, BBC, AP And Other News Publishers For Use Of Content In Siri AI",
+      "url": "https://deadline.com/2026/11/apple-cnn-ai-partnership-1237235295/",
+      "publisher": "Deadline",
+      "section": "AI",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "Over 20 udgivere, inklusive AP, BBC og CNN; Siri skal citere kilderne og linke til dem, de kommercielle vilkår er ikke offentliggjort.",
+      "topics": [
+        "ai",
+        "medier"
+      ]
+    },
+    {
+      "headline": "Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI",
+      "text": "Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI",
+      "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+      "publisher": "GOV.UK",
+      "section": "Politik",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "summary": "Nyt AI-kabinetudvalg under Burnham selv, yderligere 500 mio. pund til test af frontier-AI, og forslag om et 'Manchester-kompromis' under Storbritanniens G20-formandskab i 2027.",
+      "topics": [
+        "ai",
+        "politik"
+      ]
+    },
+    {
+      "headline": "AI data startup Eon raises $250M at $7B valuation",
+      "text": "AI data startup Eon raises $250M at $7B valuation",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "publisher": "TechCrunch",
+      "section": "Investeringer",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "Runden ledes af Georgian, der kun investerer i seks selskaber om året.",
+      "topics": [
+        "ai",
+        "investeringer"
+      ]
+    },
+    {
+      "headline": "Etched Seeks a $40B Valuation, 1.9x Its August Round: WSJ",
+      "text": "Etched Seeks a $40B Valuation, 1.9x Its August Round: WSJ",
+      "url": "https://fourweekmba.com/ai-etched-seeks-a-40b-valuation-1-9x-its-august-round-wsj/",
+      "publisher": "FourWeekMBA (WSJ)",
+      "section": "Investeringer",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "Khosla Ventures leder runden; værdiansættelsen er næsten fordoblet fra 21 mia. dollar i august, kun 105 dage tidligere.",
+      "topics": [
+        "ai",
+        "investeringer"
+      ]
+    },
+    {
+      "headline": "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock",
+      "text": "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock",
+      "url": "https://www.unite.ai/anthropic-launches-claude-managed-agents-beta-on-amazon-bedrock/",
+      "publisher": "Unite.AI",
+      "section": "AI",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "summary": "AWS drifter og fakturerer tjenesten, mens AWS IAM styrer adgang - målrettet lange, asynkrone agent-opgaver.",
+      "topics": [
+        "ai"
+      ]
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "opsparingsoverskuddets-tyngde",
+    "title": "Opsparingsoverskuddets tyngde",
+    "thesis": "Realrenten i Danmark forbliver lav i dette årti, fordi aldrende årgange sparer mere, end virksomhederne vil investere.",
+    "horizon": "inden for ti år",
+    "body": [
+      "Flere ældre opsparere og færre unge låntagere øger opsparingen hurtigere end investeringslysten; renten balancerer dem."
+    ],
+    "uncertainty": "Tesen er forkert, hvis realrenten i Danmark eller euroområdet stiger markant i de kommende år uden en tilsvarende stigning i investeringsefterspørgslen - det ville vise, at andre kræfter end demografien dominerer renteniveauet.",
+    "topics": [
+      "økonomi",
+      "demografi",
+      "renter"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-fryer-econtalk-2026-12-02",
+      "tier": "featured",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "available",
+      "title": "Roland Fryer's Relentless Search for Truth",
+      "creator": "Russ Roberts med Roland Fryer",
+      "provider": "EconTalk / Econlib",
+      "url": "https://www.econtalk.org/roland-fryers-relentless-search-for-truth",
+      "availability": "Gratis og offentligt tilgængelig lydfil og transskription på econtalk.org",
+      "commitment": "ca. 67 min",
+      "description": "Harvard-økonomen Roland Fryer taler med Russ Roberts om den nye Carob Trust Prize for Academic Courage - en kontant pris på 1 mio. dollar til forskere, der følger data, uanset hvor ubekvemt resultatet er, støttet af investor Bill Ackman.",
+      "rationale": "Analytisk, empirisk økonomi findes ikke i hans 74 læste titler, og Fryers sag - at akademisk mod kræver et konkret incitament, ikke bare god vilje - er en påstand, man kan være uenig i efter at have hørt argumentet, ikke en ny vinkel på et emne, han allerede følger.",
+      "topics": [
+        "økonomi",
+        "akademi"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-02/r01-20d07961.jpg",
+        "credit": "Kilde: Wikimedia Commons",
+        "alt": "Roland Fryer, professor i økonomi ved Harvard University",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Roland_Fryer",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Roland_G._Fryer_%2810009616%29_%28cropped%29.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec-claude-projects-2026-12-02",
+      "tier": "short",
+      "mode": "read",
+      "kind": "nyhed om værktøj",
+      "status": "new",
+      "title": "Claude Projects Now in Beta for Team and Enterprise Plans",
+      "provider": "Emergent",
+      "url": "https://emergent.sh/news/claude-projects-now-beta-team-enterprise",
+      "note": "Anthropic udvider arbejdsrum-funktionen Claude Projects til team- og enterprise-kunder i beta fra 1. december - relevant hvis han vil strukturere egne analyser i Claude.",
+      "topics": [
+        "ai",
+        "værktøj"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-stratechery-eero-2026-12-02",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "creator": "Ben Thompson",
+      "provider": "Stratechery",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption",
+      "note": "Thompsons argument for, hvorfor den reelle forretningsmulighed for frontier-labs ligger i selv at levere AI-software, ikke kun modellerne under den.",
+      "topics": [
+        "ai",
+        "forretning"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-quantum-insider-2026-12-02",
+      "tier": "short",
+      "mode": "read",
+      "kind": "artikel",
+      "status": "new",
+      "title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+      "provider": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+      "note": "Konkret tal, der supplerer dagens Infleqtion-historie: hvor meget GPU-acceleration reelt flytter på kvantefejlretning.",
+      "topics": [
+        "quantum",
+        "ai"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 90,
+    "freshness": 90,
+    "novelty": 75,
+    "perspectiveBalance": 80,
+    "render": 100
+  }
+}
