@@ -1,0 +1,1117 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2026-12-03-01",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:30:00.000Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief - 3. december 2026",
+  "dek": "NSA og otte techgiganter om AI og kryptografi, dansk kvanterekord, 1,2 mia. dollar til Jeff Deans nye startup - og to historier udenfor feltet.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-nsa-pqc-2026-12-03",
+      "eventKey": "nsa-pqc-advisory-ai-disclosure-joint-statement-2026-12",
+      "materialFacts": [
+        "NSA, CISA og ONCD opfordrede 2. dec. 2026 til hurtigere skifte til CNSA 2.0.",
+        "Otte techselskaber bakkede op i en fælles erklæring samme dag.",
+        "NSA vurderer selv, at fundene ikke udgør en umiddelbar og udbredt trussel.",
+        "Kryptografer kalder vejledningen vag."
+      ],
+      "section": "Sikkerhed og AI",
+      "headline": "NSA urges 'immediate' shift to post-quantum encryption for National Security Systems",
+      "primarySourceUrl": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+      "subheadline": "Otte techselskaber bakker op, efter AI-fund fik NSA til at kræve hastigere kryptoskifte.",
+      "body": [
+        "NSA, CISA og ONCD opfordrede 2. dec. til hurtigere skifte til CNSA 2.0, efter AI-selskaber har indberettet fund, der påvirker visse kryptosystemer. Otte selskaber, bl.a. Anthropic, Google og OpenAI, bakkede op i en fælles erklæring."
+      ],
+      "whyItMatters": "Første gang en sikkerhedsmyndighed kobler AI-selskabers egen forskning til en national kryptografi-varsling.",
+      "analysis": "Ingen offentliggør fundet - gabet mellem alvor og det efterprøvelige er historien.",
+      "counterpoint": "Valsorda og andre kryptografer kalder vejledningen vag; truslen kræver ingen kvantecomputer.",
+      "topics": [
+        "ai",
+        "quantum",
+        "sikkerhed",
+        "usa"
+      ],
+      "entities": [
+        "NSA",
+        "CISA",
+        "ONCD",
+        "Anthropic",
+        "OpenAI",
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Apple",
+        "Cloudflare",
+        "Oracle",
+        "Filippo Valsorda"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 88,
+        "decisionValue": 75,
+        "novelty": 85,
+        "sourceQuality": 85,
+        "personalRelevance": 85,
+        "contrast": 80
+      },
+      "claims": [
+        {
+          "text": "NSA, CISA og ONCD opfordrede 2. dec. 2026 til hurtigere overgang til CNSA 2.0, efter frontier-AI-selskaber indberettede fund, der påvirker visse kryptosystemers sikkerhed.",
+          "sourceUrls": [
+            "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Otte selskaber (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) udsendte en fælles erklæring til støtte for omstillingen.",
+          "sourceUrls": [
+            "https://www.anthropic.com/news",
+            "https://openai.com/index/joint-statement-post-quantum-cryptography"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Kryptografen Filippo Valsorda kalder vejledningen vag og peger på, at den foreslåede trussel ikke kræver en kvantecomputer.",
+          "sourceUrls": [
+            "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "NSA urges 'immediate' shift to post-quantum encryption for National Security Systems",
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Anthropic News",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "NSA cites AI discoveries in encryption warning - and a cryptographer says the threat may not require quantum computers",
+          "publisher": "VentureBeat",
+          "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/01-1c394640.jpg",
+        "credit": "Foto: Patrick Semansky / AP",
+        "alt": "Arkivfoto af NSA's hovedkvarter i Fort Meade, Maryland",
+        "sourceUrl": "https://www.npr.org/tags/457782624/bulk-collection/archive",
+        "origin": "coverage",
+        "fingerprint": "d9ffdc707a66a640fdffd8717a662741fdff98f0fb466781ef9d99a0fbcbe323fd1d9c6059cdcb633dbc3868dd9d89ca",
+        "lookedAt": "d9ffdc707a66a640fdffd8717a662741fdff98f0fb466781ef9d99a0fbcbe323fd1d9c6059cdcb633dbc3868dd9d89ca",
+        "originalUrl": "https://media.npr.org/assets/img/2015/11/29/nsa_wide-e4b929ad9a827bf5d527a6d0ef62727817fc7f19.jpg?s=1400",
+        "focus": {
+          "x": 0.864,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/09/GettyImages-1335905020-e1726063101640.jpg",
+          "fingerprint": "fbf3e5c5c7b3bbfffbf3e7d5d7333bfffbf76696927379fff1f6e69292737969f3f3e23233b35159f3c3e3231171d1d9",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://images.ctfassets.net/jdtwqhzvc2n1/1glFk24tUXbUIjPpGKMc8L/5d0e46e5b1f8094e2ad4ff3410194d9d/Gemini_Generated_Image_l37kibl37kibl37k.jpeg?w=1200&h=675&fit=fill&f=center&q=80",
+          "fingerprint": "f171b5236363787c617036636363617cf074376363c3617cf036a7e143c1c1d874376169c1d1c0e0b7e76449c89198c2",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+          "fingerprint": "10000248a82ff73f88000355196bb7ff840009d45a5ba7ff40010952a8c927774019845a2ad9a77b2000089ba99814a3",
+          "reason": "chart-or-text-card"
+        },
+        {
+          "url": "https://media.defense.gov/2019/May/31/2002138559/1088/820/0/190520-D-IM742-2207.JPG",
+          "fingerprint": "00001e0b0990099200001b090888901101043b0908581001006c3b0c1808180400792d0c180d182cca7d058c1c1dcc29",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "story-discovery-loop-2026-12-03",
+      "eventKey": "discovery-loop-seed-round-jeff-dean-2026-12",
+      "materialFacts": [
+        "Discovery Loop lukkede en seed-runde på 1,2 mia. dollar.",
+        "Runden er ledet af Radical Ventures og Khosla Ventures.",
+        "Alphabet, Hinton og LeCun er blandt investorerne.",
+        "Selskabet, grundlagt august 2026, bygger AI-agenter til forskning."
+      ],
+      "section": "AI og venturekapital",
+      "headline": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+      "primarySourceUrl": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "subheadline": "1,2 mia. dollar til Jeff Deans fire måneder gamle AI-forskningsstartup.",
+      "body": [
+        "Discovery Loop, grundlagt i august af Jeff Dean og tre tidligere Google-kolleger, lukkede en seed-runde på 1,2 mia. dollar ledet af Radical Ventures og Khosla Ventures. Alphabet, Hinton og LeCun er blandt investorerne i det amerikanske selskab, der bygger AI-agenter til forskning."
+      ],
+      "whyItMatters": "Beløbet er en af de største seed-runder nogensinde og viser kapitalens nye fokus på AI-forskere, ikke kun AI-produkter.",
+      "analysis": "At Alphabet investerer i stjerneforskerens konkurrent viser, hvor løst AI-talent sidder i selskaberne.",
+      "topics": [
+        "ai",
+        "investeringer",
+        "usa"
+      ],
+      "entities": [
+        "Jeff Dean",
+        "Discovery Loop",
+        "Radical Ventures",
+        "Khosla Ventures",
+        "Alphabet",
+        "Geoffrey Hinton",
+        "Yann LeCun",
+        "Sanjay Ghemawat",
+        "Oriol Vinyals",
+        "Quoc Le"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 70,
+        "novelty": 80,
+        "sourceQuality": 75,
+        "personalRelevance": 85,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Discovery Loop lukkede en seed-runde på 1,2 mia. dollar ledet af Radical Ventures og Khosla Ventures, med deltagelse af Alphabet, Geoffrey Hinton og Yann LeCun.",
+          "sourceUrls": [
+            "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "publishedAt": "2026-12-02T21:42:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises US$1.2 billion in seed round",
+          "publisher": "CTV News",
+          "url": "https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/02-b350f5a9.jpg",
+        "credit": "Kilde: TechCrunch",
+        "alt": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+        "sourceUrl": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "origin": "article",
+        "fingerprint": "dce6666666a68c0cde67626266e68c0cbf63436263e3ae8e67e3c3c363e3270ce3c1c1c1c1c1414de3899181c2c3c154",
+        "lookedAt": "dce6666666a68c0cde67626266e68c0cbf63436263e3ae8e67e3c3c363e3270ce3c1c1c1c1c1414de3899181c2c3c154",
+        "originalUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
+        "focus": {
+          "x": 0.143,
+          "y": 0.679
+        }
+      }
+    },
+    {
+      "id": "story-sparrow-quantum-2026-12-03",
+      "eventKey": "sparrow-quantum-spin-photon-entanglement-2026-12",
+      "materialFacts": [
+        "Sparrow Quantum demonstrerede en halvlederkomponent med alle nøglemål over 90 pct.",
+        "Samarbejde med Niels Bohr Institutet og Ruhr-Universität Bochum.",
+        "Resultatet er et ikke-fagfællebedømt arXiv-preprint.",
+        "Sparrow Flock-processor er planlagt til 2027."
+      ],
+      "section": "Dansk kvanteteknologi",
+      "headline": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
+      "primarySourceUrl": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+      "subheadline": "Dansk kvantefirma når 90 pct. på alle nøglemål i én halvlederkomponent.",
+      "body": [
+        "Sparrow Quantum har med Niels Bohr Institutet og Ruhr-Universität Bochum demonstreret en halvlederkomponent, der leverer sammenfiltret lys på bestilling, med alle nøglemål over 90 pct. - en standard intet andet solid-state-device har nået. Resultatet er et ikke-fagfællebedømt preprint."
+      ],
+      "whyItMatters": "Komponenten kan erstatte 100-1.000 fotonkilder og løse en flaskehals for fotoniske kvantecomputere.",
+      "analysis": "Dansk kvanteforskning rykker fra laboratorietal til en komponent med navngivet vej til produkt i 2027.",
+      "topics": [
+        "quantum",
+        "danmark",
+        "teknologi"
+      ],
+      "entities": [
+        "Sparrow Quantum",
+        "Niels Bohr Institute",
+        "Ruhr-Universität Bochum",
+        "Ming Lai Chan"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 65,
+        "novelty": 85,
+        "sourceQuality": 80,
+        "personalRelevance": 85,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Sparrow Quantum demonstrerede sammen med Niels Bohr Institutet og Ruhr-Universität Bochum en halvlederkomponent, hvor alle nøglemål for spin-kontrol og fotonudsendelse ligger over 90 pct. i en enkelt device.",
+          "sourceUrls": [
+            "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+            "https://arxiv.org/abs/2611.40634"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
+          "publisher": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Deterministic Multiphoton Entanglement Towards Fault Tolerance",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40634",
+          "publishedAt": "2026-11-24T00:00:00.000Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/03-42ffdda2.jpg",
+        "credit": "Kilde: The Quantum Insider",
+        "alt": "Sparrow Quantum",
+        "sourceUrl": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+        "origin": "article",
+        "fingerprint": "0318ce8e4c444d0e131c8e264e464d0f1d8d8e27cec6cd8c1c8d0b478f8686cc1c8f0b470786878e0d0d5bc60707170b",
+        "lookedAt": "0318ce8e4c444d0e131c8e264e464d0f1d8d8e27cec6cd8c1c8d0b478f8686cc1c8f0b470786878e0d0d5bc60707170b",
+        "originalUrl": "https://thequantuminsider.com/wp-content/uploads/2026/12/Sparrow-Quantum_chip-in-cryo-1-2048x1366.jpg",
+        "focus": {
+          "x": 0.568,
+          "y": 0.364
+        }
+      }
+    },
+    {
+      "id": "story-gemini-4-live-2026-12-03",
+      "eventKey": "google-gemini-4-live-launch-2026-12",
+      "materialFacts": [
+        "Google lancerede Gemini 4 Live og Live Translate 2. december.",
+        "Tid til første lydsvar falder til 0,39 sekunder.",
+        "Live Translate dækker over 70 sprog.",
+        "Modellerne kommer til Googles smarte brille 10. december."
+      ],
+      "section": "AI-produkter",
+      "headline": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "primarySourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "subheadline": "Google lancerer realtids-tale, der svarer tre gange hurtigere end forgængeren.",
+      "body": [
+        "Google lancerede 2. december Gemini 4 Live og Live Translate. Tiden til første lydsvar falder til 0,39 sekunder, og Live Translate dækker 70+ sprog med næsten halveret ventetid. Modellerne rulles ud i Gemini-appen, Search, Translate og Meet, og kommer til Googles smarte brille 10. december."
+      ],
+      "whyItMatters": "Lanceringen lægger pres på OpenAI og ElevenLabs' stemmemodeller, som Google nu underbyder på hastighed og pris.",
+      "analysis": "Realtidstale bliver det nye slagsmål om AI-assistenter i hverdagen, ikke kun tekstchat.",
+      "topics": [
+        "ai",
+        "teknologi",
+        "usa"
+      ],
+      "entities": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 65,
+        "novelty": 65,
+        "sourceQuality": 80,
+        "personalRelevance": 70,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Gemini 4 Live sænker tiden til første lydrespons til 0,39 sekunder; Live Translate dækker over 70 sprog.",
+          "sourceUrls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+          "publisher": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+          "publisher": "VentureBeat",
+          "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+          "fingerprint": "7ffef2e9ca9e3032fffef2e9ce9e3170fffff0e8cd8f7472fffff9c4d79b6d32fff8f9869613cd37ffe86caeaabb673f",
+          "reason": "chart-or-text-card"
+        },
+        {
+          "url": "https://images.ctfassets.net/jdtwqhzvc2n1/50wUMkKXPkOvdGnnT2jxct/41ce343f7a24e88cebd1784478eaf346/Playful_Paper_Dialogue_in_Blue.png?w=1200&h=675&fit=fill&f=center&q=80",
+          "fingerprint": "869695edcf93e6e08696b5edcf9227c0b736356cce92b7cf17363668ce93b34d53263eed8fb333635367beec9b353961",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gemini-4-live-translate__benchma.width-2000.format-webp.png",
+          "fingerprint": "0062564662625a8405ca4a46c2c2da12a0ca5acecacaca18d1dbdbcbcbcbc9d999d9cbcbc9c9c9d99989898989898988",
+          "reason": "chart-or-text-card"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/04-655580b8.jpg",
+        "credit": "Foto: Fin Fahey / Wikimedia Commons (CC BY-SA 4.0)",
+        "alt": "Arkivfoto af Googles kontorbygning på 6 Pancras Square i London, hvor Google DeepMind holder til",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google_UK_at_6_Pancras_Square,_King's_Cross_Central_development,_London,_England_01.jpg",
+        "origin": "library",
+        "fingerprint": "9797929286968e8a93b292b3a5968a8aa3b2b13705b62f0b3b07312725362f297b4431662626272d86226a4326236967",
+        "lookedAt": "9797929286968e8a93b292b3a5968a8aa3b2b13705b62f0b3b07312725362f297b4431662626272d86226a4326236967",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Google_UK_at_6_Pancras_Square%2C_King%27s_Cross_Central_development%2C_London%2C_England_01.jpg/1920px-Google_UK_at_6_Pancras_Square%2C_King%27s_Cross_Central_development%2C_London%2C_England_01.jpg",
+        "focus": {
+          "x": 0.1,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-flock-safety-2026-12-03",
+      "eventKey": "flock-safety-layoffs-2026-12",
+      "materialFacts": [
+        "Flock Safety afskediger 28 pct. af staben, ca. 391 personer.",
+        "Det er den anden store fyringsrunde i få måneder.",
+        "Byer har opsagt kontrakter efter misbrugssager.",
+        "Virksomheden er amerikansk."
+      ],
+      "section": "Teknologi og overvågning",
+      "headline": "Flock Safety to lay off 28 percent of staff after 'most challenging' year",
+      "primarySourceUrl": "https://www.washingtonpost.com/technology/2026/12/02/flock-safety-lay-off-28-percent-staff-after-most-challenging-year/",
+      "subheadline": "Amerikansk overvågningsfirma fyrer 391 efter kontraktopsigelser.",
+      "body": [
+        "Flock Safety, der leverer nummerpladelæsere til amerikansk politi, afskediger 28 pct. af staben, ca. 391 personer - den anden store fyringsrunde i få måneder. Byer har opsagt kontrakter efter sager om politifolk, der misbrugte kameraerne til at overvåge privatpersoner."
+      ],
+      "whyItMatters": "Offentlig modstand mod overvågningsteknologi kan ramme et vækstselskabs forretning direkte, ikke kun dets omtale.",
+      "analysis": "Et selskab bygget på data om borgere drives nu af de samme borgere, der trækker sig som kunder.",
+      "topics": [
+        "teknologi",
+        "usa",
+        "overvaagning"
+      ],
+      "entities": [
+        "Flock Safety"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 45,
+        "novelty": 70,
+        "sourceQuality": 70,
+        "personalRelevance": 40,
+        "contrast": 75
+      },
+      "claims": [
+        {
+          "text": "Flock Safety afskediger 28 pct. af medarbejderne (ca. 391) efter kontraktopsigelser i kølvandet på misbrugssager om nummerpladelæsere.",
+          "sourceUrls": [
+            "https://www.washingtonpost.com/technology/2026/12/02/flock-safety-lay-off-28-percent-staff-after-most-challenging-year/",
+            "https://www.axios.com/2026/12/02/flock-safety-layoffs"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Flock Safety to lay off 28 percent of staff after 'most challenging' year",
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/12/02/flock-safety-lay-off-28-percent-staff-after-most-challenging-year/",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Exclusive: Flock is laying off 28% of its staff",
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/12/02/flock-safety-layoffs",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/05-c6a7d99b.jpg",
+        "credit": "Foto: Danielle Parhizkaran / Boston Globe / Getty Images",
+        "alt": "Garrett Langley, administrerende direktør for Flock Safety, i 2025",
+        "sourceUrl": "https://www.washingtonpost.com/technology/2026/12/02/flock-safety-lay-off-28-percent-staff-after-most-challenging-year/",
+        "origin": "source",
+        "fingerprint": "6ccdd3eccccf2c2cccc691eccecf2e2e8487b5eccecf4e6ea6a7a4a4ce8fcf4f072526a686068fcd546466460606468e",
+        "lookedAt": "6ccdd3eccccf2c2cccc691eccecf2e2e8487b5eccecf4e6ea6a7a4a4ce8fcf4f072526a686068fcd546466460606468e",
+        "originalUrl": "https://cloudfront-us-east-1.images.arcpublishing.com/wapo/QMI4263GEUKHBSSGEZXBKDUQ6I.jpg",
+        "focus": {
+          "x": 0.611,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-openai-demand-2026-12-03",
+      "eventKey": "openai-demand-frontier-intelligence-report-2026-12",
+      "materialFacts": [
+        "Ugentlige virksomhedsforespørgsler til frontier-modeller steg 3,5x på syv måneder.",
+        "Samlede forespørgsler steg kun 1,4x i samme periode.",
+        "Forskning/ingeniørafdelinger bruger modellerne mest.",
+        "Korrelation mellem benchmark og brugsvækst er kun 0,34."
+      ],
+      "section": "AI i virksomheder",
+      "headline": "The demand for frontier intelligence",
+      "primarySourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "subheadline": "OpenAI-data: virksomheders brug af reasoning-modeller tredobles på syv måneder.",
+      "body": [
+        "OpenAIs egen økonomiforskning viser, at virksomhedsbrugeres ugentlige forespørgsler til frontier-modeller er steget 3,5 gange fra april til november, mod 1,4 gange for alle forespørgsler samlet. Ingeniør- og forskningsafdelinger bruger modellerne markant mere end salg og administration."
+      ],
+      "whyItMatters": "Det er sjælden, konkret evidens for faktisk brug, ikke kun lancerings-pressemeddelelser om, hvad AI kan.",
+      "analysis": "Korrelationen mellem benchmark-fremskridt og brugsvækst er kun 0,34 over 19 afdelinger - benchmarks forudsiger adoption svagt, ikke stærkt.",
+      "topics": [
+        "ai",
+        "usa",
+        "erhverv"
+      ],
+      "entities": [
+        "OpenAI",
+        "Elliott Mokski",
+        "Suproteem Sarkar"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 60,
+        "novelty": 55,
+        "sourceQuality": 65,
+        "personalRelevance": 75,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Virksomhedsbrugeres ugentlige forespørgsler til frontier-modeller er steget 3,5x mellem 20. april og 22. nov. 2026, mod 1,4x for alle forespørgsler samlet.",
+          "sourceUrls": [
+            "https://openai.com/index/the-demand-for-frontier-intelligence"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The demand for frontier intelligence",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/06-38bb1dbc.jpg",
+        "credit": "Kilde: OpenAI",
+        "alt": "To ansatte taler sammen på OpenAIs kontor",
+        "sourceUrl": "https://openai.com/about/",
+        "origin": "source",
+        "fingerprint": "8c8c0d90dc38281c8c0c1cb09a38681c1c1c14baba3a6c4c1c1424aabbb86a6c1616642b397a684c16266169795a49cd",
+        "lookedAt": "8c8c0d90dc38281c8c0c1cb09a38681c1c1c14baba3a6c4c1c1424aabbb86a6c1616642b397a684c16266169795a49cd",
+        "originalUrl": "https://images.ctfassets.net/kftzwdyauwt9/7fnM7WwfGlji0mE0t8DefO/cc161016b8d84fd6d789b06c92416544/stangel-openAI-offices-2022-1714.webp?w=3840&q=90&fm=webp",
+        "focus": {
+          "x": 0.563,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-nvidia-teter-2026-12-03",
+      "eventKey": "nvidia-teter-contradicts-huang-testimony-2026-12",
+      "materialFacts": [
+        "Tim Teter vidnede 2. dec. for Kongressen, en dag efter Jensen Huang.",
+        "Udvalgsformand Brian Mast bekræfter en modsigelse.",
+        "Sagen drejer sig om Alice Huang og Megaspeed.",
+        "Huang hævder fortsat, Megaspeed intet ulovligt gjorde."
+      ],
+      "section": "AI, eksportkontrol og Kina",
+      "headline": "Nvidia's General Counsel Contradicts CEO Jensen Huang Before Congress",
+      "primarySourceUrl": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+      "subheadline": "Nvidias juridiske chef modsagde Jensen Huang i lukket kongreshøring om Kina.",
+      "body": [
+        "Nvidias juridiske chef Tim Teter vidnede 2. december, en dag efter Jensen Huangs 12 timer lange forklaring. Udvalgsformand Brian Mast bekræftede, at Teter 'absolut' modsagde Huang om en tidligere Megaspeed-chef, der bad om et job - Teter rådede selv Huang til at afvise hende."
+      ],
+      "whyItMatters": "Modsætningen svækker Nvidias forsvar i sagen om kundekontrol mod Kina.",
+      "analysis": "At den juridiske chef er mere åben end topchefen, vender billedet af, hvem der dækker over hvad.",
+      "counterpoint": "Huang hævder fortsat, at Megaspeed intet ulovligt gjorde.",
+      "topics": [
+        "ai",
+        "usa",
+        "kina",
+        "eksportkontrol"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Tim Teter",
+        "Alice Huang",
+        "Megaspeed",
+        "Brian Mast"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 35,
+        "novelty": 55,
+        "sourceQuality": 75,
+        "personalRelevance": 60,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Nvidias juridiske chef Tim Teter modsagde 'absolut' CEO Jensen Huangs kongresudsagn om Alice Huang og Megaspeed, ifølge udvalgsformand Brian Mast.",
+          "sourceUrls": [
+            "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+            "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nvidia's General Counsel Contradicts CEO Jensen Huang Before Congress",
+          "publisher": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+          "publishedAt": "2026-12-02T23:32:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/07-41df4137.jpg",
+        "credit": "Foto: Getty Images / CNBC",
+        "alt": "Nvidia's General Counsel Contradicts CEO Jensen Huang Before Congress",
+        "sourceUrl": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+        "origin": "source",
+        "fingerprint": "f3f3b3a1c8cc6c64f3733369cccc6c64b3613368cc8ccc64f1696368cc4cccc4696961c88c4dcc84c961e9cc0c0d0544",
+        "lookedAt": "f3f3b3a1c8cc6c64f3733369cccc6c64b3613368cc8ccc64f1696368cc4cccc4696961c88c4dcc84c961e9cc0c0d0544",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108563048-1796255320406-gettyimages-2307294439-NVIDIA_CONGRESS.jpeg?v=1796255351&w=1920&h=1080",
+        "focus": {
+          "x": 0.134,
+          "y": 0.057
+        }
+      }
+    },
+    {
+      "id": "story-bbc-trump-2026-12-03",
+      "eventKey": "bbc-trump-defamation-appeal-denied-2026-12",
+      "materialFacts": [
+        "Appeldomstol i Atlanta afviste BBC's begæring 2. december.",
+        "Sagen gælder en klippet dokumentar om Trumps 6. januar-tale.",
+        "BBC har selv erkendt, klippet var misvisende.",
+        "Sagen går nu mod en jury-retssag i Florida i 2027."
+      ],
+      "section": "Medier og ret",
+      "headline": "BBC Loses Long-Shot Appeal to Throw Out Trump Defamation Lawsuit",
+      "primarySourceUrl": "https://news.bloomberglaw.com/litigation/bbc-loses-long-shot-appeal-to-throw-out-trump-defamation-lawsuit",
+      "subheadline": "Amerikansk appeldomstol afviser BBC's forsøg på at få Trumps sag kastet ud.",
+      "body": [
+        "En appeldomstol i Atlanta afviste 2. december BBC's begæring om at omstøde en dommers afgørelse i Trumps 10 mia. dollar-sag om bagvaskelse. Sagen handler om en dokumentar, der klippede to Trump-citater med 55 minutters mellemrum sammen; BBC har selv erkendt, at klippet var misvisende."
+      ],
+      "whyItMatters": "Afgørelsen baner vejen for en jury-retssag i Florida i 2027 og lægger pres på redaktionelt klippearbejde globalt.",
+      "analysis": "Sagen afgør en formel procedure, ikke indholdet - BBC kan stadig vinde ved en egentlig domsprøvelse.",
+      "topics": [
+        "medier",
+        "usa",
+        "retssag"
+      ],
+      "entities": [
+        "BBC",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 30,
+        "novelty": 55,
+        "sourceQuality": 70,
+        "personalRelevance": 20,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "En amerikansk appeldomstol i Atlanta afviste 2. dec. 2026 BBC's begæring om at få Trumps 10 mia. dollar-sag om bagvaskelse afvist; sagen går mod en jury-retssag i 2027.",
+          "sourceUrls": [
+            "https://news.bloomberglaw.com/litigation/bbc-loses-long-shot-appeal-to-throw-out-trump-defamation-lawsuit"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BBC Loses Long-Shot Appeal to Throw Out Trump Defamation Lawsuit",
+          "publisher": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/litigation/bbc-loses-long-shot-appeal-to-throw-out-trump-defamation-lawsuit",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Appeals court rejects BBC's bid to dismiss Trump's $10B lawsuit, paving the way toward trial",
+          "publisher": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/appeals-court-rejects-bbcs-bid-014934328.html",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/08-490e28bd.jpg",
+        "credit": "Foto: AP",
+        "alt": "BBC's hovedkvarter, New Broadcasting House, i London",
+        "sourceUrl": "https://www.yahoo.com/news/politics/articles/bbc-loses-bid-dismiss-trumps-033940795.html",
+        "origin": "coverage",
+        "fingerprint": "adb5b9d5565455562d3539d47656d4d76d353996b2b2b29672747892b2b2aaa276725a93332b2b2bd7dbd81161696969",
+        "lookedAt": "adb5b9d5565455562d3539d47656d4d76d353996b2b2b29672747892b2b2aaa276725a93332b2b2bd7dbd81161696969",
+        "originalUrl": "https://media.zenfs.com/en/newsmax_809/b5b068d4354235b95ccee46e57324667.jpg_up.jpg",
+        "focus": {
+          "x": 0.721,
+          "y": 0.554
+        }
+      }
+    },
+    {
+      "id": "story-swiss-arms-2026-12-03",
+      "eventKey": "swiss-arms-export-referendum-2026-11",
+      "materialFacts": [
+        "54,3 pct. stemte 29. nov. for at lempe loven om krigsmateriel.",
+        "Eksport tillades til 36 navngivne partnerlande, selv i konflikt.",
+        "Ukraine er fortsat udelukket af neutralitetsretten.",
+        "Ca. 20 NGO'er, bl.a. Amnesty, kritiserer reformen."
+      ],
+      "section": "Europa og forsvar",
+      "headline": "Military neutral Switzerland loosens arms-export regime",
+      "primarySourceUrl": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/",
+      "subheadline": "54,3 pct. stemte for at lempe schweizisk våbeneksport til 36 lande.",
+      "body": [
+        "Schweiziske vælgere stemte 29. november for at lempe loven om krigsmateriel, så eksport til 36 partnerlande er tilladt, selv i konflikt. Købere skal ikke længere have Berns tilladelse til at videresælge materiellet. Ukraine er fortsat udelukket af neutralitetsretten."
+      ],
+      "whyItMatters": "Lempelsen kan åbne for, at schweizisk materiel når Ukraine via tredjelande uden Berns direkte godkendelse.",
+      "analysis": "Et neutralt land redefinerer neutralitet, mens krigsøkonomien vokser.",
+      "counterpoint": "Omkring 20 NGO'er, bl.a. Amnesty, kalder det en nedbrydning af våbenkontrollen.",
+      "topics": [
+        "geopolitik",
+        "europa",
+        "forsvar"
+      ],
+      "entities": [
+        "Switzerland",
+        "Amnesty International Switzerland"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 35,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "personalRelevance": 25,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "54,29 pct. af schweiziske vælgere stemte 29. nov. 2026 for at lempe loven om krigsmateriel; 36 partnerlande kan modtage eksport uden konflikt-forbehold; Ukraine forbliver udelukket.",
+          "sourceUrls": [
+            "https://www.swissinfo.ch/eng/votes/november-29-2026-votes-the-results-from-across-switzerland/92368582"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Military neutral Switzerland loosens arms-export regime",
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/",
+          "publishedAt": "2026-12-02T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "November 29 votes: the results from across Switzerland",
+          "publisher": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/votes/november-29-2026-votes-the-results-from-across-switzerland/92368582",
+          "publishedAt": "2026-11-29T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/09-105dc795.jpg",
+        "credit": "Kilde: Breaking Defense",
+        "alt": "Military neutral Switzerland loosens arms-export regime",
+        "sourceUrl": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/",
+        "origin": "article",
+        "fingerprint": "cc7070d1696830305e70d0d06c683030f2f2d0d0ecec6471f2d39090e4e46065f992b0b0a4a48ce4992230b5a6a604ec",
+        "lookedAt": "cc7070d1696830305e70d0d06c683030f2f2d0d0ecec6471f2d39090e4e46065f992b0b0a4a48ce4992230b5a6a604ec",
+        "originalUrl": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261201_swiss_drone_GettyImages-2276391068-e1796137878263.jpg",
+        "focus": {
+          "x": 0.889,
+          "y": 1
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+      "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "publisher": "TechCrunch",
+      "section": "AI",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Amazon udgav sin første åben-vægt-model, Ergo (1,1 bio. parametre, 55 mia. aktive pr. token), omtalt som ny amerikansk åben-vægt-leder.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ]
+    },
+    {
+      "text": "'SAFE' instrument - nine EU countries to take part in second call for tenders worth EUR12.1 billion",
+      "headline": "'SAFE' instrument - nine EU countries to take part in second call for tenders worth EUR12.1 billion",
+      "url": "https://agenceurope.eu/en/bulletin/article/13995/36/safe-instrument-nine-eu-countries-to-take-part-in-second-call-for-tenders-worth-eur121-billion",
+      "publisher": "Agence Europe",
+      "section": "EU og forsvar",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Ni EU-lande, inkl. Danmark, har bedt om yderligere 12,1 mia. euro i lån under EU's 150 mia. euro SAFE-forsvarsinstrument.",
+      "topics": [
+        "forsvar",
+        "eu",
+        "danmark"
+      ]
+    },
+    {
+      "text": "Novo Nordisk trims product strategy roles in Denmark, Bloomberg reports",
+      "headline": "Novo Nordisk trims product strategy roles in Denmark, Bloomberg reports",
+      "url": "https://www.investing.com/news/stock-market-news/novo-nordisk-trims-product-strategy-roles-in-denmark-bloomberg-reports-5059044",
+      "publisher": "Investing.com",
+      "section": "Dansk erhverv",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "topics": [
+        "danmark",
+        "erhverv"
+      ]
+    },
+    {
+      "text": "BofA cuts Novo Nordisk stock on low visibility",
+      "headline": "BofA cuts Novo Nordisk stock on low visibility",
+      "url": "https://www.investing.com/news/stock-market-news/bofa-cuts-novo-nordisk-stock-on-low-visibility-5059055",
+      "publisher": "Investing.com",
+      "section": "Dansk erhverv",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "topics": [
+        "danmark",
+        "finans"
+      ]
+    },
+    {
+      "text": "Twitch's CEO Is Leaving",
+      "headline": "Twitch's CEO Is Leaving",
+      "url": "https://kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686",
+      "publisher": "Kotaku",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "Dan Clancy træder tilbage som Twitch-CEO efter knap fire år.",
+      "topics": [
+        "teknologi",
+        "usa"
+      ]
+    },
+    {
+      "text": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "headline": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "publisher": "OpenAI",
+      "section": "AI og erhverv",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "topics": [
+        "ai",
+        "erhverv"
+      ]
+    },
+    {
+      "text": "Danmark køber langtrækkende droner til angreb bag russiske linjer",
+      "headline": "Danmark køber langtrækkende droner til angreb bag russiske linjer",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-01-danmark-koeber-langtraekkende-droner-til-angreb-bag-russiske-linjer",
+      "publisher": "TV 2",
+      "section": "Dansk forsvar",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summary": "Danmark anskaffer Alphawing-droner fra den britiske leverandør Integrate DG; forsvarsminister Jeppe Bruus oplyser ikke antal eller pris.",
+      "topics": [
+        "forsvar",
+        "danmark"
+      ]
+    },
+    {
+      "text": "Dronevirksomhed vinder Industriens Fonds AI-pris - AI Denmark fortsætter med 30 mio. kr.",
+      "headline": "Dronevirksomhed vinder Industriens Fonds AI-pris - AI Denmark fortsætter med 30 mio. kr.",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15316731/dronevirksomhed-vinder-industriens-fonds-ai-pris-ai-denmark-fortsaetter-med-30-mio-kr?lang=da",
+      "publisher": "Ritzau",
+      "section": "Dansk AI",
+      "publishedAt": "2026-11-30T13:34:19.000Z",
+      "topics": [
+        "ai",
+        "danmark"
+      ]
+    },
+    {
+      "text": "Vestas Wind Systems stock rating upgraded by BofA on growth outlook",
+      "headline": "Vestas Wind Systems stock rating upgraded by BofA on growth outlook",
+      "url": "https://www.investing.com/news/analyst-ratings/vestas-wind-systems-stock-rating-upgraded-by-bofa-on-growth-outlook-93CH-5060893",
+      "publisher": "Investing.com",
+      "section": "Dansk erhverv",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "topics": [
+        "danmark",
+        "finans"
+      ]
+    }
+  ],
+  "keyNumber": {
+    "label": "Bekræftede ebolatilfælde, igangværende udbrud i DR Congo",
+    "indicator": "drc-ebola-cases-cumulative",
+    "value": "11.613",
+    "unit": "bekræftede tilfælde",
+    "asOf": "17. november 2026",
+    "previous": {
+      "value": "4.686",
+      "asOf": "12. august 2026",
+      "change": "+6.927 tilfælde"
+    },
+    "caption": "5.678 døde, CFR 48,9 pct. - verdens andet-dødeligste ebolaudbrud efter 2014-16.",
+    "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+    "sourceTitle": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo, Kenya and Nigeria"
+  },
+  "column": {
+    "authoredBy": "ai",
+    "slug": "afskraekkelsens-blinde-oeje",
+    "title": "Afskrækkelsens blinde øje",
+    "thesis": "Atomar afskrækkelse holder ikke fordi gengældelse er sikker, men fordi ingen krise siden 1962 er testet for alvor.",
+    "horizon": "Næste akutte krise mellem to atommagter",
+    "body": [
+      "Hver krise siden Cuba blev løst, før nogen skulle bevise gengældelse - teorien er aldrig modbevist, kun ubekræftet."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis den næste akutte krise mellem to atommagter afsluttes uden tvivl om gengældelse, og begge sider bagefter bekræfter, at de hele vejen var sikre på modpartens svar - det ville vise, at afskrækkelse faktisk er testet, ikke kun uprøvet.",
+    "topics": [
+      "geopolitik",
+      "filosofi"
+    ],
+    "claims": [
+      {
+        "text": "Cubakrisen i 1962 er det seneste tilfælde, hvor to atommagter stod i akut konfrontation.",
+        "sourceUrls": [
+          "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/the-cuban-missile-crisis"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Cuban Missile Crisis",
+        "publisher": "JFK Presidential Library and Museum",
+        "url": "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/the-cuban-missile-crisis",
+        "publishedAt": "2026-01-01T00:00:00.000Z",
+        "kind": "primary"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-2026-12-03-varo",
+      "tier": "featured",
+      "mode": "experience",
+      "kind": "udstilling",
+      "status": "available",
+      "title": "Remedios Varo: Painting Magic",
+      "creator": "Remedios Varo",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibition/remedios-varo/",
+      "availability": "Humlebæk, 18. sep. 2026 - 10. jan. 2027; rejser videre til Moderna Museet, Stockholm, feb.-maj 2027.",
+      "commitment": "1-2 timer",
+      "description": "Første store europæiske retrospektiv af den spansk-mexicanske surrealist Remedios Varo (1908-1963), over 70 værker fra Barcelona, Paris og Mexico-årene.",
+      "rationale": "Varo malede videnskab og mystik ind i samme billede uden at vælge side mellem dem - en konkret modvægt til dagens historier om, hvad der kan måles og bevises, og et format du ikke har fået tilbudt for nylig.",
+      "topics": [
+        "kunst",
+        "surrealisme"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-03/r01-7a017b6b.jpg",
+        "credit": "Foto: loppear / Wikimedia Commons (CC BY 2.0). Værk: Remedios Varo, \"La huida\" (detalje), 1961, Museo de Arte Moderno, Mexico City.",
+        "alt": "Detalje af Remedios Varos maleri \"La huida\" (1961)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_from_%22La_Huida%22_Remedios_Varo_1961_(18813895620).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Detail_from_%22La_Huida%22_Remedios_Varo_1961_%2818813895620%29.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "rec-2026-12-03-munger",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "classic",
+      "title": "Foundations of Public Choice: A Primer",
+      "creator": "Michael Munger",
+      "provider": "Econlib",
+      "url": "https://www.econlib.org/library/columns/y2026/mungerpublicchoice",
+      "commitment": "20 min",
+      "note": "Economics proper, en skoletradition du ikke har læst - fire grundpiller for, hvorfor vælgere og politikere ikke pludselig bliver uselviske, skrevet som argument, ikke lærebog.",
+      "topics": [
+        "økonomi",
+        "politisk-teori"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-2026-12-03-dwarkesh",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "creator": "Dwarkesh Patel",
+      "provider": "Dwarkesh Podcast (Substack)",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "commitment": "25 min",
+      "note": "Et konkret forslag: lad ingen lab bruge interne modeller til selvforbedring, før de har været offentlige 90 dage - et argument du kan tage stilling til, ikke bare læse om.",
+      "topics": [
+        "ai",
+        "agi-politik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-2026-12-03-ty",
+      "tier": "short",
+      "mode": "try",
+      "kind": "værktøj",
+      "status": "new",
+      "title": "ty 1.0",
+      "creator": "Astral",
+      "provider": "Astral / GitHub",
+      "url": "https://simonwillison.net/2026/Dec/1/ty-1-0/",
+      "commitment": "10 min",
+      "note": "Astrals Python-typechecker rammer 1.0 og kører allerede internt hos OpenAI - et konkret værktøj til et sprog, du selv skriver kode i.",
+      "topics": [
+        "ai",
+        "udvikling"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-2026-12-03-varo-table-talk",
+      "tier": "short",
+      "mode": "experience",
+      "kind": "foredrag",
+      "status": "timely",
+      "title": "Table Talk med Donald Weber",
+      "creator": "Donald Weber",
+      "provider": "Fotografisk Center",
+      "url": "https://www.fotografiskcenter.dk/",
+      "availability": "København, 5. dec. 2026, 13-16",
+      "commitment": "3 timer",
+      "note": "Fotografen Donald Weber i samtale om dokumentarisk fotografi - en anden indgang til et format, der ellers har kørt på automatpilot.",
+      "topics": [
+        "fotografi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-2026-12-03-sanger",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "new",
+      "title": "The World Is About to Change. Why Don't We Believe It?",
+      "creator": "Stefan Bauschard",
+      "provider": "AI Policy Perspectives (Substack)",
+      "url": "https://stefanbauschard.substack.com/p/the-world-is-about-to-change-why",
+      "commitment": "15 min",
+      "note": "Et argument om, hvorfor beslutningstagere systematisk undervurderer AI-fremskridtets tempo - kort og direkte.",
+      "topics": [
+        "ai",
+        "politik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-2026-12-03-ora",
+      "tier": "short",
+      "mode": "read",
+      "kind": "artikel",
+      "status": "new",
+      "title": "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
+      "creator": "Assaf Elovic og Liad Yosef",
+      "provider": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "commitment": "8 min",
+      "note": "Et selskab, der scorer, om websites overhovedet kan bruges af AI-agenter - en konkret vinkel på, hvad agent-økonomien kræver af almindelige virksomheder.",
+      "topics": [
+        "ai",
+        "investeringer"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 100,
+    "freshness": 95,
+    "novelty": 78,
+    "perspectiveBalance": 85,
+    "render": 100
+  }
+}
