@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2026-12-04-54125779",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:30:00Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief",
+  "dek": "Huang i senatorernes skudlinje, Kim mødte Xi for første gang i 44 år, og kvantekøling blev endnu en milliardforretning.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "quality": {
+    "sourceDiversity": 80,
+    "verification": 80,
+    "balance": 75
+  },
+  "stories": [
+    {
+      "id": "story-nvidia-huang-20261204",
+      "eventKey": "nvidia-huang-senate-export-control-testimony-2026-12",
+      "materialFacts": [
+        "Senatets Banking Committee holdt høringen 'Protecting America's AI Advantage: Oversight of U.S. Export Controls' 3. december 2026",
+        "Huang oplyste ikke forholdet til Alice Huang på sin sikkerhedsgodkendelse",
+        "Huang sagde, han selv trak sig før bestyrelsen nåede at mødes, og blev genindsat 11 dage senere",
+        "Huang bekræftede, at Nvidia-chips er blevet omdirigeret til Kina via tredjepartsproducenter",
+        "Senator Elizabeth Warren beskyldte Huang for mened og krævede retsforfølgelse"
+      ],
+      "section": "USA & Teknologi",
+      "headline": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+      "primarySourceUrl": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+      "subheadline": "Huang indrømmede, han ikke oplyste affæren med en formodet kinesisk kilde.",
+      "body": [
+        "I høringen 3. december erkendte Huang, han ikke oplyste forholdet til Alice Huang på sin sikkerhedsgodkendelse. Han bekræftede, chips sendes til Kina via tredjepartsproducenter, svært at spore. Han trak sig som topchef, før bestyrelsen mødtes, genindsat 11 dage senere."
+      ],
+      "whyItMatters": "Kongressen bruger erkendelserne til at kræve strammere eksportlicenser.",
+      "analysis": "Sagen skifter fra smugling-kontrol til en troværdighedskrise, som giver eksporthøge et politisk mål.",
+      "counterpoint": "Huang afviste selv, Alice Huang er en kinesisk kilde — det modsiger anklagen bag kritikken.",
+      "topics": [
+        "ai",
+        "usa",
+        "teknologi"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Alice Huang",
+        "US Senate Banking Committee",
+        "Elizabeth Warren"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 88,
+        "decisionValue": 70,
+        "novelty": 80,
+        "sourceQuality": 85,
+        "personalRelevance": 70,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Huang oplyste ikke forholdet til Alice Huang på sin sikkerhedsgodkendelse",
+          "sourceUrls": [
+            "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Huang sagde han trak sig før bestyrelsesmødet og blev genindsat 11 dage senere",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Huang bekræftede, at chips omdirigeres til Kina via tredjepartsproducenter",
+          "sourceUrls": [
+            "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+            "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Huang afviste, at Alice Huang er en kinesisk efterretningskilde",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+          "publishedAt": "2026-12-03T19:40:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Jensen Huang testimony recap: Nvidia CEO's grilling marks beginning of Congress inquiry",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+          "publishedAt": "2026-12-04T00:52:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Protecting America's AI Advantage: Oversight of U.S. Export Controls",
+          "publisher": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+          "publishedAt": "2026-12-03T15:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/01-38e9c582.jpg",
+        "credit": "Foto: Getty Images / CNBC",
+        "alt": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+        "sourceUrl": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+        "origin": "source",
+        "fingerprint": "8626b3b7f66465b8862333b6b6666428272333a2a3f244642761732323f3d6d2655273636353d3d6d4f1e14141d1b193",
+        "lookedAt": "8626b3b7f66465b8862333b6b6666428272333a2a3f244642761732323f3d6d2655273636353d3d6d4f1e14141d1b193",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108564005-1796329524505-gettyimages-2308121644-090a2947_mh5kozwl.jpeg?v=1796329571&w=1920&h=1080",
+        "focus": {
+          "x": 0.63,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-kimxi-20261204",
+      "eventKey": "kim-jong-un-beijing-state-visit-2026-12",
+      "materialFacts": [
+        "Kim Jong Un ankom til Beijing med tog 1. december, det første statsbesøg i Kina af en nordkoreansk leder siden Kim Il-sung i 1982",
+        "Besøget havde status som statsbesøg, den højeste diplomatiske kategori, på linje med Putins og Trumps besøg i maj 2026",
+        "Xi mødte Kim med 21 kanonsalut, samtaler fandt sted i Folkets Store Hal"
+      ],
+      "section": "Verden",
+      "headline": "North Korea's Kim Jong Un holds talks with China's Xi in historic state visit",
+      "primarySourceUrl": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+      "subheadline": "Første Kina-statsbesøg af en nordkoreansk leder i 44 år sætter Kim på linje med Putin, Trump.",
+      "body": [
+        "Kim Jong Un rejste med tog til Beijing 1. december, mødt af Xi Jinping med 21 kanonsalut forud for samtaler i Folkets Store Hal. Det er første statsbesøg i Kina af en nordkoreansk leder siden 1982 — Kims syvende tur, men første med denne status, der sætter ham på linje med Putin og Trump."
+      ],
+      "whyItMatters": "Status løfter Nordkorea til formel ligemand i Beijings protokol og styrker Kims position.",
+      "analysis": "Opgraderingen signalerer et kinesisk ønske om modvægt til amerikansk pres i Asien uden nye løfter.",
+      "topics": [
+        "geopolitik",
+        "udland"
+      ],
+      "entities": [
+        "Kim Jong Un",
+        "Xi Jinping",
+        "Nordkorea",
+        "Kina"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 30,
+        "novelty": 75,
+        "sourceQuality": 75,
+        "personalRelevance": 15,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Første statsbesøg i Kina af en nordkoreansk leder siden 1982",
+          "sourceUrls": [
+            "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Xi mødte Kim med 21 kanonsalut, samtaler i Folkets Store Hal",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "North Korea's Kim Jong Un holds talks with China's Xi in historic state visit",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+          "publishedAt": "2026-12-01T10:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "North Korea's Kim Jong-un takes overnight train to China for first state visit",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
+          "publishedAt": "2026-12-01T06:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/02-692bfcd5.jpg",
+        "credit": "Foto: Getty Images / CNBC",
+        "alt": "North Korea's Kim Jong Un holds talks with China's Xi in historic state visit",
+        "sourceUrl": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+        "origin": "article",
+        "fingerprint": "41616574661d250341416472625c7425c0e06463e35e7a66c0e0e6e3eb973aeac0c6e663c9973bfbc3c7c3c9c9a73bf9",
+        "lookedAt": "41616574661d250341416472625c7425c0e06463e35e7a66c0e0e6e3eb973aeac0c6e663c9973bfbc3c7c3c9c9a73bf9",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108561393-1796129732219-gettyimages-2307655410-vcg111686101768.jpeg?v=1796132286&w=1920&h=1080",
+        "focus": {
+          "x": 0.764,
+          "y": 0.182
+        }
+      }
+    },
+    {
+      "id": "story-venezuela-20261204",
+      "eventKey": "venezuela-gonzalez-return-from-exile-2026-12",
+      "materialFacts": [
+        "Edmundo González, der fik flest stemmer ved Venezuelas omstridte præsidentvalg i 2024, landede i Caracas 3. december efter over to års eksil i Spanien",
+        "Han flygtede for at undgå anholdelse af Nicolás Maduro, som amerikanske styrker tilfangetog i januar 2026",
+        "González siger, hans opgave nu er at hjælpe Venezuela mod et demokrati, der kan 'blive varigt'"
+      ],
+      "section": "Verden",
+      "headline": "Venezuelas oppositionsleder Gonzalez er tilbage i landet efter to års eksil",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/udland/venezuelas-oppositionsleder-gonzalez-er-tilbage-i-landet-efter-aars-eksil",
+      "subheadline": "Manden med flest stemmer i 2024 er hjemme efter Maduros fald.",
+      "body": [
+        "Edmundo González landede i Caracas 3. december fra Madrid efter over to års eksil for Maduro, der hævdede sejr i 2024, men som amerikanske styrker fjernede i januar. González sagde, hans ansvar nu er et demokrati, der 'kan blive varigt'."
+      ],
+      "whyItMatters": "Hjemkomsten tester, om oppositionen kan omsætte valgsejren fra 2024 til reel magt.",
+      "analysis": "At González vender hjem i stedet for at lede fra eksil, signalerer et rum, han finder værd at bruge.",
+      "counterpoint": "Arrestordren mod González er ikke trukket tilbage; ministeren svarede kun 'lad ham komme'.",
+      "topics": [
+        "geopolitik",
+        "udland"
+      ],
+      "entities": [
+        "Edmundo González",
+        "Venezuela",
+        "Nicolás Maduro",
+        "Spanien"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 25,
+        "novelty": 55,
+        "sourceQuality": 50,
+        "personalRelevance": 10,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "González landede i Caracas 3. december efter over to års eksil i Spanien",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/udland/venezuelas-oppositionsleder-gonzalez-er-tilbage-i-landet-efter-aars-eksil",
+            "https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Maduro blev tilfangetaget af amerikanske styrker og fjernet fra magten i januar 2026",
+          "sourceUrls": [
+            "https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Myndighederne udstedte en arrestordre mod González i 2024, som ikke er trukket tilbage",
+          "sourceUrls": [
+            "https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Venezuelas oppositionsleder Gonzalez er tilbage i landet efter to års eksil",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/venezuelas-oppositionsleder-gonzalez-er-tilbage-i-landet-efter-aars-eksil",
+          "publishedAt": "2026-12-03T18:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Venezuela's Edmundo Gonzalez heads home after two years in exile",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/03/latam-venezuela-gonzalez-return-exile/5301796323107/",
+          "publishedAt": "2026-12-03T17:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/03-64072d7f.jpg",
+        "credit": "Kilde: DR",
+        "alt": "Venezuelas oppositionsleder Gonzalez er tilbage i landet efter to års eksil",
+        "sourceUrl": "https://www.dr.dk/nyheder/udland/venezuelas-oppositionsleder-gonzalez-er-tilbage-i-landet-efter-aars-eksil",
+        "origin": "article",
+        "fingerprint": "4c54c57438f3f3635cd5d6a4a8b1f3e356d6d6a4a8a9a3e396a6b62c2c2921e1a7a7a76e6c6861696525274ec6484050",
+        "lookedAt": "4c54c57438f3f3635cd5d6a4a8b1f3e356d6d6a4a8a9a3e396a6b62c2c2921e1a7a7a76e6c6861696525274ec6484050",
+        "originalUrl": "https://asset.dr.dk/drdk/umbraco-images/mhndtyk4/20261203-175616-2-3594x2030ma.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "focus": {
+          "x": 0.134,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-jppol-20261204",
+      "eventKey": "jp-politikens-hus-subscriber-breach-2026-12",
+      "materialFacts": [
+        "Bruddet blev opdaget 2. december kl. 19.35 og stoppet kl. 22.27, og ramte ni medier under JP/Politikens Hus",
+        "Hackerne fik adgang til navne, mails, adresser, telefonnumre, betalingsmetoder, abonnementstyper, tilgodehavender og kortets sidste fire cifre",
+        "Selskabet oplyser, at ingen fulde konto- eller betalingsoplysninger blev tilgået"
+      ],
+      "section": "Danmark",
+      "headline": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+      "primarySourceUrl": "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
+      "subheadline": "Ni medier, blandt andre Politiken og Jyllands-Posten, er ramt af samme brud.",
+      "body": [
+        "Uautoriserede fik natten mellem 2. og 3. december adgang til abonnentdata hos ni medier under JP/Politikens Hus, heriblandt Politiken, Jyllands-Posten og Ekstra Bladet. Opdaget kl. 19.35, lukket kl. 22.27. Data: navne, mail, adresser, telefonnumre og kortets sidste fire cifre."
+      ],
+      "whyItMatters": "Data nok til målrettet phishing mod mange danske abonnenter er i omløb, selvom kortene ikke misbruges direkte.",
+      "analysis": "At bruddet rammer ni titler på samme platform i ét hug, viser hvor meget infrastruktur dansk medieøkonomi deler.",
+      "topics": [
+        "danmark",
+        "teknologi"
+      ],
+      "entities": [
+        "JP/Politikens Hus",
+        "Politiken",
+        "Jyllands-Posten",
+        "Ekstra Bladet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 40,
+        "novelty": 60,
+        "sourceQuality": 65,
+        "personalRelevance": 40,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Bruddet blev opdaget kl. 19.35 og lukket kl. 22.27, og ramte ni medier",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Ingen fulde konto- eller betalingsoplysninger er tilgået",
+          "sourceUrls": [
+            "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
+          "publishedAt": "2026-12-03T06:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/04-01c64ba8.jpg",
+        "credit": "Kilde: DR",
+        "alt": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
+        "origin": "article",
+        "fingerprint": "0d6d6d4da964930f4f4d4dacaa60330f4d4dcdacaaea5339c5c5c52c2ae8d729d6d6c64d6d6993359e9a82444c4cb2b3",
+        "lookedAt": "0d6d6d4da964930f4f4d4dacaa60330f4d4dcdacaaea5339c5c5c52c2ae8d729d6d6c64d6d6993359e9a82444c4cb2b3",
+        "originalUrl": "https://asset.dr.dk/drdk/umbraco-images/ts5nsoil/20201213-145218-l.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "focus": {
+          "x": 0.773,
+          "y": 0.004
+        }
+      }
+    },
+    {
+      "id": "story-cognition-20261204",
+      "eventKey": "cognition-78bn-valuation-round-2026-12",
+      "materialFacts": [
+        "Cognition rejste over 3 mia. dollar til en værdisætning på 78 mia. dollar, op fra 48 mia. for tre måneder siden og 26 mia. i maj",
+        "Omsætningsraten steg fra 900 mio. dollar i september til over 1,4 mia. dollar i december",
+        "Runden blev ledet af Avenir, Founders Fund, General Catalyst, Khosla Ventures og Lightspeed"
+      ],
+      "section": "Erhverv & AI",
+      "headline": "Cognition AI raises $3B at $78B valuation",
+      "primarySourceUrl": "https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html",
+      "subheadline": "Tredje runde i 2026 tredobler AI-kodningsselskabets værdi fra 26 mia. dollar siden maj.",
+      "body": [
+        "AI-kodningsselskabet Cognition, bag agenten Devin, har rejst over 3 mia. dollar til en værdisætning på 78 mia. — op fra 48 mia. for tre måneder siden og 26 mia. i maj. Omsætningsraten er steget fra 900 mio. dollar i september til over 1,4 mia. i december. Runden ledes af Avenir og Founders Fund."
+      ],
+      "whyItMatters": "Væksten viser, investorer prissætter AI-kodningsagenter som egen kategori, ikke et lag på modellerne.",
+      "analysis": "En tredobling på syv måneder er et væddemål på omsætningsvækst, ikke på svækket konkurrence fra OpenAI og Anthropic.",
+      "topics": [
+        "ai",
+        "investeringer",
+        "usa"
+      ],
+      "entities": [
+        "Cognition",
+        "Devin",
+        "Avenir",
+        "Founders Fund",
+        "General Catalyst",
+        "Khosla Ventures",
+        "Lightspeed Venture Partners"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 55,
+        "novelty": 45,
+        "sourceQuality": 65,
+        "personalRelevance": 65,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Cognition rejste over 3 mia. dollar ved 78 mia. dollars værdisætning, op fra 48 mia. og 26 mia.",
+          "sourceUrls": [
+            "https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html",
+            "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Omsætningsraten steg fra 900 mio. dollar i september til over 1,4 mia. dollar i december",
+          "sourceUrls": [
+            "https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cognition AI raises $3B at $78B valuation",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html",
+          "publishedAt": "2026-12-03T18:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "AI Coding Startup Cognition Valued at $78 Billion in New Round",
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round",
+          "publishedAt": "2026-12-03T17:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-devco-bluefors-20261204",
+      "eventKey": "devco-bluefors-continuation-fund-2026-12",
+      "materialFacts": [
+        "DevCo rejste en continuation-fond på 1,1 mia. euro til Bluefors, der laver kølesystemer til kvantechips i Helsinki",
+        "Blackstone Strategic Partners og Coller Capital via EQT er lead-investorer, DevCo bevarer majoritet",
+        "Bluefors' omsætning er tredoblet siden DevCos investering i 2021"
+      ],
+      "section": "Kvante & Investeringer",
+      "headline": "DevCo Raises €1.1 Billion to Support Bluefors' Next Phase of Growth",
+      "primarySourceUrl": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+      "subheadline": "Finsk kølegigant henter 1,1 mia. euro til næste vækstfase.",
+      "body": [
+        "DevCo har rejst en continuation-fond på 1,1 mia. euro til Bluefors, Helsinki-leder i kølesystemer til kvantechips. Blackstone og Coller Capital, via EQT, er investorer, DevCo bevarer majoriteten. Omsætningen er tredoblet siden 2021; pengene finansierer vækst, mens kvantecomputere nærmer sig kommerciel drift."
+      ],
+      "whyItMatters": "Køling er en flaskehals for kvanteplatforme, så Bluefors sætter skaleringens pris.",
+      "analysis": "At fonde strukturerer milliardfonde om ét leverandørselskab, viser underleverandører nu værdisættes som egen infrastruktur.",
+      "topics": [
+        "quantum",
+        "investeringer"
+      ],
+      "entities": [
+        "DevCo",
+        "Bluefors",
+        "Blackstone Strategic Partners",
+        "Coller Capital",
+        "EQT"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 55,
+        "novelty": 55,
+        "sourceQuality": 60,
+        "personalRelevance": 70,
+        "contrast": 15
+      },
+      "claims": [
+        {
+          "text": "DevCo rejste en continuation-fond på 1,1 mia. euro til Bluefors, ledet af Blackstone Strategic Partners og Coller Capital via EQT",
+          "sourceUrls": [
+            "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+            "https://bluefors.com/news/devco-raises-1-1-billion-to-back-bluefors-next-chapter-in-quantum-future/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "DevCo Raises €1.1 Billion to Support Bluefors' Next Phase of Growth",
+          "publisher": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/",
+          "publishedAt": "2026-12-03T09:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "DevCo Raises €1.1 Billion to Back Bluefors' Next Chapter",
+          "publisher": "Bluefors",
+          "url": "https://bluefors.com/news/devco-raises-1-1-billion-to-back-bluefors-next-chapter-in-quantum-future/",
+          "publishedAt": "2026-12-03T08:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/06-01d24318.jpg",
+        "credit": "Kilde: Bluefors",
+        "alt": "Nærbillede af Bluefors' XLD side loader-kryostatsystem",
+        "sourceUrl": "https://bluefors.com/news/devco-raises-1-1-billion-to-back-bluefors-next-chapter-in-quantum-future/",
+        "origin": "source",
+        "fingerprint": "6345636218113140a3356362b8903120a5a2e9a2aca839a0a4a0e96a3c293378226949615c6c51586249c9c95d4c5950",
+        "lookedAt": "6345636218113140a3356362b8903120a5a2e9a2aca839a0a4a0e96a3c293378226949615c6c51586249c9c95d4c5950",
+        "originalUrl": "https://cdn.bluefors.com/wp-content/uploads/2026/12/03112201/bluefors-xld-side-loader-system-hero.jpg",
+        "focus": {
+          "x": 0.379,
+          "y": 0.375
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://thequantuminsider.com/wp-content/uploads/2026/12/DevCo-and-Bluefors-Cryogenic-Partnership-1.png",
+          "fingerprint": "fffdfd6d7dfbf1f7fdfdfd6dedf9f1f5fcfdfdec64f9f1f4fef4ffeca4f8f1f6fae6ffe464faf8f0eaefefe666fefdf8",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "id": "story-eurohpc-20261204",
+      "eventKey": "eurohpc-ai-gigafactory-tender-deadline-2026-12",
+      "materialFacts": [
+        "EuroHPC har forlænget fristen for Lot 2-udbuddet om store AI Gigafactories til 30. december 2026",
+        "Danmark, Frankrig, Polen og Tjekkiet har tidligere afsat omkring 100 mio. euro hver til en mellemstor hub via EuroHPC",
+        "Afgørelsen om, hvilke medlemslande der kan købe kapacitet direkte, er ifølge programmets egen tidslinje stadig ikke truffet"
+      ],
+      "section": "EU & Industripolitik",
+      "headline": "'AI Gigafactories': EuroHPC postpones tender submission deadline to 30 December",
+      "primarySourceUrl": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+      "subheadline": "Dansk AI-gigafabrik-engagement rykker en dato nærmere en afgørelse.",
+      "body": [
+        "EuroHPC har udskudt fristen for Lot 2-udbuddet om AI-gigafabrikker til 30. december, mindre faciliteter til 4. februar 2027. Danmark meldte sig i juli ind i en mellemstor hub med Frankrig, Polen og Tjekkiet, cirka 100 mio. euro hver. Det er stadig ikke afgjort, hvilke lande der kan købe kapacitet."
+      ],
+      "whyItMatters": "Datoen afgør, hvor hurtigt Danmark går fra tilsagn til regnekraft, danske AI-firmaer bruger.",
+      "analysis": "At EuroHPC igen skubber fristen uden at afklare købsretten, tyder på en politisk, ikke teknisk, flaskehals.",
+      "topics": [
+        "eu",
+        "danmark",
+        "industripolitik"
+      ],
+      "entities": [
+        "EuroHPC Joint Undertaking",
+        "Europa-Kommissionen",
+        "Danmark",
+        "Frankrig",
+        "Polen",
+        "Tjekkiet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 55,
+        "novelty": 40,
+        "sourceQuality": 65,
+        "personalRelevance": 70,
+        "contrast": 15
+      },
+      "claims": [
+        {
+          "text": "EuroHPC udskød Lot 2-fristen for AI Gigafactories til 30. december 2026",
+          "sourceUrls": [
+            "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+            "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "'AI Gigafactories': EuroHPC postpones tender submission deadline to 30 December",
+          "publisher": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+          "publishedAt": "2026-12-02T10:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Call for tenders for the selection of Artificial Intelligence Gigafactory Consortia and the establishment of AI Gigafactories",
+          "publisher": "EuroHPC Joint Undertaking",
+          "url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en",
+          "publishedAt": "2026-12-02T09:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/07-1ce6c391.jpg",
+        "credit": "Kilde: EuroHPC Joint Undertaking",
+        "alt": "Arkivfoto fra EuroHPC Joint Undertakings User Forum, hvor organisationen bag AI-gigafabrik-udbuddet mødes med sine brugere",
+        "sourceUrl": "https://www.eurohpc-ju.europa.eu/media-events/press-releases_en",
+        "origin": "source",
+        "fingerprint": "eef4745c7af2f0f8e6f4d45cbbf3f1f9faf6dedcb9f3e5e572729a9a3de1e5e4f2faba9a7a656576fb3b3b3b7a62e4d6",
+        "lookedAt": "eef4745c7af2f0f8e6f4d45cbbf3f1f9faf6dedcb9f3e5e572729a9a3de1e5e4f2faba9a7a656576fb3b3b3b7a62e4d6",
+        "originalUrl": "https://www.eurohpc-ju.europa.eu/sites/default/files/styles/oe_theme_ratio_3_2_medium/public/2026-10/DSCF7263%20%281%29.jpg?h=0a9d631e&itok=zyn03IHc",
+        "focus": {
+          "x": 0.1,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "story-novo-20261204",
+      "eventKey": "novo-nordisk-ozempic-pill-fda-approval-2026-12",
+      "materialFacts": [
+        "FDA godkendte en 25 mg daglig dosis af Novo Nordisks Ozempic-pille til type 2-diabetes, ventet på markedet i januar 2027",
+        "Novo Nordisk-aktien steg omkring 3 pct. på nyheden",
+        "Det danske C25-indeks satte samme dag rekord, trukket af andre aktier end Novo"
+      ],
+      "section": "Erhverv",
+      "headline": "Novo Nordisk stock gets FDA approval for higher-dose Ozempic pill",
+      "primarySourceUrl": "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-gets-fda-approval-for-higher-dose-ozempic-pill/70604053",
+      "subheadline": "Godkendelse af en højere Ozempic-dosis giver Novo en sjælden god nyhed efter et svært 2026.",
+      "body": [
+        "FDA har godkendt en 25 mg daglig dosis af Novo Nordisks Ozempic-pille til type 2-diabetes, ventet i januar 2027. Novo-aktien steg omkring 3 pct. Samme dag satte C25-indekset dansk rekord, drevet af andre selskaber end Novo, hvis aktie ligger lavt efter et svagt 2026."
+      ],
+      "whyItMatters": "Den højere dosis giver Novo et produktargument mod Eli Lillys orale GLP-1, uden at løse de bredere problemer.",
+      "analysis": "At C25 sætter rekord, mens Novo halter efter, viser, dansk aktieøkonomi ikke er gidsel af ét selskabs kurs.",
+      "topics": [
+        "danmark",
+        "erhverv"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "FDA",
+        "Ozempic"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 40,
+        "novelty": 40,
+        "sourceQuality": 60,
+        "personalRelevance": 45,
+        "contrast": 10
+      },
+      "claims": [
+        {
+          "text": "FDA godkendte en 25 mg daglig dosis af Ozempic-pillen til type 2-diabetes",
+          "sourceUrls": [
+            "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-gets-fda-approval-for-higher-dose-ozempic-pill/70604053"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Det danske C25-indeks satte rekord samme dag",
+          "sourceUrls": [
+            "https://www.bloomberg.com/news/articles/2026-12-03/danish-stocks-hit-record-as-investors-look-beyond-novo-s-woes"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Novo Nordisk stock gets FDA approval for higher-dose Ozempic pill",
+          "publisher": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-gets-fda-approval-for-higher-dose-ozempic-pill/70604053",
+          "publishedAt": "2026-12-03T12:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Danish Stocks Hit Record as Investors Look Beyond Novo's Woes",
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/danish-stocks-hit-record-as-investors-look-beyond-novo-s-woes",
+          "publishedAt": "2026-12-03T13:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/08-dbaad1fd.jpg",
+        "credit": "Kilde: Fierce Pharma",
+        "alt": "Ozempic Pill, Ozempic, type 2 diabetes, T2D",
+        "sourceUrl": "https://www.fiercepharma.com/pharma/after-ozempic-pill-relaunch-novo-snags-fda-nod-higher-dose-diabetes",
+        "origin": "coverage",
+        "fingerprint": "000060c094c06080008060c094c0e0800000e0901280e0000000c090120cc0600020c012130b80e000c0801191110680",
+        "lookedAt": "000060c094c06080008060c094c0e0800000e0901280e0000000c090120cc0600020c012130b80e000c0801191110680",
+        "originalUrl": "https://qtxasset.com/quartz/qcloud5/media/image/novous_ozempic_25_mg_pill_1.png?VersionId=C3H0MZJSn3texJG.t1W1zdYC2djJoPh6",
+        "focus": {
+          "x": 0.657,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://mdb.ad-hoc-news.de/bild/bild-2671181_1200_675.webp",
+          "fingerprint": "e3b0c8f3f2881200e3a888f3f288110164a08d72f398920164448cf05118111804940cf0d198001882c61cf0b0b80818",
+          "reason": "off-topic"
+        },
+        {
+          "url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iLqFx.img",
+          "fingerprint": "4c1e0cfcb0b0040e8e1e0cfcb030300e1e0e4cfef034b00c171e2efef02430201f8e66dff06070608fac63dff2626470",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "story-qkd-20261204",
+      "eventKey": "qkd-227km-range-record-2026-12",
+      "materialFacts": [
+        "Forskere fra Heriot-Watt, ICFO og Strathclyde demonstrerede decoy-state kvantenøgledistribution over 227 km standardfiber",
+        "Resultatet bruger en frekvens-konverteret enkelt-foton-kilde og er publiceret i Physical Review Letters",
+        "Metoden giver en tabstolerance en størrelsesorden større end tidligere ikke-decoy-opsætninger"
+      ],
+      "section": "Kvante & Videnskab",
+      "headline": "Heriot-Watt, ICFO, and Strathclyde Researchers Extend Single-Photon QKD Reach to 227 km Using Dynamic Decoy States",
+      "primarySourceUrl": "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states/",
+      "subheadline": "Ny rækkeviderekord for kvantesikker enkeltfoton-kommunikation.",
+      "body": [
+        "Forskere fra Heriot-Watt, ICFO og Strathclyde har vist kvantenøgledistribution med decoy-states over 227 km standardfiber med en enkeltfotonkilde. Resultatet, i Physical Review Letters, viser en ikke-ideel kilde næsten bruges som en perfekt, med tabstolerance en størrelsesorden større."
+      ],
+      "whyItMatters": "Rækkevidden flytter kvantenet tættere på brug i fiber, ikke kun laben.",
+      "analysis": "Et akademisk fremskridt, ikke et produkt, men det udvider, hvor langt kvantenet kan bygges uden satellit.",
+      "topics": [
+        "quantum",
+        "videnskab"
+      ],
+      "entities": [
+        "Heriot-Watt University",
+        "ICFO",
+        "University of Strathclyde"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 35,
+        "decisionValue": 30,
+        "novelty": 60,
+        "sourceQuality": 55,
+        "personalRelevance": 55,
+        "contrast": 10
+      },
+      "claims": [
+        {
+          "text": "Forskerne demonstrerede decoy-state QKD over 227 km med en frekvens-konverteret enkeltfotonkilde, publiceret i Physical Review Letters",
+          "sourceUrls": [
+            "https://researchportal.hw.ac.uk/en/publications/decoy-state-quantum-key-distribution-over-227-km-with-a-frequency/",
+            "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Heriot-Watt, ICFO, and Strathclyde Researchers Extend Single-Photon QKD Reach to 227 km Using Dynamic Decoy States",
+          "publisher": "Quantum Computing Report",
+          "url": "https://quantumcomputingreport.com/heriot-watt-icfo-and-strathclyde-researchers-extend-single-photon-qkd-reach-to-227-km-using-dynamic-decoy-states/",
+          "publishedAt": "2026-12-03T09:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Decoy-state quantum key distribution over 227 km with a frequency-converted telecom single-photon source",
+          "publisher": "Heriot-Watt University Research Portal",
+          "url": "https://researchportal.hw.ac.uk/en/publications/decoy-state-quantum-key-distribution-over-227-km-with-a-frequency/",
+          "publishedAt": "2026-12-01T09:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-41.png",
+          "fingerprint": "2e2674993449c9146f66f49830898d166767b53c329d8d96c5f5b43c22a48ca4c6e6a83a2ae59ca4a6262d6b69e13626",
+          "reason": "chart-or-text-card"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/09-16862e57.jpg",
+        "credit": "Kilde: Heriot-Watt University, Quantum Photonics Laboratory",
+        "alt": "Arkivfoto af forskere fra Heriot-Watts Quantum Photonics Laboratory, som står bag kvante-nøgledistributionsforsøget",
+        "sourceUrl": "https://www.qpl-hwu.co.uk/",
+        "origin": "source",
+        "fingerprint": "61e062328eca1ebee1e262208c9a1a3ee0e26221859b5a3acac36161651dda5bc9c16161e60c9b9981e0e0c0c62c1d95",
+        "lookedAt": "61e062328eca1ebee1e262208c9a1a3ee0e26221859b5a3acac36161651dda5bc9c16161e60c9b9981e0e0c0c62c1d95",
+        "originalUrl": "https://www.qpl-hwu.co.uk/images/slider/groupphoto.jpg",
+        "focus": {
+          "x": 0.875,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-hormuz-20261204",
+      "eventKey": "strait-of-hormuz-mine-attacks-2026-12",
+      "materialFacts": [
+        "Irans Revolutionsgarde siger, at fire tankskibe blev antændt efter at sejle på søminer i Hormuzstrædet inden for 24 timer",
+        "Strædet, der normalt fører omkring en femtedel af verdens olieefterspørgsel, har været forstyrret siden amerikanske og israelske angreb på Iran i slutningen af februar 2026",
+        "Forhandlinger mellem Washington og Teheran er fastlåste, og Irans militær har truet med at ramme regional energiinfrastruktur"
+      ],
+      "section": "Mellemøsten",
+      "headline": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+      "primarySourceUrl": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue",
+      "subheadline": "Flere tankskibe ramt af miner i Hormuzstrædet trods amerikansk beskyttelse.",
+      "body": [
+        "Irans Revolutionsgarde oplyser, fire tankskibe er antændt efter søminer i Hormuzstrædet på et døgn. Strædet, der fører en femtedel af verdens olie, har været forstyrret siden amerikansk-israelske angreb på Iran i februar. Washington-Teheran er fastlåst."
+      ],
+      "whyItMatters": "Fortsatte mineangreb holder en femtedel af olietransport i uvished og presser priserne op.",
+      "analysis": "At Iran fortsætter trods amerikansk militær, tyder på, Teheran vælger smerten frem for at opgive kravet om sanktioner.",
+      "topics": [
+        "mellemøsten",
+        "geopolitik"
+      ],
+      "entities": [
+        "Iran",
+        "Hormuzstrædet",
+        "USA",
+        "Irans Revolutionsgarde"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 35,
+        "novelty": 45,
+        "sourceQuality": 70,
+        "personalRelevance": 20,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Fire tankskibe antændt efter søminer i Hormuzstrædet inden for 24 timer",
+          "sourceUrls": [
+            "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Strædet fører normalt omkring en femtedel af verdens olieefterspørgsel og har været forstyrret siden februar 2026",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue",
+          "publishedAt": "2026-12-03T00:17:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+          "publishedAt": "2026-12-02T10:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/10-939fd32b.jpg",
+        "credit": "Foto: Getty Images / CBS News",
+        "alt": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+        "sourceUrl": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue",
+        "origin": "article",
+        "fingerprint": "29212936331b0605292129243119060e48712834313986245151485774302615a0918837b4741bb240010a36b6b47837",
+        "lookedAt": "29212936331b0605292129243119060e48712834313986245151485774302615a0918837b4741bb240010a36b6b47837",
+        "originalUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/fbdb28be-6fbf-4eb1-b04a-4c6368bc181b/thumbnail/1200x630/2f393a6c4017e818ac9641c1da29ec99/gettyimages-2306503388.jpg",
+        "focus": {
+          "x": 0.243,
+          "y": 0.743
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "headline": "How we measure alignment",
+      "text": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "publisher": "OpenAI",
+      "section": "AI",
+      "publishedAt": "2026-12-03T16:00:00Z",
+      "summary": "OpenAI beskriver sin metode til at måle modellers alignment via statiske evalueringer, overvågning under træning og udrulning samt adversarial auditing.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "headline": "IonQ and C-DAC Sign MoU to Explore Quantum Computing in India",
+      "text": "IonQ and C-DAC Sign MoU to Explore Quantum Computing in India",
+      "url": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/",
+      "publisher": "The Quantum Insider",
+      "section": "Kvante",
+      "publishedAt": "2026-12-03T09:00:00Z",
+      "summary": "IonQ og Indiens C-DAC vil udforske trapped-ion kvanteadgang via C-DACs Qniverse-platform og mulig integration med Indiens HPC-infrastruktur.",
+      "topics": [
+        "quantum"
+      ]
+    },
+    {
+      "headline": "Novo Nordisk cuts more jobs at its Denmark strategy department",
+      "text": "Novo Nordisk cuts more jobs at its Denmark strategy department",
+      "url": "https://qz.com/novo-nordisk-job-cuts-denmark-strategy-department-120126",
+      "publisher": "Quartz",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-03T10:00:00Z",
+      "summary": "Novo Nordisk skærer yderligere i sin produkt- og portefølje-strategiafdeling i Danmark.",
+      "topics": [
+        "danmark",
+        "erhverv"
+      ]
+    },
+    {
+      "headline": "Frankrig leverer jordiske rester af personer fra 'menneske-zoo' tilbage til Fransk Guyana",
+      "text": "Frankrig leverer jordiske rester af personer fra 'menneske-zoo' tilbage til Fransk Guyana",
+      "url": "https://www.dr.dk/nyheder/udland/frankrig-leverer-jordiske-rester-af-personer-fra-menneske-zoo-tilbage-til-fransk-guyana",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "summary": "Macron kaldte tilbageleveringen af seks oprindelige guyaneres jordiske rester, udstillet som 'menneskezoo' i 1800-tallets Paris, en retfærdighedshandling.",
+      "topics": [
+        "udland"
+      ]
+    },
+    {
+      "headline": "Mumificeret mand hentet i smeltende schweizisk gletsjer",
+      "text": "Mumificeret mand hentet i smeltende schweizisk gletsjer",
+      "url": "https://www.dr.dk/nyheder/udland/mumificeret-mand-hentet-i-smeltende-schweizisk-gletsjer",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "summary": "Politiet anslår, at manden, fundet i Hüfigletsjeren, har ligget i isen i 75-100 år og søger hjælp til at identificere ham.",
+      "topics": [
+        "videnskab"
+      ]
+    },
+    {
+      "headline": "Finsk familie med otte børn fundet i Norge efter mere end to års eftersøgning",
+      "text": "Finsk familie med otte børn fundet i Norge efter mere end to års eftersøgning",
+      "url": "https://www.dr.dk/nyheder/udland/finsk-familie-med-otte-boern-fundet-i-norge-efter-mere-end-aars-eftersoegning",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-03T11:00:00Z",
+      "summary": "Forældrene er anholdt, og de otte børn er i god behold hos norske myndigheder efter mere end to års flugt fra finske myndigheder.",
+      "topics": [
+        "udland"
+      ]
+    },
+    {
+      "headline": "Microsoft Danmark ansætter ny chef",
+      "text": "Microsoft Danmark ansætter ny chef",
+      "url": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-03T11:27:00Z",
+      "summary": "Norske Ingrid Mjøen bliver ny landechef for Microsoft Danmark og Island fra 1. januar efter Mette Kaagaards afgang i maj.",
+      "topics": [
+        "danmark",
+        "erhverv"
+      ]
+    },
+    {
+      "headline": "Afgået præsidents parti vil skippe nyt præsidentvalg i Serbien",
+      "text": "Afgået præsidents parti vil skippe nyt præsidentvalg i Serbien",
+      "url": "https://www.dr.dk/nyheder/udland/afgaaet-praesidents-parti-vil-skippe-nyt-praesidentvalg-i-serbien",
+      "publisher": "DR",
+      "section": "Verden",
+      "publishedAt": "2026-12-03T13:00:00Z",
+      "summary": "Aleksandar Vučićs parti stiller ikke op til det kommende præsidentvalg, som partiformanden kalder 'en farce'.",
+      "topics": [
+        "geopolitik"
+      ]
+    },
+    {
+      "headline": "Lyseksplosion i Kolding trods skyhøj elpris",
+      "text": "Lyseksplosion i Kolding trods skyhøj elpris",
+      "url": "https://www.dr.dk/nyheder/indland/lyseksplosion-i-kolding-trods-skyhoej-elpris",
+      "publisher": "DR",
+      "section": "Danmark",
+      "publishedAt": "2026-12-03T15:00:00Z",
+      "summary": "Kolding Lysfestival fortsætter til 5. december, selvom elprisen har nået sit højeste niveau i 13 år.",
+      "topics": [
+        "danmark"
+      ]
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "oversaetterens-forsvinden",
+    "title": "Oversætterens forsvinden",
+    "thesis": "Verdenslitteratur holder op med at gå via engelsk som mellemstation inden for et årti.",
+    "horizon": "inden for ti år",
+    "body": [
+      "Maskinoversættelse gør direkte oversættelse fra små sprog økonomisk bæredygtig, så engelsk mister sin rolle som forlagenes mellemstation."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis store forlag om ti år stadig ruter oversættelser fra mindre sprog gennem engelsk som standardvej, selvom gratis maskinoversættelse af høj kvalitet er bredt tilgængelig for dem; det kontrolleres i forlagenes egne oversættelseskontrakter og rettighedshandler.",
+    "topics": [
+      "kultur",
+      "sprog",
+      "teknologi"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-lexfridman-kokotajlo-20261204",
+      "tier": "featured",
+      "mode": "watch",
+      "kind": "podcast-interview",
+      "status": "new",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization",
+      "creator": "Lex Fridman med Daniel Kokotajlo",
+      "provider": "Lex Fridman Podcast (YouTube)",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "availability": "Frit tilgængelig på YouTube og som podcast",
+      "commitment": "Lang samtale, cirka 3 timer",
+      "topics": [
+        "ai"
+      ],
+      "isFeatured": true,
+      "description": "Episode #506, udgivet 1. december 2026: AI Futures Project-direktøren og hovedforfatter til 'AI 2027' Daniel Kokotajlo lægger konkrete scenarier for overgangen til superintelligens og sætter sin egen vurdering af risikoen for AI-overtagelse til over 70 pct. på den nuværende kurs.",
+      "rationale": "Kokotajlo er den person bag 'AI 2027'-scenariet, hvis tidslinjer allerede er blevet en fast reference i debatten om laboratoriernes tempo — her forklarer han selv, hvilke konkrete observationer der ville ændre hans tal, hvilket giver et grundlag for at vurdere næste års faktiske udvikling imod en navngiven forudsigelse i stedet for generel bekymring.",
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-04/r01-31cb771f.jpg",
+        "credit": "Lex Fridman Podcast / YouTube",
+        "alt": "Daniel Kokotajlo i samtale med Lex Fridman",
+        "sourceUrl": "https://www.youtube.com/watch?v=69lmLakvDdE",
+        "originalUrl": "https://img.youtube.com/vi/69lmLakvDdE/hqdefault.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "rec-stratechery-garman-20261204",
+      "tier": "short",
+      "mode": "read",
+      "kind": "interview",
+      "status": "new",
+      "title": "An Interview With AWS CEO Matt Garman About AWS's Past and Future",
+      "creator": "Ben Thompson",
+      "provider": "Stratechery",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman/",
+      "commitment": "15 minutter læsning",
+      "topics": [
+        "ai",
+        "investeringer"
+      ],
+      "isFeatured": false,
+      "note": "Garman gennemgår AWS' 20 år og hvorfor Nitro, Graviton og Trainium gør skybygning til en chipstrid, ikke kun en softwarestrid."
+    },
+    {
+      "id": "rec-luban-rawls-envy-20261204",
+      "tier": "short",
+      "mode": "read",
+      "kind": "academic-paper",
+      "status": "available",
+      "title": "Rawls and Envy",
+      "creator": "Daniel Luban",
+      "provider": "Project MUSE / forfatterens egen side",
+      "url": "https://daniel-luban.com/wp-content/uploads/2026/06/rawl-and-envy.pdf",
+      "commitment": "20-30 minutters læsning",
+      "topics": [
+        "filosofi"
+      ],
+      "isFeatured": false,
+      "note": "Analytisk politisk filosofi om, hvordan Rawls behandler misundelse — en tradition uden for din læste hylde, der udfordrer, hvor let egalitær fordeling forsvares uden at regne følelsen af uretfærdighed ind."
+    },
+    {
+      "id": "rec-mr-rajagopalan-20261204",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "new",
+      "title": "Podcast with Shruti Rajagopalan",
+      "creator": "Tyler Cowen",
+      "provider": "Marginal Revolution",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html",
+      "commitment": "45-60 minutter",
+      "topics": [
+        "investeringer"
+      ],
+      "isFeatured": false,
+      "note": "Cowen taler med Rajagopalan om Emergent Ventures Indias no-strings-grants og hvordan de har flyttet unge indiske grundlæggere, et direkte kig på statslig/privat venturekapital uden for USA og Kina."
+    },
+    {
+      "id": "rec-fotografisk-ung-dansk-20261204",
+      "tier": "short",
+      "mode": "experience",
+      "kind": "exhibition",
+      "status": "available",
+      "title": "Ung dansk fotografi '26",
+      "creator": "Jacob Møller, Nivikka Andersen, Sunniva Hestenes, Erdal Bilici, Alva Le Febvre, Katinka Klinge Albrechtsen og Marie Elisabeth Munkner",
+      "provider": "Fotografisk Center, København",
+      "url": "https://www.fotografiskcenter.dk/udstillinger",
+      "availability": "Staldgade 16, København V, til 17. januar 2027",
+      "commitment": "45-60 minutter",
+      "topics": [
+        "kultur"
+      ],
+      "isFeatured": false,
+      "note": "Syv nye danske fotografpositioner om blikket og billedets magt — en anden udstilling end den, der har kørt på stedet tidligere i ugen."
+    },
+    {
+      "id": "rec-chinatalk-slowdown-20261204",
+      "tier": "short",
+      "mode": "read",
+      "kind": "analysis",
+      "status": "new",
+      "title": "If US AI slows down, what happens to Chinese AI?",
+      "creator": "ChinaTalk",
+      "provider": "ChinaTalk",
+      "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+      "commitment": "15-20 minutter",
+      "topics": [
+        "ai",
+        "geopolitik"
+      ],
+      "isFeatured": false,
+      "note": "Argumenterer imod den intuitive antagelse, at en amerikansk opbremsning automatisk lader Kina indhente — kun hvis alle frontier-labs bremser samtidig, hvilket kræver statslig indgriben."
+    },
+    {
+      "id": "rec-econtalk-kass-20261204",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "new",
+      "title": "Teaching, Friendship, and the Gift of Attention",
+      "creator": "Russ Roberts med Leon Kass",
+      "provider": "EconTalk",
+      "url": "https://www.econtalk.org/teaching-friendship-and-the-gift-of-attention-with-leon-kass/",
+      "commitment": "60-75 minutter",
+      "topics": [
+        "filosofi"
+      ],
+      "isFeatured": false,
+      "note": "Kass' pointe om opmærksomhed som en gave i klasserummet er en stille modvægt til AI-tutorer: det, der ikke kan automatiseres, er det delte rum, hvor en halvfærdig tanke bliver taget seriøst."
+    },
+    {
+      "id": "rec-willison-prince-pqc-20261204",
+      "tier": "short",
+      "mode": "read",
+      "kind": "blog-post",
+      "status": "new",
+      "title": "Matthew Prince on Post-Quantum Cryptography",
+      "creator": "Simon Willison",
+      "provider": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince-on-post-quantum-cryptography/",
+      "commitment": "5 minutter",
+      "topics": [
+        "quantum"
+      ],
+      "isFeatured": false,
+      "note": "Cloudflares topchef forklarer branchens pres for at skifte til kvantesikker kryptering nu, før kvantecomputere kan bryde dagens nøgler bagudrettet."
+    },
+    {
+      "id": "rec-epoch-agents-20261204",
+      "tier": "short",
+      "mode": "read",
+      "kind": "analysis",
+      "status": "available",
+      "title": "Hundreds of millions of AI agents are coming. Is there work for them?",
+      "creator": "Epoch AI",
+      "provider": "Epoch AI",
+      "url": "https://epochai.substack.com/p/hundreds-of-millions-of-ai-agents",
+      "commitment": "15 minutter",
+      "topics": [
+        "ai",
+        "investeringer"
+      ],
+      "isFeatured": false,
+      "note": "Fra oktober, stadig relevant: Epochs beregning af, hvor mange AI-agenter regnekraften kan drive, er baggrund for at vurdere, om Cognitions værdisætning er efterspørgsels- eller udbudsdrevet."
+    }
+  ]
+}
