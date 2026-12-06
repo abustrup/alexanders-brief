@@ -1,0 +1,1104 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "daily-2026-12-06-0600",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T05:30:00.000Z",
+  "readingMinutes": 7,
+  "title": "Alexanders Brief – 6. december 2026",
+  "dek": "AI-laboratorier fremrykker hastekryptering, Nvidia-sagen tykner, og Sachsen-Anhalt afgør et brud på Tysklands brandmur.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-ai-crypto-pqc-2026-12-06",
+      "eventKey": "ai-openai-anthropic-crypto-weakness-pqc-2026-12",
+      "materialFacts": [
+        "OpenAI og Anthropic fandt uafhængigt svagheder i kryptografi, der beskytter internettet, via upublicerede modeller",
+        "Fundene er indberettet til den amerikanske regering; metode og tidslinje er ikke offentliggjort",
+        "Svaghederne rammer ikke NISTs postquantum-standarder og udgør ifølge selskaberne ingen akut trussel",
+        "Overgangen til postquantum-kryptering fremrykkes fra flere år til første halvår 2027",
+        "NSA bad 3. december amerikanske sikkerhedssystemer om at skifte omgående"
+      ],
+      "section": "Teknologi",
+      "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "primarySourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "subheadline": "OpenAI og Anthropic fandt uafhængigt svagheder i kryptografien bag internettet",
+      "body": [
+        "Fundene kom fra upublicerede modeller og er meldt til den amerikanske regering. De rammer ikke NISTs postquantum-standarder og er ingen akut trussel, men selskaberne fremrykker omstillingen til 2027."
+      ],
+      "whyItMatters": "Når frontmodeller selv finder svagheder i nettets kryptografi, må resten opgradere hurtigere end planlagt.",
+      "analysis": "Selskaberne holder metode og tidslinje tilbage, hvilket kritikere kalder for vagt til at være et reelt varsel.",
+      "counterpoint": "Tidligere rygter om et knækket RSA-2048 endte kun i teoretiske papirer.",
+      "topics": [
+        "ai",
+        "teknologi",
+        "cybersikkerhed",
+        "quantum"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "NSA",
+        "NIST"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 88,
+        "decisionValue": 75,
+        "novelty": 80,
+        "sourceQuality": 85,
+        "personalRelevance": 90,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Svaghederne findes i upublicerede modeller og er rapporteret til den amerikanske regering.",
+          "sourceUrls": [
+            "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Selskaberne fremrykker overgangen til postquantum-kryptering til første halvår 2027.",
+          "sourceUrls": [
+            "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Kritikere kalder udmeldingen vag og uden teknisk substans.",
+          "sourceUrls": [
+            "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "publishedAt": "2026-12-05T16:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "'Ignorér det ikke. Undervurdér det ikke': Techchef advarer om AI og kryptering",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/ignorer-det-ikke-undervurder-det-ikke-techchef-advarer-om-ai-og-kryptering",
+          "publishedAt": "2026-12-05T20:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "OpenAI and Anthropic Are Vagueposting About Cryptography Again",
+          "publisher": "Gizmodo",
+          "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
+          "publishedAt": "2026-12-05T18:00:00.000Z",
+          "kind": "analysis"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://asset.dr.dk/drdk/umbraco-images/bgemq4aj/20261203-072723-1.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+          "fingerprint": "423269cd4d69312e0273c9cccc68703113f1cccccccc706171f0dc8e8eccf8f0f0d49e0a4e8e8cf0d45a1d0d4d4d0ebc",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://www.usnews.com/dims4/USNEWS/3707f13/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F26%2Fdf0dda43e58eadf3d3a6cb41efea1d%2Fed333d5709aa4c1ab9422a889d45796dAnthropic_IPO__8468.jpg",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+          "fingerprint": "100f3cb0b77172b6214fbc31a6b172b2314fb47122a1f872211fb4716221f8f94fb774706221a4d85f37f4d0632468a4",
+          "reason": "stock-or-ai"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/01-ce386339.jpg",
+        "credit": "Foto: ANI / Reuters",
+        "alt": "Sam Altman, topchef i OpenAI (til venstre), og Dario Amodei, topchef i Anthropic (til højre)",
+        "sourceUrl": "https://gulfnews.com/technology/openai-and-anthropic-identify-weaknesses-in-encryption-protocols-dismiss-immediate-threat-1.500772788",
+        "origin": "coverage",
+        "fingerprint": "e6676666e7edcceee7e766e6e7edcceee6e6c767e7e5ccace6c7c367e7e4c4ace787e5e5a5e6c6a68505e5a7a5e3c6a6",
+        "lookedAt": "e6676666e7edcceee7e766e6e7edcceee6e6c767e7e5ccace6c7c367e7e4c4ace787e5e5a5e6c6a68505e5a7a5e3c6a6",
+        "originalUrl": "https://media.assettype.com/gulfnews%2F2026-12-06%2Fapbfgmuj%2FANI_20260924005510.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true",
+        "focus": {
+          "x": 0.724,
+          "y": 0.036
+        }
+      }
+    },
+    {
+      "id": "story-quantinuum-gpu-2026-12-06",
+      "eventKey": "quantinuum-helios-gpu-decoding-fault-tolerant-2026-12",
+      "materialFacts": [
+        "Quantinuums 98-qubit Helios-processor koblet via NVQLink til Nvidias Grace Hopper-arkitektur",
+        "En GPU traf fejlkorrektionens beslutninger i realtid under en komplet logisk beregning",
+        "Den effektive logiske fejlrate pr. operationslag faldt fra 10,79 til 0,719 procent, cirka 15 gange",
+        "Quantinuum kalder det branchens første universelle fejltolerante beregning styret af GPU-afkodning i realtid"
+      ],
+      "section": "Teknologi",
+      "headline": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+      "primarySourceUrl": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+      "subheadline": "98-qubit Helios lod en GPU rette fejl i realtid under en logisk beregning",
+      "body": [
+        "Quantinuum forbandt Helios til Nvidias Grace Hopper via NVQLink, så en GPU traf fejlkorrektionens beslutninger undervejs. Det sænkede fejlraten fra 10,79 til 0,719 procent pr. lag, cirka 15 gange."
+      ],
+      "whyItMatters": "Fejlkorrektion i realtid er flaskehalsen, der skal løses, før kvantecomputere kan køre pålidelige beregninger.",
+      "analysis": "Partnerskabet med Nvidia peger på, at fremtidens kvantemaskiner styres af klassisk GPU-hardware, ikke kvantehardware alene.",
+      "topics": [
+        "quantum",
+        "teknologi"
+      ],
+      "entities": [
+        "Quantinuum",
+        "NVIDIA"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 55,
+        "novelty": 85,
+        "sourceQuality": 88,
+        "personalRelevance": 80,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Helios udførte en fuldt fejltolerant logisk beregning styret af GPU-afkodning i realtid.",
+          "sourceUrls": [
+            "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "GPU-afkodning sænkede den effektive logiske fejlrate fra 10,79 til 0,719 procent pr. operationslag.",
+          "sourceUrls": [
+            "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+            "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+          "publisher": "Quantinuum",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+          "publishedAt": "2026-12-02T14:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Quantinuum Demonstrates Real-Time GPU Decoding During Quantum Computation",
+          "publisher": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+          "publishedAt": "2026-12-02T18:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6b0f18ed7dd1cc90ef3030c8_Quantinuum-Demonstrates-First-Fault-Tolerant-Quantum-Computation-MP.png",
+          "fingerprint": "968eeda923c0b696a6466c69328822b2b7c4a44d33aad022d1ca99c45b2a9020caa455c4b14968828e248a9635cd6d92",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-02_18-27.png",
+          "fingerprint": "0f336969314d35df07336969314719ef3371496939cd4d733369cd69798a8e6371ccd4e878d74c0aec9486c47482545f",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://media.datacenterdynamics.com/media/images/helios-system_hero-image.2e16d0ba.fill-1200x630.png",
+          "reason": "stock-or-ai"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/02-11feee94.jpg",
+        "credit": "Foto: Joe Jenkins Photography",
+        "alt": "Quantinuum Helios-kvantecomputerens chip-modul fremvist på en konference",
+        "sourceUrl": "https://www.joejenkinsphoto.com/quantinuum",
+        "origin": "coverage",
+        "fingerprint": "768c86a58d693b1e6e8ca7a6a5ed311b4c852726a4cd71390d27262626cce8340726624626a6cc702663434362668ed8",
+        "lookedAt": "768c86a58d693b1e6e8ca7a6a5ed311b4c852726a4cd71390d27262626cce8340726624626a6cc702663434362668ed8",
+        "originalUrl": "https://images.squarespace-cdn.com/content/v1/65656e120a3cbd1f9a36f6ef/d5551bea-1671-47fc-9268-7b84d998e4de/DSC_8335.jpg?format=2500w",
+        "focus": {
+          "x": 0.236,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "story-huang-transcript-2026-12-06",
+      "eventKey": "nvidia-huang-closed-door-testimony-transcript-2026-12",
+      "materialFacts": [
+        "House Foreign Affairs Committee offentliggjorde 5. december udskriften af Huangs lukkede-dørs-vidneudsagn fra 1. december",
+        "Huang svarede 'det ved jeg ikke'/'jeg kan ikke erindre' 122 gange under de cirka 12 timer",
+        "Huang erkendte at have mødt den formodede kinesiske spion Alice Huang i maj 2026 under en Kina-rejse med Trump",
+        "Huang efterlod enheder med fortrolige Nvidia-oplysninger uden opsyn omkring Alice Huang",
+        "Huang medgav at have set rapporter om chipsmugling til Kina, uden at afvise dem som tidligere",
+        "Energiminister Chris Wright bekræftede, at Huangs sikkerhedsgodkendelse bortfaldt, da han trak sig som Nvidia-direktør i november"
+      ],
+      "section": "Erhverv",
+      "headline": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang's House testimony",
+      "primarySourceUrl": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+      "subheadline": "Udskrift viser, at Huang svarede 'det ved jeg ikke' 122 gange på 12 timer",
+      "body": [
+        "Huang mødte den formodede spion Alice Huang i maj under en Kina-rejse med Trump og efterlod fortrolige Nvidia-enheder uden opsyn omkring hende. Han medgav rapporter om chipsmugling til Kina. Energiminister Wright bekræftede, at hans sikkerhedsgodkendelse bortfaldt i november."
+      ],
+      "whyItMatters": "Udskriften lægger stof til, om Nvidias eksportkontrol og ledelse skal holdes ansvarlige.",
+      "analysis": "At en tidligere Nvidia-chef mister sin godkendelse midt i sagen, viser hvor alvorligt Washington tager den.",
+      "topics": [
+        "ai",
+        "usa",
+        "erhverv"
+      ],
+      "entities": [
+        "Jensen Huang",
+        "Nvidia",
+        "Alice Huang",
+        "Chris Wright",
+        "US House Foreign Affairs Committee",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 70,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "personalRelevance": 70,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Huang erkendte at have mødt Alice Huang i maj 2026 under en Kina-rejse med Trump.",
+          "sourceUrls": [
+            "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Huang svarede 'det ved jeg ikke' eller lignende 122 gange under udspørgningen.",
+          "sourceUrls": [
+            "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+            "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Energiminister Chris Wright bekræftede, at Huangs sikkerhedsgodkendelse bortfaldt, da han trak sig i november.",
+          "sourceUrls": [
+            "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang's House testimony",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+          "publishedAt": "2026-12-04T23:01:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "In closed-door testimony, Nvidia's Huang said 'I don't know' 122 times",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
+          "publishedAt": "2026-12-05T10:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/03-e0b0eca4.jpg",
+        "credit": "Kilde: NBC News",
+        "alt": "Meeting Alice, deleted messages, a call from Vance: Highlights from Jensen Huang's House testimony",
+        "sourceUrl": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+        "origin": "article",
+        "fingerprint": "74273322666767b7f6213163c6e64727f3613143d2c6c667e5607151d3e2c2c66062f2d593a38382c8e1b2d5b1212b0b",
+        "lookedAt": "74273322666767b7f6213163c6e64727f3613143d2c6c667e5607151d3e2c2c66062f2d593a38382c8e1b2d5b1212b0b",
+        "originalUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-Jensen-Huangew-422p-336b73.jpg",
+        "focus": {
+          "x": 0.72,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-forthood-execution-2026-12-06",
+      "eventKey": "fort-hood-hasan-firing-squad-execution-2026-12",
+      "materialFacts": [
+        "Nidal Hasan, 56, blev henrettet ved skydekommando på Fort Hood 5. december, erklæret død kl. 13.17 lokal tid",
+        "14 frivillige soldater udgjorde skydekommandoet, fire med skarp ammunition",
+        "Det er den amerikanske hærs første henrettelse ved skydekommando siden 1945 og første militære henrettelse siden 1961",
+        "Trump-administrationen godkendte skydekommando som henrettelsesmetode i april 2026",
+        "Hasan dræbte 13 og sårede 32 på Fort Hood i 2009 og blev dømt til døden i 2013"
+      ],
+      "section": "Udland",
+      "headline": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
+      "subheadline": "Første amerikanske militære henrettelse ved skydekommando siden 1945",
+      "body": [
+        "Nidal Hasan, 56, blev erklæret død kl. 13.17, hvor han i 2009 dræbte 13 og sårede 32 på Fort Hood. Et skydekommando på 14 frivillige udførte henrettelsen, som Trump-administrationen godkendte som metode i april. Det er militærets første skydekommando siden 2. verdenskrig og første henrettelse siden 1961."
+      ],
+      "whyItMatters": "Sagen genåbner debatten om dødsstraf i militæret, 17 år efter landets værste angreb på en militærbase.",
+      "analysis": "Hegseth kaldte metoden et 'no-brainer', der skal demonstrere konsekvens snarere end et etisk valg.",
+      "topics": [
+        "usa",
+        "retssystem",
+        "militær"
+      ],
+      "entities": [
+        "Nidal Hasan",
+        "Pete Hegseth",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 30,
+        "novelty": 90,
+        "sourceQuality": 85,
+        "personalRelevance": 20,
+        "contrast": 85
+      },
+      "claims": [
+        {
+          "text": "Nidal Hasan blev henrettet ved skydekommando på Fort Hood 5. december 2026.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Det er den amerikanske hærs første henrettelse ved skydekommando siden 1945.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
+          "publishedAt": "2026-12-05T20:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Manden bag Fort Hood-massakren er blevet henrettet med skud",
+          "publisher": "DR",
+          "url": "https://www.dr.dk/nyheder/udland/manden-bag-fort-hood-massakren-er-blevet-henrettet-med-skud",
+          "publishedAt": "2026-12-05T20:30:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/04-083e28dd.jpg",
+        "credit": "Kilde: Al Jazeera",
+        "alt": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
+        "origin": "article",
+        "fingerprint": "32129a3b3b581f07335a9a393bdc190f335b1839595a581e999998b9795ad819999919b979d85e98993938787999db9c",
+        "lookedAt": "32129a3b3b581f07335a9a393bdc190f335b1839595a581e999998b9795ad819999919b979d85e98993938787999db9c",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338783065135-1796490115.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.209,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-afd-firewall-2026-12-06",
+      "eventKey": "tyskland-afd-brandmauer-fdp-bsw-2026-12",
+      "materialFacts": [
+        "FDP ophævede 29. november sin resolution fra 2020 om aldrig at stemme med AfD og vil nu afgøre sag for sag",
+        "Venstrepopulistiske BSW afviste samtidig at sætte klarere grænser for AfD-samarbejde",
+        "8. december stemmer Sachsen-Anhalts delstatsparlament om ny ministerpræsident",
+        "AfD'ens Ulrich Siegmund, 36, mangler tre stemmer efter partiets 43,8 procent ved valget i september, hvor AfD fik 39 af 83 mandater",
+        "Tyske indenrigsministre siger, der er sikkerhedsgarantier klar, hvis AfD får adgang til en delstats efterretningstjeneste"
+      ],
+      "section": "Udland",
+      "headline": "German interior ministers say safeguards in place if AfD enters state government",
+      "primarySourceUrl": "https://kfgo.com/2026/12/04/german-interior-ministers-say-safeguards-in-place-if-afd-enters-state-government",
+      "subheadline": "FDP og BSW opgiver forbud mod AfD-samarbejde før afstemning i Sachsen-Anhalt",
+      "body": [
+        "FDP ophævede 29. november sin resolution fra 2020 om aldrig at stemme med AfD og vil nu afgøre sag for sag. 8. december stemmer Sachsen-Anhalts parlament om ministerpræsident, hvor AfD'ens Ulrich Siegmund mangler tre stemmer efter partiets 43,8 procent i september."
+      ],
+      "whyItMatters": "Et AfD-ledet delstatsstyre giver partiet adgang til efterretningstjenesten, der selv kalder dets afdeling højreekstrem.",
+      "analysis": "Ministre lover sikkerhedsgarantier, men bruddet med 'brandmuren' er sket uanset udfaldet 8. december.",
+      "topics": [
+        "tyskland",
+        "europa",
+        "politik"
+      ],
+      "entities": [
+        "FDP",
+        "BSW",
+        "AfD",
+        "Ulrich Siegmund",
+        "CDU"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 55,
+        "novelty": 75,
+        "sourceQuality": 75,
+        "personalRelevance": 35,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "FDP ophævede 29. november 2026 sit forbud mod at stemme med AfD.",
+          "sourceUrls": [
+            "https://kfgo.com/2026/12/04/german-interior-ministers-say-safeguards-in-place-if-afd-enters-state-government"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Sachsen-Anhalts parlament stemmer 8. december om ministerpræsident, med AfD's Siegmund tre stemmer fra majoritet.",
+          "sourceUrls": [
+            "https://kfgo.com/2026/12/04/german-interior-ministers-say-safeguards-in-place-if-afd-enters-state-government"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "German interior ministers say safeguards in place if AfD enters state government",
+          "publisher": "KFGO (Reuters)",
+          "url": "https://kfgo.com/2026/12/04/german-interior-ministers-say-safeguards-in-place-if-afd-enters-state-government",
+          "publishedAt": "2026-12-04T12:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Small parties lift ban on cooperation with far right",
+          "publisher": "DW News",
+          "url": "https://www.theirishchannel.com/small-parties-lift-ban-on-cooperation-with-far-right-dw-news/",
+          "publishedAt": "2026-12-04T09:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/05-e8919367.jpg",
+        "credit": "Kilde: Reuters",
+        "alt": "Ulrich Siegmund, AfD's kandidat til ministerpræsidentposten i Sachsen-Anhalt",
+        "sourceUrl": "https://kfgo.com/2026/12/04/german-interior-ministers-say-safeguards-in-place-if-afd-enters-state-government",
+        "origin": "coverage",
+        "fingerprint": "c68627c7a3a82e26860767c767282e278727e58767504c670b66a49367714c466be6a6b3c2e388cee5652233c2c358cc",
+        "lookedAt": "c68627c7a3a82e26860767c767282e278727e58767504c670b66a49367714c466be6a6b3c2e388cee5652233c2c358cc",
+        "originalUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/04/2026-12-04T152736Z_1_LYNXMPEMB31CL_RTROPTP_3_GERMANY-POLITICS-AFD.JPG",
+        "focus": {
+          "x": 0.236,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-gaza-fuel-crisis-2026-12-06",
+      "eventKey": "gaza-sundhedssystem-braendstofkrise-2026-12",
+      "materialFacts": [
+        "WHO og OCHA meddelte Gazas sundhedsministerium, at dieseltilførsel til hospitaler og ambulancer stoppede 2. december",
+        "Mindst 26 sundhedsfaciliteter, heriblandt fire store hospitaler, risikerer ifølge Health Cluster at løbe tør for brændstof inden syv dage",
+        "Krisen rammer couveuser, intensivafdelinger, dialyse og den primære oxygenproduktion",
+        "Læger siger, hospitalerne kan holde minimal drift fem til seks dage mere"
+      ],
+      "section": "Mellemøsten",
+      "headline": "Gaza hospitals face fuel crisis as patients' lives hang in the balance",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
+      "subheadline": "26 sundhedsfaciliteter risikerer at løbe tør for brændstof inden for en uge",
+      "body": [
+        "WHO og OCHA meddelte Gazas sundhedsministerium, at dieseltilførslen til hospitaler og ambulancer stoppede 1. december uden udsigt til ny finansiering. Mindst 26 faciliteter, deriblandt fire store hospitaler, risikerer at løbe tør, hvilket rammer couveuser, intensiv og dialyse."
+      ],
+      "whyItMatters": "Uden brændstof kan hospitalerne ifølge læger kun holde minimal drift fem-seks dage mere.",
+      "analysis": "Krisen viser, at humanitær adgang nu afgør, om Gazas sundhedssystem overlever vinteren, ikke kun våbenstilstanden.",
+      "topics": [
+        "mellemøsten",
+        "sundhed",
+        "humanitær"
+      ],
+      "entities": [
+        "WHO",
+        "OCHA",
+        "Gazas sundhedsministerium"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 85,
+        "decisionValue": 35,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 20,
+        "contrast": 75
+      },
+      "claims": [
+        {
+          "text": "Mindst 26 sundhedsfaciliteter i Gaza risikerer at løbe tør for brændstof inden syv dage.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Dieseltilførslen til hospitaler og ambulancer stoppede omkring 1.-2. december 2026.",
+          "sourceUrls": [
+            "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Humanitarian Situation Report",
+          "publisher": "OCHA",
+          "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+          "publishedAt": "2026-12-03T12:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Gaza hospitals face fuel crisis as patients' lives hang in the balance",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
+          "publishedAt": "2026-12-03T14:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/06-2bec6c6b.jpg",
+        "credit": "Kilde: Al Jazeera",
+        "alt": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
+        "origin": "article",
+        "fingerprint": "3939390f5f3f3e3a39393d07bf3d3f3e79797587bfad3d3e7874f5afbfae6d3abcf6f62f3d6fec6ef2f25665286f6ee6",
+        "lookedAt": "3939390f5f3f3e3a39393d07bf3d3f3e79797587bfad3d3e7874f5afbfae6d3abcf6f62f3d6fec6ef2f25665286f6ee6",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_3945-1796327994.jpeg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.236,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-ebola-drc-2026-12-06",
+      "eventKey": "ebola-drc-bundibugyo-udbrud-2026-12",
+      "materialFacts": [
+        "WHO melder om omkring 6.200 bekræftede dødsfald og en dødelighed på 49,5 procent i udbruddet af den sjældne Bundibugyo-virusstamme",
+        "Transmission foregår fortsat i 69 sundhedszoner",
+        "1. december kom 58 nye bekræftede tilfælde til, især i Nord-Kivu og Ituri",
+        "Angreb på sundhedspersonale har sænket smitteopsporingen til 81 procent, under målet på 95 procent",
+        "WHO kalder det det største ebolaudbrud i DR Congos historie"
+      ],
+      "section": "Afrika",
+      "headline": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+      "primarySourceUrl": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+      "subheadline": "Omkring 12.600 smittede gør udbruddet til det største ebolaudbrud i DR Congos historie",
+      "body": [
+        "WHO melder om cirka 6.200 døde og en dødelighed på 49,5 procent i udbruddet af den sjældne Bundibugyo-stamme, der spreder sig i 69 sundhedszoner. 1. december kom 58 nye tilfælde til, mest i Nord-Kivu. Angreb på sundhedspersonale har sænket smitteopsporingen til 81 procent, under målet på 95."
+      ],
+      "whyItMatters": "Det er det største ebolaudbrud i DR Congos historie, i et konfliktområde.",
+      "analysis": "Når opsporingen halter bag målet i konfliktzonen, er udbruddets reelle omfang nok undervurderet.",
+      "topics": [
+        "sundhed",
+        "afrika"
+      ],
+      "entities": [
+        "WHO",
+        "DR Congos sundhedsministerium"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 30,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "personalRelevance": 15,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Udbruddet har kostet omkring 6.200 bekræftede dødsfald med en dødelighed på 49,5 procent.",
+          "sourceUrls": [
+            "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Det er det største registrerede ebolaudbrud i DR Congos historie.",
+          "sourceUrls": [
+            "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+            "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+          "publisher": "WHO",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+          "publishedAt": "2026-12-01T12:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "The perfect storm behind Congo's deadliest Ebola outbreak",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak",
+          "publishedAt": "2026-11-28T10:00:00.000Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/07-cb87eaae.jpg",
+        "credit": "Kilde: MSF",
+        "alt": "Sundhedsarbejder i beskyttelsesudstyr på MSF's ebola-behandlingscenter i Bunia, DR Congo",
+        "sourceUrl": "https://www.doctorswithoutborders.org/latest/ebola-disease-outbreak-2026-how-msf-responding",
+        "origin": "coverage",
+        "fingerprint": "9e1f1b3f3f3f1e7f1f3b1b3f3f3f3e7f2f191b2e3f5f3fbf77193b6f3ecf3f3f39187b6f7fcd3f3f3c196ded7fcdff7f",
+        "lookedAt": "9e1f1b3f3f3f1e7f1f3b1b3f3f3f3e7f2f191b2e3f5f3fbf77193b6f3ecf3f3f39187b6f7fcd3f3f3c196ded7fcdff7f",
+        "originalUrl": "https://www.doctorswithoutborders.org/sites/default/files/styles/dual_cta_tablet/public/image_base_media/2026/08/MSF370908.jpg?itok=faAXBD-X",
+        "focus": {
+          "x": 0.279,
+          "y": 0.625
+        }
+      }
+    },
+    {
+      "id": "story-openai-ads-run-rate-2026-12-06",
+      "eventKey": "openai-chatgpt-ads-3b-run-rate-2026-12",
+      "materialFacts": [
+        "OpenAIs finansdirektør Sarah Friar sagde 3. december på Axios' AI+ Summit, at ChatGPT-reklamer 'annualiserede en rate på 3 mia. dollar' efter Cyber Monday",
+        "Det er op fra en rate på 2 mia. dollar mindre end en måned tidligere",
+        "Friar medgav, at tallet er udregnet fra en enkelt topdag og vil tage tid at blive stabilt",
+        "OpenAIs samlede årlige omsætning ligger nu nær 50 mia. dollar"
+      ],
+      "section": "Erhverv",
+      "headline": "OpenAI's annualized revenue reportedly hovers at $50B",
+      "primarySourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "subheadline": "ChatGPT-reklamer nåede en årlig rate på 3 mia. dollar efter Cyber Monday alene",
+      "body": [
+        "Finansdirektør Sarah Friar sagde 3. december, at reklamerne 'annualiserede en rate på 3 mia. dollar' efter Cyber Monday, op fra 2 mia. en måned før. Hun medgav, at tallet stammer fra én topdag og 'vil tage lidt tid' at blive stabilt. Samlet omsætning ligger nær 50 mia. dollar årligt."
+      ],
+      "whyItMatters": "Reklamer kan blive en vigtig indtægtskilde, men ét tal fra én shoppingdag siger intet om en stabil forretning.",
+      "analysis": "At direktøren selv flagger ekstrapolationen, er en sjælden indrømmelse af, hvor tynd AI-vækstfortællinger ofte er.",
+      "topics": [
+        "ai",
+        "erhverv",
+        "usa"
+      ],
+      "entities": [
+        "OpenAI",
+        "Sarah Friar"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 60,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "personalRelevance": 85,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "OpenAIs finansdirektør sagde, at reklameforretningen annualiserede en rate på 3 mia. dollar efter Cyber Monday.",
+          "sourceUrls": [
+            "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "OpenAIs samlede årlige omsætning ligger nær 50 mia. dollar.",
+          "sourceUrls": [
+            "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "publishedAt": "2026-12-04T16:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/08-c9849602.jpg",
+        "credit": "Tomohiro Ohsumi/Getty Images",
+        "alt": "Sam Altman, topchef i OpenAI",
+        "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "origin": "article",
+        "fingerprint": "a763a378e4c4f49c636231f8c4c6e6b8626261e8d286c6b2c26360e8d2a6a6b2d2e368ccf06707a3d2636cdcb2450743",
+        "lookedAt": "a763a378e4c4f49c636231f8c4c6e6b8626261e8d286c6b2c26360e8d2a6a6b2d2e368ccf06707a3d2636cdcb2450743",
+        "originalUrl": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+        "focus": {
+          "x": 0.1,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
+      "headline": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
+      "url": "https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/",
+      "publisher": "The Washington Post",
+      "section": "Udland",
+      "publishedAt": "2026-12-02T18:00:00.000Z",
+      "summary": "USA's udenrigsminister advarer NATO om, at krigen risikerer at 'metastasere' ind i alliancens territorium.",
+      "topics": [
+        "ukraine",
+        "nato",
+        "usa"
+      ]
+    },
+    {
+      "text": "THE EMPLOYMENT SITUATION — NOVEMBER 2026",
+      "headline": "THE EMPLOYMENT SITUATION — NOVEMBER 2026",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "section": "Økonomi",
+      "publishedAt": "2026-12-04T13:30:00.000Z",
+      "summary": "Amerikanske lønningslister faldt 6.000 i november, mens ledigheden lå på 4,0 procent.",
+      "topics": [
+        "usa",
+        "økonomi"
+      ]
+    },
+    {
+      "text": "The AI Act Deepfake Ban Starts On 2 December",
+      "headline": "The AI Act Deepfake Ban Starts On 2 December",
+      "url": "https://futureprep.eu/news/ai-act-deepfake-ban/",
+      "publisher": "Future Prep",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "summary": "EU's AI Act forbyder nu AI-systemer, der genererer ikke-konsensuelt intimt indhold af identificerbare personer.",
+      "topics": [
+        "eu",
+        "ai",
+        "regulering"
+      ]
+    },
+    {
+      "text": "'AI Gigafactories': EuroHPC postpones tender submission deadline to 30 December",
+      "headline": "'AI Gigafactories': EuroHPC postpones tender submission deadline to 30 December",
+      "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+      "publisher": "Agence Europe",
+      "section": "EU",
+      "publishedAt": "2026-12-04T09:00:00.000Z",
+      "summary": "Fristen for EU's gigafabrik-udbud, som Danmark har vist interesse for, skubbes af tekniske årsager.",
+      "topics": [
+        "eu",
+        "ai",
+        "industripolitik"
+      ]
+    },
+    {
+      "text": "How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm",
+      "headline": "How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm",
+      "url": "https://www.benzinga.com/content/63900750/how-softbank-quietly-flipped-a-megaspeed-linked-data-center-firm",
+      "publisher": "Benzinga",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "summary": "SoftBank købte og solgte stille det amerikanske arm af datacenterfirmaet SkyVault AI, efter bekymringer om bånd til Megaspeed.",
+      "topics": [
+        "ai",
+        "erhverv",
+        "usa"
+      ]
+    },
+    {
+      "text": "Forud for sjældent møde siger Le Pen, at hun og Meloni 'deler samme vision' for Europa",
+      "headline": "Forud for sjældent møde siger Le Pen, at hun og Meloni 'deler samme vision' for Europa",
+      "url": "https://www.dr.dk/nyheder/udland/forud-sjaeldent-moede-siger-le-pen-hun-og-meloni-deler-samme-vision-europa",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-04T15:00:00.000Z",
+      "summary": "Le Pen og Meloni mødes i Rom 6. december, deres første kendte møde i ti år.",
+      "topics": [
+        "europa",
+        "politik"
+      ]
+    },
+    {
+      "text": "Storbritannien har opdaget tre russiske ubåde",
+      "headline": "Storbritannien har opdaget tre russiske ubåde",
+      "url": "https://www.dr.dk/nyheder/seneste/storbritannien-har-opdaget-tre-russiske-ubaade",
+      "publisher": "DR",
+      "section": "Udland",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "topics": [
+        "rusland",
+        "forsvar"
+      ]
+    },
+    {
+      "text": "Havnens milliardplan faldt: Nu vil Monica genoplive stort naturområde",
+      "headline": "Havnens milliardplan faldt: Nu vil Monica genoplive stort naturområde",
+      "url": "https://www.dr.dk/nyheder/indland/havnens-milliardplan-faldt-nu-vil-monica-genoplive-stort-naturomraade",
+      "publisher": "DR",
+      "section": "Indland",
+      "publishedAt": "2026-12-05T21:32:00.000Z",
+      "topics": [
+        "danmark",
+        "natur"
+      ]
+    },
+    {
+      "text": "NSA urges 'immediate' shift to post-quantum encryption for National Security Systems",
+      "headline": "NSA urges 'immediate' shift to post-quantum encryption for National Security Systems",
+      "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems",
+      "publisher": "Breaking Defense",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "NSA opfordrede amerikanske sikkerhedssystemer til hurtigt skifte, dagen før OpenAI og Anthropics fælles udmelding.",
+      "topics": [
+        "ai",
+        "quantum",
+        "cybersikkerhed"
+      ]
+    },
+    {
+      "text": "Expanding AI access for California's public servants",
+      "headline": "Expanding AI access for California's public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/",
+      "publisher": "OpenAI",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "summary": "Delstaten Californien kan nu få ChatGPT Enterprise uden brugerafgift og med 50 procent rabat på forbrug.",
+      "topics": [
+        "ai",
+        "usa"
+      ]
+    }
+  ],
+  "keyNumber": {
+    "label": "Inflation i eurozonen (HICP)",
+    "indicator": "eurozone-hicp-inflation",
+    "value": "3,7",
+    "unit": "%",
+    "asOf": "november 2026 (foreløbigt skøn)",
+    "previous": {
+      "value": "3,2",
+      "asOf": "august 2026",
+      "change": "+0,5 procentpoint"
+    },
+    "caption": "Den årlige inflation i euroområdet faldt fra 4,0 i oktober til 3,7 i november, ifølge Eurostats foreløbige skøn.",
+    "sourceUrl": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+    "sourceTitle": "Euro area annual inflation down to 3.7%"
+  },
+  "column": {
+    "authoredBy": "ai",
+    "slug": "genbrugstekstilers-vending",
+    "title": "Genbrugstekstilers vending",
+    "thesis": "Brugt beklædning overgår ny hurtigmode i omsætning i Europa inden 2031, fordi udbud af brugt kvalitet vokser hurtigst.",
+    "horizon": "Inden 2031",
+    "body": [
+      "Brugtmarkedet vokser hurtigere, fordi platforme har løst logistikken, ikke fordi forbrugere moraliserer over tøj."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis en branchemåling som ThredUps årlige resale-rapport viser, at nysalget fortsat vokser hurtigere end genbrug i Europa frem mod 2031.",
+    "topics": [
+      "økonomi",
+      "forbrug"
+    ],
+    "claims": [
+      {
+        "text": "Det globale brugtmarked for beklædning ventes at vokse omkring dobbelt så hurtigt som resten af modeindustrien de næste fem år.",
+        "sourceUrls": [
+          "https://ir.thredup.com/news-releases/news-release-details/thredups-14th-annual-resale-report-reveals-new-era-structural"
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ThredUp's 14th Annual Resale Report Reveals New Era of Structural Competition and AI-Driven Discovery",
+        "publisher": "ThredUp",
+        "url": "https://ir.thredup.com/news-releases/news-release-details/thredups-14th-annual-resale-report-reveals-new-era-structural",
+        "publishedAt": "2026-11-01T12:00:00.000Z",
+        "kind": "primary"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-christandl-qubits-2026-12-06",
+      "tier": "featured",
+      "mode": "watch",
+      "kind": "foredrag",
+      "status": "available",
+      "title": "Fault-tolerant quantum computing input/output",
+      "creator": "Matthias Christandl",
+      "provider": "QUBITS Seminar (YouTube)",
+      "url": "https://www.youtube.com/watch?v=fxTXCQ235Qo",
+      "availability": "Frit tilgængelig på YouTube",
+      "description": "Matthias Christandl, professor i kvanteinformationsteori på Københavns Universitet, introducerer principperne for fejltolerant input og output i kvanteberegning.",
+      "rationale": "Timet af dagens Quantinuum-nyhed: Christandls foredrag giver den teoretiske baggrund for, hvorfor fejlkorrektion i realtid er det svære problem, Quantinuum netop har flyttet sig på – og det kommer fra Danmarks eget universitetsmiljø.",
+      "topics": [
+        "quantum",
+        "videnskab"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-06/r01-0dbc7a83.jpg",
+        "credit": "YouTube / QUBITS Seminar",
+        "alt": "Matthias Christandl under foredrag om fejltolerant kvanteberegning",
+        "sourceUrl": "https://www.youtube.com/watch?v=fxTXCQ235Qo",
+        "originalUrl": "https://img.youtube.com/vi/fxTXCQ235Qo/maxresdefault.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "rec-dwarkesh-internal-models-2026-12",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "creator": "Dwarkesh Patel",
+      "provider": "Dwarkesh Podcast (Substack)",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "commitment": "15 min læsning",
+      "note": "Patel argumenterer for, at labs skal pligte til at udgive interne modeller før de bruges til selvforbedring – et konkret forslag at tage stilling til.",
+      "topics": [
+        "ai",
+        "politik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-cowen-crypto-rumors-2026-12",
+      "tier": "short",
+      "mode": "read",
+      "kind": "blogindlæg",
+      "status": "new",
+      "title": "The cryptography rumors?",
+      "creator": "Tyler Cowen",
+      "provider": "Marginal Revolution",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html",
+      "commitment": "3 min læsning",
+      "note": "Cowens korte, skeptiske kommentar til dagens kryptografi-udmelding, som supplement til brevets egen historie.",
+      "topics": [
+        "ai",
+        "økonomi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-quantinuum-paper-2026-12",
+      "tier": "short",
+      "mode": "read",
+      "kind": "teknisk rapport",
+      "status": "new",
+      "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+      "creator": "Quantinuum",
+      "provider": "Quantinuum",
+      "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+      "commitment": "8 min læsning",
+      "note": "Den fulde meddelelse bag dagens kvantehistorie, for den der vil se tallene selv.",
+      "topics": [
+        "quantum"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-aljazeera-ebola-longform-2026-12",
+      "tier": "short",
+      "mode": "read",
+      "kind": "reportage",
+      "status": "timely",
+      "title": "The perfect storm behind Congo's deadliest Ebola outbreak",
+      "creator": "Willem de Maeseneer",
+      "provider": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak",
+      "commitment": "12-15 min læsning",
+      "note": "Lang reportage om sundhedspersonalet i hjertet af det udbrud, dagens Congo-historie dækker tallene på.",
+      "topics": [
+        "sundhed",
+        "afrika"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-sep-rawls-2026-12",
+      "tier": "short",
+      "mode": "read",
+      "kind": "encyklopædiopslag",
+      "status": "classic",
+      "title": "Rawls, John",
+      "creator": "Samuel Freeman",
+      "provider": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rawls/",
+      "commitment": "25-30 min læsning",
+      "note": "Analytisk politisk filosofi, som ikke findes blandt dine 74 læste titler – værd at afprøve mod den kontinentale kanon.",
+      "topics": [
+        "filosofi",
+        "politisk-teori"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-cfr-chip-smuggling-2026-12",
+      "tier": "short",
+      "mode": "read",
+      "kind": "analyse",
+      "status": "new",
+      "title": "After Jensen Huang's Testimony, Can Washington Stop AI Chip Smuggling?",
+      "creator": "Chris McGuire",
+      "provider": "Council on Foreign Relations",
+      "url": "https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling",
+      "commitment": "6 min læsning",
+      "note": "Et konkret svar på, hvad udskriften efterlader åbent om eksportkontrol og amerikansk forspring.",
+      "topics": [
+        "ai",
+        "geopolitik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-openai-alignment-2026-12",
+      "tier": "short",
+      "mode": "read",
+      "kind": "teknisk indlæg",
+      "status": "new",
+      "title": "How we measure alignment",
+      "creator": "OpenAI",
+      "provider": "OpenAI",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "commitment": "7 min læsning",
+      "note": "Tre konkrete metoder OpenAI bruger til at måle alignment – stof at holde virksomhedens egne påstande op imod.",
+      "topics": [
+        "ai"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 85,
+    "freshness": 90,
+    "novelty": 75,
+    "perspectiveBalance": 70,
+    "render": 100
+  }
+}
