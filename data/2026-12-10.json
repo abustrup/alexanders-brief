@@ -1,0 +1,1036 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2026-12-10-full",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:30:00Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief",
+  "dek": "Dagens brief: AI-fundet der koster milliarder at udnytte, Kongressens nye chip-eksportlove, Google til MIT, og en dansk forsvarsmilliard.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-ai-ecc-weakness-2026-12-10",
+      "eventKey": "ai-ecc-weakness-nsa-briefing-2026-12",
+      "materialFacts": [
+        "Anthropic briefede 2. december amerikanske embedsmænd om en svaghed i elliptisk kurve-kryptografi fundet af en ufrigivet model i oktober",
+        "Udnyttelse anslås at koste en velfinansieret modstander hundredvis af millioner til milliarder af dollars",
+        "OpenAI gentog fundet uafhængigt i november",
+        "NSA, CISA og det nationale cyberdirektorat varslede 2. december hastigt skifte til postkvante-kryptografi med henvisning til fundene",
+        "NSA har bedt begge labs begrænse videre kryptografi-forskning til små, koordinerede teams uden at kunne tvinge dem"
+      ],
+      "section": "AI og sikkerhed",
+      "headline": "Anthropic and OpenAI models found weaknesses in elliptic curve encryption used by banks, the discovery behind the NSA's warning",
+      "primarySourceUrl": "https://www.shopifreaks.com/anthropic-and-openai-models-found-weaknesses-in-elliptic-curve-encryption-used-by-banks-the-discovery-behind-the-nsas-warning/",
+      "subheadline": "Et AI-fund koster milliarder at udnytte og har flyttet USA's kryptoplan.",
+      "body": [
+        "Anthropic fortalte 2. december embedsmænd, at en ufrigivet model i oktober fandt en ECC-svaghed, udnyttelig for hundredvis af millioner til milliarder dollars. OpenAI gentog fundet i november. NSA varslede samme dag skifte til postkvante-kryptografi og bad labs begrænse forskning til små teams."
+      ],
+      "whyItMatters": "Fundet gør AI-sikkerhedsrisiko til et konkret, prissat scenarie, myndighederne handler på.",
+      "analysis": "At NSA bruger et privat fund til at bede om kontrol over forskning, er magtforskydningen mellem stat og AI-labs.",
+      "topics": [
+        "ai",
+        "sikkerhed",
+        "usa",
+        "kina"
+      ],
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "NSA",
+        "CISA",
+        "Office of the National Cyber Director"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 60,
+        "novelty": 78,
+        "sourceQuality": 65,
+        "personalRelevance": 70,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Anthropic briefede 2. december embedsmænd om, at en ufrigivet model fandt en ECC-svaghed udnyttelig for hundredvis af millioner til milliarder af dollars.",
+          "sourceUrls": [
+            "https://www.shopifreaks.com/anthropic-and-openai-models-found-weaknesses-in-elliptic-curve-encryption-used-by-banks-the-discovery-behind-the-nsas-warning/",
+            "https://www.cryptopolitan.com/elliptic-curve-attack-no-quantum-computer/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "NSA, CISA og Office of the National Cyber Director henviste til fundene i et varsel 2. december om hurtigere postkvante-migrering.",
+          "sourceUrls": [
+            "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "OpenAI og Anthropics fælles erklæring siger, fundet ikke bryder NISTs postkvante-standarder og ikke er en umiddelbar offentlig trussel; begge flytter egne systemer til postkvante-kryptografi i første halvår 2027.",
+          "sourceUrls": [
+            "https://openai.com/index/joint-statement-recent-advances-cryptography"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Anthropic and OpenAI models found weaknesses in elliptic curve encryption used by banks, the discovery behind the NSA's warning",
+          "publisher": "Shopifreaks",
+          "url": "https://www.shopifreaks.com/anthropic-and-openai-models-found-weaknesses-in-elliptic-curve-encryption-used-by-banks-the-discovery-behind-the-nsas-warning/",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Joint statement on recent advances in cryptography",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "publishedAt": "2026-12-05T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Elliptic-curve attack needs no quantum computer, NYT sources say",
+          "publisher": "Cryptopolitan",
+          "url": "https://www.cryptopolitan.com/elliptic-curve-attack-no-quantum-computer/",
+          "publishedAt": "2026-12-08T00:00:00Z",
+          "kind": "analysis"
+        },
+        {
+          "title": "NSA urges 'immediate' shift to post-quantum encryption for National Security Systems",
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems",
+          "publishedAt": "2026-12-03T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/01-5db00a18.jpg",
+        "credit": "Kilde: 3News",
+        "alt": "OpenAIs Sam Altman (tv.) og Anthropics Dario Amodei, hvis selskaber fandt svaghederne i krypteringen bag NSA's advarsel",
+        "sourceUrl": "https://3news.com/tech/openai-anthropic-discovery-us-encryption-warning",
+        "origin": "coverage",
+        "fingerprint": "18189899989ea26018989999989ea36018981898181b07611818181818198f691858181858181f695a5a5a5a58581f0f",
+        "lookedAt": "18189899989ea26018989999989ea36018981898181b07611818181818198f691858181858181f695a5a5a5a58581f0f",
+        "originalUrl": "https://media.3news.com/up-b3-enc-openai-chief-executive-sam-altman-left-and-anthrop-1200x675.webp",
+        "focus": {
+          "x": 0.854,
+          "y": 0.114
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j9uGw.img",
+          "fingerprint": "172f6bcb27591b36356febd266fd193b574fcb9aa67499a957cbcb93afe45829db4ad9b327ef9418cb48983173cab29a",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+          "fingerprint": "071f0f0f0f173e0d1f0b0f0f0f4b360e1f1f0f0f074b37261d1f0f0f070d3336170b0f0f070a8977190f4f07270b0809",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "id": "story-us-congress-chips-2026-12-10",
+      "eventKey": "us-congress-ai-chip-export-controls-ndaa-2026-12",
+      "materialFacts": [
+        "9. december tilføjede Kongressen tre love (AI OVERWATCH Act, Chip Security Act, MATCH Act) til forsvarsbudgettet",
+        "Pakken indfører mindst 18 måneders eksportforbud mod Blackwell-klasse chips til Kina",
+        "AI OVERWATCH Act kræver, at Handelsministeriet forelægger visse eksportlicenser for Kongressen",
+        "Civilbøder for eksportbrud hæves fra 300.000 til 1,2 mio. dollars med ti års forældelse"
+      ],
+      "section": "USA og Kina",
+      "headline": "Congress includes AI export controls in defense bill",
+      "primarySourceUrl": "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill",
+      "subheadline": "Washington lovfæster et 18-måneders chipforbud mod Kina.",
+      "body": [
+        "9. december tilføjede lovgivere tre love til forsvarsbudgettet mod Kinas adgang til AI-chips: AI OVERWATCH Act, Chip Security Act og MATCH Act. Pakken giver mindst 18 måneders eksportforbud mod Blackwell-chips til Kina og lader Kongressen gennemse eksportlicenser. Bøder hæves fra 300.000 til 1,2 mio. dollars."
+      ],
+      "whyItMatters": "Loven flytter kontrollen over chip-eksport fra embedsapparatet til Kongressen, midt i en sag om netop omdirigering.",
+      "analysis": "Timingen, midt i Nvidias Megaspeed-sag, signalerer mistillid til kontrollen snarere end svar på en ny trussel.",
+      "topics": [
+        "ai",
+        "usa",
+        "kina",
+        "industripolitik"
+      ],
+      "entities": [
+        "US Congress",
+        "Nvidia",
+        "Marco Rubio",
+        "Commerce Department"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 62,
+        "novelty": 68,
+        "sourceQuality": 68,
+        "personalRelevance": 74,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Kongressen tilføjede 9. december tre eksportkontrol-love til forsvarsbudgettet med et 18-måneders forbud mod Blackwell-chips til Kina.",
+          "sourceUrls": [
+            "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill",
+            "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Congress includes AI export controls in defense bill",
+          "publisher": "Semafor",
+          "url": "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "AI chip export controls added to defense bill with days before possible shutdown",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/02-7ed756ae.jpg",
+        "credit": "Kilde: Semafor",
+        "alt": "Congress includes AI export controls in defense bill",
+        "sourceUrl": "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill",
+        "origin": "article",
+        "fingerprint": "03727666e565e524637272e66464e5a462f2f3e26464e4a562f3f3e2c2e4e4a4f3f372a3c3c2e6a4f3f3f3a3d3c2c2e4",
+        "lookedAt": "03727666e565e524637272e66464e5a462f2f3e26464e4a562f3f3e2c2e4e4a4f3f372a3c3c2e6a4f3f3f3a3d3c2c2e4",
+        "originalUrl": "https://img.semafor.com/fdfbc24053ef2f862383f092fe61d7b97c2597f1-5000x3333.jpg?rect=0,355,5000,2625&w=1200&h=630&q=75&auto=format",
+        "focus": {
+          "x": 0.9,
+          "y": 0.554
+        }
+      }
+    },
+    {
+      "id": "story-google-quantum-mit-2026-12-10",
+      "eventKey": "google-quantum-mit-oncampus-2026-12",
+      "materialFacts": [
+        "Google Quantum AI har underskrevet en flerårig aftale om at placere sin første kommercielle kvantecomputer on-premises på MIT",
+        "Systemet bygges, drives og supporteres af Google på MITs nye Quantum Systems Laboratory i Cambridge",
+        "Maskinen forventes klar, når laboratoriet åbner i 2028; installation begynder i 2027",
+        "MIT siger, det er første gang universitetet har hentet en ekstern leverandør til at placere en kvantecomputer på egen campus"
+      ],
+      "section": "Kvante",
+      "headline": "Bringing a Google quantum computer to MIT's campus",
+      "primarySourceUrl": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "subheadline": "Google flytter for første gang en kvantecomputer ud af egne labs.",
+      "body": [
+        "Google Quantum AI har skrevet en flerårig aftale om at placere sin første on-premises kvantecomputer på MITs nye Quantum Systems Laboratory. Google bygger og driver maskinen; den er klar, når laboratoriet åbner i 2028. MIT siger, det er første gang, universitetet har hentet en ekstern leverandør til egen campus."
+      ],
+      "whyItMatters": "Aftalen er Googles første kommercielle on-premises-salg af kvantehardware: et skridt fra demo til produkt.",
+      "analysis": "At et universitet køber adgang som en tjeneste i stedet for at bygge selv, gentager skyens mønster for kontrol.",
+      "topics": [
+        "quantum",
+        "teknologi",
+        "usa"
+      ],
+      "entities": [
+        "Google",
+        "Google Quantum AI",
+        "MIT",
+        "Sundar Pichai"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 45,
+        "novelty": 72,
+        "sourceQuality": 72,
+        "personalRelevance": 68,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Google Quantum AI vil placere sin første on-premises kommercielle kvantecomputer på MITs nye Quantum Systems Laboratory, klar 2028.",
+          "sourceUrls": [
+            "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bringing a Google quantum computer to MIT's campus",
+          "publisher": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "MIT Buys Access To Google's First Commercial On-Site Quantum Computer",
+          "publisher": "Securities.io",
+          "url": "https://www.securities.io/mit-buys-access-to-googles-first-commercial-on-site-quantum-computer/",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/03-b81fa816.jpg",
+        "credit": "Kilde: Google",
+        "alt": "Bringing a Google quantum computer to MIT's campus",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+        "origin": "article",
+        "fingerprint": "cd4f1e16084e5c784f4e1216584e4e584f0713375443ce5c9797333716d19fde97b33337b790979fb331313335919497",
+        "lookedAt": "cd4f1e16084e5c784f4e1216584e4e584f0713375443ce5c9797333716d19fde97b33337b790979fb331313335919497",
+        "originalUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566_948H1cN.width-1300.jpg",
+        "focus": {
+          "x": 0.414,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "story-dk-innovationsfond-2026-12-10",
+      "eventKey": "dk-innovationsfond-forsvarsteknologi-2026-12",
+      "materialFacts": [
+        "Danmarks Innovationsfond investerer 524 mio. kr. i forsvars- og sikkerhedsteknologier, mere end 175 mio. kr. yderligere planlagt for 2027",
+        "D-STRIKE (175 mio. kr., DTU med Rigshospitalet) udvikler traumebehandling til slagmarken",
+        "CQDT (235 mio. kr., Niels Bohr Institutet med DTU) udvikler satellitfri kvantenavigation og -sensorer",
+        "114 mio. kr. fordeles på seks forskningsprojekter udvalgt blandt 49 ansøgninger under Grand Solutions"
+      ],
+      "section": "Dansk forsvar og forskning",
+      "headline": "Danmarks Innovationsfond investerer 524 mio. kr. i forsvars- og sikkerhedsteknologier",
+      "primarySourceUrl": "https://via.ritzau.dk/pressemeddelelse/15332808/danmarks-innovationsfond-investerer-524-mio-kr-i-forsvars-og-sikkerhedsteknologier?lang=da",
+      "subheadline": "To centre om traume og kvantenavigation deler 410 af de 524 mio. kr.",
+      "body": [
+        "Danmarks Innovationsfond investerer 524 mio. kr. i forsvarsteknologi. To centre tager 410 mio. kr.: D-STRIKE (175 mio. kr.) om slagmarks-traume, og CQDT (235 mio. kr.) om kvantenavigation. 114 mio. kr. går til seks projekter blandt 49 ansøgninger."
+      ],
+      "whyItMatters": "Det er en af de største danske bevillinger til forsvarsteknologi i år og binder kvante til militæret.",
+      "analysis": "At kvantenavigation finansieres som forsvar, viser hvor hurtigt et civilt felt er blevet sikkerhedspolitik.",
+      "topics": [
+        "danmark",
+        "forsvar",
+        "industripolitik",
+        "quantum"
+      ],
+      "entities": [
+        "Danmarks Innovationsfond",
+        "DTU",
+        "Rigshospitalet",
+        "Niels Bohr Institutet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 48,
+        "novelty": 58,
+        "sourceQuality": 58,
+        "personalRelevance": 78,
+        "contrast": 15
+      },
+      "claims": [
+        {
+          "text": "Danmarks Innovationsfond investerer 524 mio. kr. i forsvars- og sikkerhedsteknologi fordelt på to centre og seks forskningsprojekter.",
+          "sourceUrls": [
+            "https://via.ritzau.dk/pressemeddelelse/15332808/danmarks-innovationsfond-investerer-524-mio-kr-i-forsvars-og-sikkerhedsteknologier?lang=da",
+            "https://danmarksinnovationsfond.dk/da/artikler/langsigtet-loeft-til-dansk-forskning-og/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Danmarks Innovationsfond investerer 524 mio. kr. i forsvars- og sikkerhedsteknologier",
+          "publisher": "Ritzau",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15332808/danmarks-innovationsfond-investerer-524-mio-kr-i-forsvars-og-sikkerhedsteknologier?lang=da",
+          "publishedAt": "2026-12-07T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Langsigtet løft til dansk forskning og innovation",
+          "publisher": "Danmarks Innovationsfond",
+          "url": "https://danmarksinnovationsfond.dk/da/artikler/langsigtet-loeft-til-dansk-forskning-og/",
+          "publishedAt": "2026-12-07T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/04-6efc71a8.jpg",
+        "credit": "Kilde: DTU / Bax Lindhardt",
+        "alt": "Arkivfoto af DTU, et af universiteterne bag de nye forsvars- og sikkerhedsteknologicentre",
+        "sourceUrl": "https://www.dtu.dk/nyheder/alle-nyheder/dtu-bliver-vaert-for-nyt-forskningscenter-for-behandling-af-saarede-soldater?id=c2bb59f3-b977-4a1b-89be-6252475a6391",
+        "origin": "source",
+        "fingerprint": "c842625636334da9ca427252567b4d2c4b42f2d25679594cc3d3f1d396f9f99e9351b19313f9f09895e090531378f4a8",
+        "lookedAt": "c842625636334da9ca427252567b4d2c4b42f2d25679594cc3d3f1d396f9f99e9351b19313f9f09895e090531378f4a8",
+        "originalUrl": "https://www.dtu.dk/-/media/dtudk/nyheder/webnyheder/2026/12/efteraar6-1200px.jpg",
+        "focus": {
+          "x": 0.9,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-valkai-vc-2026-12-10",
+      "eventKey": "valkai-ai-drug-discovery-series-b-2026-12",
+      "materialFacts": [
+        "Valkai rejste en Series B med en værdisætning på 1,5 mia. dollars",
+        "Runden blev ledet af Index Ventures med eksisterende investorer Sequoia Capital og Andreessen Horowitz",
+        "Dealrooms 2026-opgørelse sætter global venturekapital til et rekordår på 849 mia. dollars",
+        "Runder over 5 mia. dollars udgjorde 41 pct. af al venturekapital i 2026"
+      ],
+      "section": "Venturekapital",
+      "headline": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "primarySourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "subheadline": "Et AI-agent-selskab til medicin firdobler værdien i et rekordår for venture.",
+      "body": [
+        "Valkai, der sælger AI-agenter til medicinproducenter, rejste en Series B til 1,5 mia. dollars, ledet af Index Ventures med Sequoia og a16z. Det sker, mens Dealroom viser global venturekapital på rekordhøjt 849 mia. dollars i 2026 – hvor runder over 5 mia. dollars alene udgjorde 41 pct."
+      ],
+      "whyItMatters": "Det viser, hvor koncentreret AI-venture er: et fåtal kæmperunder driver rekordåret.",
+      "analysis": "Når 41 pct. af kapitalen sidder i de største runder, er spørgsmålet, om man er stor nok til at få del.",
+      "topics": [
+        "ai",
+        "investeringer",
+        "usa"
+      ],
+      "entities": [
+        "Valkai",
+        "Sequoia Capital",
+        "Index Ventures",
+        "Andreessen Horowitz"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 55,
+        "novelty": 55,
+        "sourceQuality": 62,
+        "personalRelevance": 72,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Valkai rejste en Series B til 1,5 mia. dollars ledet af Index Ventures, Sequoia og a16z.",
+          "sourceUrls": [
+            "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Global venturekapital nåede et rekordhøjt 849 mia. dollars i 2026, med runder over 5 mia. dollars som 41 pct. af totalen.",
+          "sourceUrls": [
+            "https://fourweekmba.com/ai-vc-hit-a-record-849b-in-2026-11-rounds-took-41-of-it/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "VC Hit a Record $849B in 2026; 11 Rounds Took 41% of It",
+          "publisher": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-vc-hit-a-record-849b-in-2026-11-rounds-took-41-of-it/",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/05-58a045fc.jpg",
+        "credit": "Kilde: Index Ventures",
+        "alt": "Valkais medstiftere Vignesh Rajendran og Steven Takeshita",
+        "sourceUrl": "https://www.indexventures.com/perspectives/investing-in-valkai-agent-systems-for-life-sciences/",
+        "origin": "source",
+        "fingerprint": "4f4d13e3cca8ac8e4943b3e3c8aaa88e4dcba3a38aea6a4eccababe18b496b4e8929696109c969494d49c9b24848ccc9",
+        "lookedAt": "4f4d13e3cca8ac8e4943b3e3c8aaa88e4dcba3a38aea6a4eccababe18b496b4e8929696109c969494d49c9b24848ccc9",
+        "originalUrl": "https://www.indexventures.com/media/images/BB_Valkai_110326_018_hires_1.original.format-webp.webp",
+        "focus": {
+          "x": 0.37,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
+          "fingerprint": "0f33331333339878133333133133b808713333137173b108333113127072712d7071b2b2b2f2f2e471f2b2babaaab2e2",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://www.bing.com/th?id=ONUT._giqx-dn9KLZ05o5-cPdMQ&pid=News",
+          "fingerprint": "9afd8ca6c3c1c33399bd0ea6a3818133bcac8ea3a18089937e6eaba3210001416aaa2b636501040c4b29696965452104",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "story-earthquake-hku-2026-12-10",
+      "eventKey": "earthquake-remote-triggering-fluid-pressure-hku-2026-12",
+      "materialFacts": [
+        "HKU-forskerne Chao Huang og Jun Yang udgav 9. december en mekanisme for jordskælv-udløsning i Science Advances",
+        "Seismiske bølger øger vandtrykket i forkastningens materiale, hvilket svækker den effektive tryk, der holder forkastningsflader sammen",
+        "Trykket falder ikke straks, hvilket forklarer forsinkede jordskælv langt fra kilden",
+        "Trykbølger øger vandtryk mere end forskydningsbølger, hvilket forklarer hvorfor Rayleigh-bølger udløser flere fjernjordskælv end Love-bølger"
+      ],
+      "section": "Videnskab",
+      "headline": "One earthquake can trigger another thousands of miles away. Now we may know why",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+      "subheadline": "Hongkong-forskere forklarer jordskælv, der udløser andre tusinder km væk.",
+      "body": [
+        "Chao Huang og Jun Yang fra Hong Kong-universitetet foreslår i Science Advances en mekanisme for fjernudløste jordskælv: seismiske bølger øger vandtrykket i forkastningsmateriale og svækker trykket, der holder flader sammen – og det falder ikke straks tilbage, hvilket forklarer forsinkede jordskælv."
+      ],
+      "whyItMatters": "En konkret mekanisme for fjernudløste jordskælv kan forbedre, hvor seismologer forventer følgerisiko.",
+      "analysis": "At trykket dvæler efter bølgerne, betyder risikoen kan vare længere, end modeller regner med.",
+      "topics": [
+        "videnskab",
+        "geofysik"
+      ],
+      "entities": [
+        "University of Hong Kong",
+        "Chao Huang",
+        "Jun Yang"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 20,
+        "novelty": 75,
+        "sourceQuality": 75,
+        "personalRelevance": 10,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "HKU-forskere foreslår i Science Advances, at vandtryk i forkastningsmateriale forklarer fjernudløste jordskælv.",
+          "sourceUrls": [
+            "https://lead.hku.hk/en/article/2026/11/hku-engineering-study-reshapes-the-understanding-of-remotely-triggered-earthquakes/",
+            "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+          "publisher": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+          "publishedAt": "2026-12-08T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "HKU Engineering study reshapes the understanding of remotely triggered earthquakes",
+          "publisher": "University of Hong Kong",
+          "url": "https://lead.hku.hk/en/article/2026/11/hku-engineering-study-reshapes-the-understanding-of-remotely-triggered-earthquakes/",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/06-96f08a45.jpg",
+        "credit": "Kilde: HKU",
+        "alt": "Jun Yang fra University of Hong Kong, medforfatter til studiet om fjernudløste jordskælv",
+        "sourceUrl": "https://lead.hku.hk/en/article/2026/11/hku-engineering-study-reshapes-the-understanding-of-remotely-triggered-earthquakes/",
+        "origin": "source",
+        "fingerprint": "f1edf3f3e4eeeecae1edf3f1e6ce4e4be5edf3f1c64e4f4b64f1f3f9c2cacfcfc6f1f1f8cacbcbcfd8f161facb9bcb8b",
+        "lookedAt": "f1edf3f3e4eeeecae1edf3f1e6ce4e4be5edf3f1c64e4f4b64f1f3f9c2cacfcfc6f1f1f8cacbcbcfd8f161facb9bcb8b",
+        "originalUrl": "https://lead.hku.hk/media/vspbtohn/yang_jun_hku.jpg",
+        "focus": {
+          "x": 0.621,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://www.sciencedaily.com/images/1920/remotely-triggered-earthquakes.webp",
+          "fingerprint": "e161c799981a7bbce165d199581a33cae9469119581a7149c0d6b0b4909b70e9c2933cb09019397013243abab43d09b1",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "id": "story-gaza-2026-12-10",
+      "eventKey": "gaza-ceasefire-violations-dag-425-2026-12",
+      "materialFacts": [
+        "10. december blev fire palæstinensere, inklusive et barn, dræbt af israelsk beskydning i Jabalia, Gaza City og Khan Younis",
+        "Det er rapporteret som den 425. sammenhængende dag med israelske våbenstilstandsbrud",
+        "En NYT-undersøgelse rapporterer, at Hamas har truet og afpresset civile i Gaza, inklusive en trussel om at skære benene af en ingeniør fra Den Palæstinensiske Myndighed",
+        "UNRWA siger, personale fandt adskilte våben i et rum i Salah al-Din-komplekset, efter Hamas-folk forlod stedet i slutningen af oktober"
+      ],
+      "section": "Mellemøsten",
+      "headline": "Including A Child, Israeli Army Kills 4 Palestinians in Gaza",
+      "primarySourceUrl": "https://imemc.org/article/including-a-child-israeli-army-kills-4-palestinians-in-gaza/",
+      "subheadline": "Fire dræbte på dag 425 med brud, mens Hamas afpresser civile.",
+      "body": [
+        "Fire palæstinensere, inklusive et barn, blev 10. december dræbt af israelsk beskydning – dag 425 med rapporteret brud. NYT rapporterer, at Hamas har truet civile, blandt andet med lemlæstelse. UNRWA fandt adskilte våben efter Hamas-folks afgang."
+      ],
+      "whyItMatters": "Et år efter viser begge spor, at 'våbenstilstand' ikke beskriver forholdene på jorden.",
+      "analysis": "Det er ikke to historier, men samme Gaza: ingen beskyttelse mod de magter, der kontrollerer den.",
+      "counterpoint": "NGO'er kalder våbenstilstanden reel kun på papiret; Hamas' adfærd komplicerer billedet.",
+      "topics": [
+        "mellemøsten",
+        "konflikt"
+      ],
+      "entities": [
+        "Israel",
+        "Hamas",
+        "UNRWA"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 25,
+        "novelty": 30,
+        "sourceQuality": 58,
+        "personalRelevance": 25,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Fire palæstinensere inklusive et barn blev dræbt 10. december i Gaza på den rapporterede 425. dag med våbenstilstandsbrud.",
+          "sourceUrls": [
+            "https://imemc.org/article/including-a-child-israeli-army-kills-4-palestinians-in-gaza/",
+            "https://www.timesofisrael.com/unrwa-chief-says-agency-briefly-closed-four-gaza-shelters-due-to-hamas-interference/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Including A Child, Israeli Army Kills 4 Palestinians in Gaza",
+          "publisher": "IMEMC",
+          "url": "https://imemc.org/article/including-a-child-israeli-army-kills-4-palestinians-in-gaza/",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "UNRWA chief says agency briefly closed four Gaza shelters due to Hamas interference",
+          "publisher": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/unrwa-chief-says-agency-briefly-closed-four-gaza-shelters-due-to-hamas-interference/",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/07-7a4561d5.jpg",
+        "credit": "Kilde: The Times of Israel",
+        "alt": "Including A Child, Israeli Army Kills 4 Palestinians in Gaza",
+        "sourceUrl": "https://www.timesofisrael.com/unrwa-chief-says-agency-briefly-closed-four-gaza-shelters-due-to-hamas-interference/",
+        "origin": "source",
+        "fingerprint": "4d4c071b0687465d4d4d179d0b9307cc4c57111d0b0393c6c49312150d0b1387979322350d0931139331a63647440920",
+        "lookedAt": "4d4c071b0687465d4d4d179d0b9307cc4c57111d0b0393c6c49312150d0b1387979322350d0931139331a63647440920",
+        "originalUrl": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26051413371142.jpg",
+        "focus": {
+          "x": 0.586,
+          "y": 0.257
+        }
+      }
+    },
+    {
+      "id": "story-cia-cuba-2026-12-10",
+      "eventKey": "cia-cuba-focus-maduro-operation-2026-12",
+      "materialFacts": [
+        "CIA-direktør John Ratcliffe siger, teamet bag Maduro-operationen i Venezuela nu er fokuseret på Cuba",
+        "Ratcliffe siger, han personligt har advaret Cubas regering mod at lide samme skæbne som Maduro",
+        "USA har gennem 2026 skærpet sanktioner og holdt en de facto oliespærring mod Cuba i næsten ti måneder"
+      ],
+      "section": "Geopolitik",
+      "headline": "Cuba now focus of US team that captured Venezuela's Nicolás Maduro: CIA director",
+      "primarySourceUrl": "https://www.abc.net.au/news/2026-12-07/cuba-now-focus-of-us-military-cia-director-says/107469716",
+      "subheadline": "CIA-chefen siger åbent, at samme hold nu retter sig mod Cuba.",
+      "body": [
+        "CIA-direktør John Ratcliffe siger, at teamet bag fjernelsen af Venezuelas Nicolás Maduro nu er fokuseret på 'Cuba-problemet'. Han har overbragt en advarsel fra Trump til Cubas regering om ikke at lide Maduros skæbne. USA har i 2026 skærpet sanktioner og holdt en oliespærring i ti måneder."
+      ],
+      "whyItMatters": "Udtalelsen er en åben trussel fra en sidende CIA-direktør mod en suveræn stat, ikke et lækage-rygte.",
+      "analysis": "At true offentligt er selv et pres-middel: Cuba skal svare på en trussel, hele verden har hørt.",
+      "topics": [
+        "usa",
+        "geopolitik"
+      ],
+      "entities": [
+        "CIA",
+        "John Ratcliffe",
+        "Cuba",
+        "Donald Trump",
+        "Nicolás Maduro"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 20,
+        "novelty": 20,
+        "sourceQuality": 55,
+        "personalRelevance": 30,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "CIA-direktør John Ratcliffe siger, teamet bag Maduro-operationen nu fokuserer på Cuba, og at han har advaret den cubanske regering.",
+          "sourceUrls": [
+            "https://www.abc.net.au/news/2026-12-07/cuba-now-focus-of-us-military-cia-director-says/107469716"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cuba now focus of US team that captured Venezuela's Nicolás Maduro: CIA director",
+          "publisher": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-07/cuba-now-focus-of-us-military-cia-director-says/107469716",
+          "publishedAt": "2026-12-07T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/08-51ad7180.jpg",
+        "credit": "Kilde: ABC News (Australia)",
+        "alt": "Cuba has endured a humanitarian crisis for many years. ( Reuters: Ricardo Arduengo )",
+        "sourceUrl": "https://www.abc.net.au/news/2026-12-07/cuba-now-focus-of-us-military-cia-director-says/107469716",
+        "origin": "article",
+        "fingerprint": "0c4c0e96b75bc9898eac2e96b75b99898eae3e96b35399690c4f7f1333d199694f675b3333d3911cd74fd93373929094",
+        "lookedAt": "0c4c0e96b75bc9898eac2e96b75b99898eae3e96b35399690c4f7f1333d199694f675b3333d3911cd74fd93373929094",
+        "originalUrl": "https://live-production.wcms.abc-cdn.net.au/7384bba77cd8cd3d47f4b0ec52f4d2ea?impolicy=wcms_crop_resize&cropH=3333&cropW=5000&xPos=0&yPos=0&width=862&height=575",
+        "focus": {
+          "x": 0.441,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://live-production.wcms.abc-cdn.net.au/d531a854a8e98bb873ef1be0c832d062?impolicy=wcms_crop_resize&cropH=3333&cropW=5000&xPos=0&yPos=0&width=862&height=575",
+          "fingerprint": "6e6c6a6f675363636e6aefede5d3d363cecbcde5c5d1d3c3cbcbc5c7e4d1d1d3cbca8ea7a68292938daeaea7a6aa9a22",
+          "reason": "wrong-person"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "Nvidia files delayed 10-Q after Jensen Huang return",
+      "headline": "Nvidia files delayed 10-Q after Jensen Huang return",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "publisher": "CNBC",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "10-Q'en afslører materielle svagheder i interne kontroller og bekræfter undersøgelser fra SEC, DOJ og Handelsministeriet.",
+      "topics": [
+        "ai",
+        "usa"
+      ]
+    },
+    {
+      "text": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "publisher": "CNBC",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Omsætning på 35,4 mia. dollars; AI-chipsalg op 245 pct., og 2027-forventningen hæves til 125 mia. dollars.",
+      "topics": [
+        "ai",
+        "usa"
+      ]
+    },
+    {
+      "text": "Amid digital wariness, Kodak bets on bringing back microfilm",
+      "headline": "Amid digital wariness, Kodak bets on bringing back microfilm",
+      "url": "https://www.seattletimes.com/business/amid-digital-wariness-kodak-bets-on-bringing-back-microfilm/",
+      "publisher": "The Seattle Times",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Kodak genstarter mikrofilmproduktion, drevet af institutioners bekymring for cyberangreb og digitalt datatab.",
+      "topics": [
+        "teknologi"
+      ]
+    },
+    {
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publisher": "OpenAI",
+      "section": "AI-sikkerhed",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "ChatGPT får tidligere advarsler og midlertidige kontopauser målrettet vold.",
+      "topics": [
+        "ai",
+        "sikkerhed"
+      ]
+    },
+    {
+      "text": "US Lawmakers Weigh Export Controls After AI Chip Shipments to China",
+      "headline": "US Lawmakers Weigh Export Controls After AI Chip Shipments to China",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/rubio-calls-for-thorough-review-of-ai-chip-diversion-to-china",
+      "publisher": "Bloomberg",
+      "section": "USA og Kina",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Rubio efterspørger en grundig undersøgelse af chip-omdirigering til Kina.",
+      "topics": [
+        "ai",
+        "usa",
+        "kina"
+      ]
+    },
+    {
+      "text": "VC Hit a Record $849B in 2026; 11 Rounds Took 41% of It",
+      "headline": "VC Hit a Record $849B in 2026; 11 Rounds Took 41% of It",
+      "url": "https://fourweekmba.com/ai-vc-hit-a-record-849b-in-2026-11-rounds-took-41-of-it/",
+      "publisher": "FourWeekMBA",
+      "section": "Venturekapital",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Global venturekapital satte årsrekord, domineret af et fåtal af kæmperunder.",
+      "topics": [
+        "investeringer",
+        "ai"
+      ]
+    },
+    {
+      "text": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "headline": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "publisher": "OpenAI",
+      "section": "AI og industri",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Mazda bruger AI-agenter til simulationsbaseret bildesign.",
+      "topics": [
+        "ai",
+        "industripolitik"
+      ]
+    },
+    {
+      "text": "How much water and electricity does AI use?",
+      "headline": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "publisher": "OpenAI",
+      "section": "AI og ressourcer",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "OpenAI offentliggør egne tal for vand- og elforbrug pr. forespørgsel.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "text": "Brussels makes its move to rebalance trade with China",
+      "headline": "Brussels makes its move to rebalance trade with China",
+      "url": "https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china",
+      "publisher": "Euronews",
+      "section": "EU og Kina",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "EU-Kommissionen fremlægger 'DiversifyEU' og en 'kill switch' mod økonomisk tvang.",
+      "topics": [
+        "kina",
+        "industripolitik"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-claude-dwarf-planet-2026-12-10",
+      "tier": "featured",
+      "mode": "read",
+      "kind": "research",
+      "status": "new",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "creator": "Anthropic (med Nolan Koblischke, University of Toronto)",
+      "provider": "Anthropic",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "commitment": "10 minutter",
+      "description": "En astrofysik-PhD-studerende bad Claude lede efter den hypotetiske 'Planet Nine' i offentlige teleskoparkiver. Claude fandt i stedet på under fem timer en ny, lysstærk dværgplanet-kandidat (700-900 km) i NASA's TESS-billeder – samme objekt, et MIT-team fandt uafhængigt samme uge.",
+      "rationale": "Det er den slags konkrete, efterprøvelige kapacitet-demonstration, der er mere værd end endnu en benchmark-annoncering: et checkbart resultat, en navngivet forsker og et arkiv, man selv kan slå op i, fra et af de to labs, der også sidder i dagens førende historie.",
+      "topics": [
+        "ai",
+        "videnskab"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-10/r01-48d5d15e.jpg",
+        "credit": "Anthropic",
+        "alt": "Animeret sekvens der viser dværgplanet-kandidaten bevæge sig over 50 minutter i arkivbilleder fra 2014",
+        "sourceUrl": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "originalUrl": "https://assets.claude.com/a3fe3ab239465365f0dd8896d8385530183aae86.gif",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec-unherd-mazzucato-2026-12-10",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "classic",
+      "title": "Why Mariana Mazzucato is wrong about the 'entrepreneurial state'",
+      "creator": "Michael Liebreich",
+      "provider": "UnHerd",
+      "url": "https://unherd.com/2018/06/mariana-mazzucato-wrong-entrepreneurial-state/",
+      "commitment": "10 minutter",
+      "note": "Argumenterer mod bogen, Alexander selv flyttede til 'currently reading' 5. juli: staten er dårlig til at forvalte tusinder af satsninger, og skat, ikke en ny teknologibureaukrati, er det reelle svar.",
+      "topics": [
+        "økonomi",
+        "industripolitik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-willison-quoting-anthropic-2026-12-10",
+      "tier": "short",
+      "mode": "read",
+      "kind": "blog",
+      "status": "new",
+      "title": "Quoting Anthropic",
+      "creator": "Simon Willison",
+      "provider": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "commitment": "2 minutter",
+      "note": "Noterer, at Anthropics opdaterede brugspolitik nu direkte forbyder at bruge Claude til at udvikle nye kryptografi-nedbrydende metoder – den konkrete organisatoriske efterklang af dagens førende historie.",
+      "topics": [
+        "ai",
+        "sikkerhed"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-willison-earshot-2026-12-10",
+      "tier": "short",
+      "mode": "try",
+      "kind": "tool",
+      "status": "new",
+      "title": "Earshot: speech to text that stays on your device",
+      "creator": "Simon Willison",
+      "provider": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "commitment": "5 minutter",
+      "note": "Browserbaseret realtids-transskription med en 290MB kvantiseret model, der aldrig sender lyd ud af maskinen.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-stratechery-ecc-2026-12-10",
+      "tier": "short",
+      "mode": "read",
+      "kind": "analysis",
+      "status": "new",
+      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+      "creator": "Ben Thompson",
+      "provider": "Stratechery",
+      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+      "commitment": "15 minutter",
+      "note": "Thompsons egen analyse af samme kryptografi-fund som dagens førende historie, med fokus på, hvad NSA's forsøg på at styre forskningen betyder for labs' uafhængighed.",
+      "topics": [
+        "ai",
+        "sikkerhed"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-sep-distributive-justice-2026-12-10",
+      "tier": "short",
+      "mode": "read",
+      "kind": "encyclopedia",
+      "status": "available",
+      "title": "Distributive Justice",
+      "creator": "Stanford Encyclopedia of Philosophy",
+      "provider": "plato.stanford.edu",
+      "url": "https://plato.stanford.edu/archives/spr2026/entries/justice-distributive/",
+      "commitment": "25 minutter",
+      "note": "Primærteksten om fordelingsretfærdighed, inklusive Rawls' eget svar på, hvor lidt man moralsk kan udjævne naturlige og sociale muligheder.",
+      "topics": [
+        "filosofi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-louisiana-decembristerne-2026-12-10",
+      "tier": "short",
+      "mode": "experience",
+      "kind": "exhibition",
+      "status": "available",
+      "title": "Decembristerne 2026: Scener",
+      "creator": "Decembristerne",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibition/louisiana-collection-summer-2026/",
+      "availability": "Humlebæk, til 10. januar 2027",
+      "commitment": "1-2 timer",
+      "note": "Den danske kunstnersammenslutning Decembristernes årlige udstilling, hvor scenen selv bliver rammen for nye værker.",
+      "topics": [
+        "kunst",
+        "danmark"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-quantuminsider-q4bio-2026-12-10",
+      "tier": "short",
+      "mode": "read",
+      "kind": "news",
+      "status": "new",
+      "title": "QuEra Joins Wellcome Leap's $40 Million Quantum for Bio 2.0 Programme",
+      "creator": "The Quantum Insider",
+      "provider": "thequantuminsider.com",
+      "url": "https://thequantuminsider.com/2026/12/08/quera-wellcome-leap-40-million-quantum-for-bio-2-programme/",
+      "commitment": "4 minutter",
+      "note": "QuEra, IBM og Quantinuum går sammen med AstraZeneca og Novartis om at bruge kvantecomputing til at forudsige, hvordan kroppen nedbryder medicin.",
+      "topics": [
+        "quantum",
+        "investeringer"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-sandel-justice-ep10-2026-12-10",
+      "tier": "short",
+      "mode": "watch",
+      "kind": "lecture",
+      "status": "classic",
+      "title": "Justice: What's The Right Thing To Do? Episode 10: \"THE GOOD CITIZEN\"",
+      "creator": "Michael Sandel",
+      "provider": "Harvard University (YouTube)",
+      "url": "https://www.youtube.com/watch?v=al3Z1Kyf9hQ",
+      "commitment": "55 minutter",
+      "note": "Fortsætter serien fra de seneste to dage: Aristoteles' teleologiske retfærdighedsbegreb, afprøvet på sagen om en golfspiller med handicap og en golfvogn.",
+      "topics": [
+        "filosofi"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "udfaldets-tyranni",
+    "title": "Udfaldets tyranni",
+    "thesis": "Vi dømmer beslutninger efter udfaldet, selv når held afgjorde det, og straffer derved god dømmekraft under reel uvished.",
+    "horizon": "Næste blindede forsøg, der varierer udfald for samme beslutning",
+    "body": [
+      "En god chance, der går skidt, dømmes hårdere end ingen chance – det gør os forsigtige på det forkerte tidspunkt."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis forsøg, hvor bedømmere ser selve beslutningsprocessen frem for udfaldet (blindet revision af samme valg under forskellige simulerede udfald), viser samme dom begge veje – at processen reelt vægtes lige højt uanset, hvad terningen siger bagefter.",
+    "topics": [
+      "beslutningsteori",
+      "organisation",
+      "dømmekraft"
+    ]
+  },
+  "quality": {
+    "overall": 72
+  }
+}
