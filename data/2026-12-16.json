@@ -1,0 +1,1035 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "run-2026-12-16-daily-01",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:00:00Z",
+  "readingMinutes": 7,
+  "title": "Alexanders Brief",
+  "dek": "Nvidias betalingsfrister, kinesisk kvanteeksportkontrol, dansk kvantegennembrud og en russisk AI-hvervesag",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-nvidia-payterms-20261216",
+      "eventKey": "nvidia-chip-payment-terms-amazon-meta-2026-12",
+      "isLead": true,
+      "isOutsideProfile": false,
+      "section": "AI og investering",
+      "headline": "Nvidia gives Amazon up to a year to pay for AI chips, FT reports",
+      "primarySourceUrl": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms",
+      "subheadline": "Amazon får 364 dage, Meta 90, til at betale for chips",
+      "body": [
+        "Financial Times afslører, at Nvidia har givet Amazon 364 dages betalingsfrist og Meta 90 dage for GPU-leverancer for titusindvis af millioner dollar, heraf cirka en million GPU'er til Amazon frem mod 2027. Nvidia bekræfter lange frister til store kunder."
+      ],
+      "whyItMatters": "Udskudt betaling lader Nvidia bogføre salg nu, mens kundens likviditetsbyrde rykker ud i fremtiden.",
+      "analysis": "Jo længere fristerne bliver, jo mere afhænger Nvidias vækst af, at AI-investeringerne faktisk betaler sig.",
+      "counterpoint": "Nvidia afviser afhængighed af finansieringen; Bloomberg Opinion mener, den skaber en lukket kreds af efterspørgsel.",
+      "topics": [
+        "ai",
+        "investeringer",
+        "teknologi",
+        "usa"
+      ],
+      "entities": [
+        "Nvidia",
+        "Amazon",
+        "Meta",
+        "Financial Times"
+      ],
+      "scores": {
+        "importance": 82,
+        "decisionValue": 85,
+        "novelty": 72,
+        "sourceQuality": 78,
+        "personalRelevance": 80,
+        "contrast": 70
+      },
+      "claims": [
+        {
+          "text": "Nvidia gav Amazon 364 dage og Meta 90 dage til at betale for AI-chipleverancer, ifølge FT.",
+          "sourceUrls": [
+            "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Nvidias eget kvartalsregnskab oplyser, at selskabet tilbyder investment-grade-kunder betalingsfrister fra 90 dage til et år.",
+          "sourceUrls": [
+            "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Bloomberg Opinion mener, at Nvidias leverandørfinansiering bidrager til en lukket kreds af efterspørgsel; Nvidia afviser det.",
+          "sourceUrls": [
+            "https://cryptobriefing.com/nvidias-vendor-financing-reportedly-inflates-may-burst-ai-bubble-bloomberg/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nvidia gives Amazon up to a year to pay for AI chips, FT reports",
+          "publisher": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Nvidia's vendor financing reportedly inflates, may burst AI bubble: Bloomberg",
+          "publisher": "crypto.news / Bloomberg Opinion",
+          "url": "https://cryptobriefing.com/nvidias-vendor-financing-reportedly-inflates-may-burst-ai-bubble-bloomberg/",
+          "publishedAt": "2026-12-10T00:00:00Z",
+          "kind": "analysis"
+        }
+      ],
+      "materialFacts": [
+        "Amazon has 364 days to pay for tens of billions of dollars of Nvidia GPU deliveries.",
+        "Meta has a 90-day payment window for its GPU deliveries.",
+        "Nvidia's 10-Q discloses it offers investment-grade customers payment terms from 90 days up to one year on large data-centre builds.",
+        "Nvidia is to supply roughly one million GPUs to Amazon through 2027."
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-16/01-43fcfe12.jpg",
+        "credit": "Kilde: Crypto Briefing",
+        "alt": "Nvidias hovedkvarter Nvidia Voyager i Santa Clara, Californien.",
+        "sourceUrl": "https://cryptobriefing.com/nvidias-vendor-financing-reportedly-inflates-may-burst-ai-bubble-bloomberg/",
+        "origin": "source",
+        "fingerprint": "1b89b019f9b436401b29b1a9f9b43f420b283028f9b63a734c786028f8727a7b6c78604cf8f35a5bf8e8e2dc78b1f599",
+        "lookedAt": "1b89b019f9b436401b29b1a9f9b43f420b283028f9b63a734c786028f8727a7b6c78604cf8f35a5bf8e8e2dc78b1f599",
+        "originalUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/13140338/cb-image-PiThnTtC.jpg",
+        "focus": {
+          "x": 0.138,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://media.thenextweb.com/2026/12/g20-miami-leaders-round-table-plenary.avif",
+          "fingerprint": "39099a33a72699f128159a732766b1b94c119bf1736f24384c119b72424a663404197952d3cac26530397dd29a48dbc3",
+          "reason": "off-topic"
+        },
+        {
+          "url": "https://media.thenextweb.com/2026/04/474CE8F4-13CF-40F4-BEC6-70D034881892_VSCO.avif",
+          "fingerprint": "e7c38b888b9190e4e783890c899190b0c38b090c09119050c3090c0c09197092490d4c4c0c1860b82c0ccc4c4c18a088",
+          "reason": "wrong-person"
+        }
+      ]
+    },
+    {
+      "id": "story-bis-quantum-export-20261216",
+      "eventKey": "bis-quantum-chip-export-control-2026-12",
+      "isLead": false,
+      "isOutsideProfile": false,
+      "section": "Industripolitik",
+      "headline": "BIS Expands Export Controls to Chip Power Systems and Quantum Equipment",
+      "primarySourceUrl": "https://www.tokenpost.com/news/regulation/73546",
+      "subheadline": "USA strammer eksport af chip-strøm og kvanteudstyr",
+      "body": [
+        "BIS's regel af 11. december, i kraft fra 15. december, kræver licens til backside-power-teknologi i chips, dertil hørende software, heliumkøleanlæg til kvantecomputere samt kryogen designsoftware og optiske resonatorer. Kina svarede 14. december, at man vil vurdere konsekvenserne."
+      ],
+      "whyItMatters": "Reglerne rammer ikke færdige chips, men udstyret bag næste generations chips og kvantecomputere.",
+      "analysis": "Ved at kontrollere produktionsudstyr forsøger USA at bremse Kinas evne til selv at bygge næste generation.",
+      "topics": [
+        "kina",
+        "industripolitik",
+        "quantum",
+        "usa"
+      ],
+      "entities": [
+        "Bureau of Industry and Security",
+        "Kina",
+        "Handelsministeriet (Kina)"
+      ],
+      "scores": {
+        "importance": 74,
+        "decisionValue": 70,
+        "novelty": 60,
+        "sourceQuality": 70,
+        "personalRelevance": 70,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "BIS's regel af 11. december, i kraft 15. december, kontrollerer BSPD-chipteknologi, designsoftware, heliumkøleanlæg og kryogen designsoftware/resonatorer til kvanteudstyr.",
+          "sourceUrls": [
+            "https://www.tokenpost.com/news/regulation/73546"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Kinas handelsministerium sagde 14. december, at det vil vurdere konsekvenserne og beskytte sine interesser.",
+          "sourceUrls": [
+            "https://casrai.org/news/china-response-us-quantum-semiconductor-controls-december-2026"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "BIS Expands Export Controls to Chip Power Systems and Quantum Equipment",
+          "publisher": "TokenPost",
+          "url": "https://www.tokenpost.com/news/regulation/73546",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "China challenges US quantum and semiconductor export controls",
+          "publisher": "CASRAI",
+          "url": "https://casrai.org/news/china-response-us-quantum-semiconductor-controls-december-2026",
+          "publishedAt": "2026-12-14T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "materialFacts": [
+        "BIS published an interim final rule on 11 December 2026, effective 15 December 2026.",
+        "The rule newly controls backside power delivery (BSPD) chipmaking technology, BSPD design software, large helium refrigeration systems for quantum computing, and cryogenic chip-design software and ultrastable optical resonators.",
+        "Controls apply globally to exports, re-exports and in-country transfers, generally requiring case-by-case licensing.",
+        "China's Ministry of Commerce said on 14 December it would assess the impact and take measures to protect its interests, accusing the US of expanding the concept of national security and disrupting international scientific cooperation."
+      ],
+      "imageRejected": [
+        {
+          "url": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/3d23b048fdd65c566b130122a1c301ef905f8b6c7ac5fd0c11ed65431d11d22e.webp",
+          "fingerprint": "6004011a18189cffe004041b191c1cffc300001b1a1a1ef40012091f181a1e960206095f381d391713044d1fbcb6bab2",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/china-response-us-quantum-semiconductor-controls-december-2026-14a9.jpg",
+          "fingerprint": "01002010c0e0fcff20406110c0e0fcff0222210080e0f8ff4240b01080c0e0fb808020200080c0eb40a06011000080d2",
+          "reason": "off-topic"
+        },
+        {
+          "url": "https://casrai.org/people/gabriel-nieves-castro.jpg",
+          "fingerprint": "332d6d0745cc4e4d336d470744949647616d4747649696966c4e46466496969646ced7464c969696c6879392c6221333",
+          "reason": "wrong-person"
+        }
+      ]
+    },
+    {
+      "id": "story-sparrow-quantum-20261216",
+      "eventKey": "sparrow-quantum-spin-photon-entanglement-2026-12",
+      "isLead": false,
+      "isOutsideProfile": false,
+      "section": "Kvanteteknologi",
+      "headline": "Sparrow Quantum demonstrates high-fidelity spin-photon entanglement on demand, tackling a key bottleneck in scaling quantum computers",
+      "primarySourceUrl": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+      "subheadline": "Dansk kvantefirma løser flaskehals i fotonisk computing",
+      "body": [
+        "Sparrow Quantum har med Niels Bohr Institutet og Ruhr-Universität Bochum lavet sammenfiltret lys på bestilling, alle mål over 90 procent. Én kilde kan erstatte 100-1.000 fotonkilder. Næste mål er Sparrow Flock i 2027."
+      ],
+      "whyItMatters": "Mangel på kilder til sammenfiltrede fotoner har været en stor forhindring for fotonisk kvantecomputing.",
+      "analysis": "Lykkes skaleringen, flytter det dansk kvanteforskning fra enkeltkomponent til byggeblok for fejltolerante computere.",
+      "topics": [
+        "quantum",
+        "danmark",
+        "forskning"
+      ],
+      "entities": [
+        "Sparrow Quantum",
+        "Niels Bohr Institutet",
+        "Ruhr-Universität Bochum"
+      ],
+      "scores": {
+        "importance": 62,
+        "decisionValue": 60,
+        "novelty": 80,
+        "sourceQuality": 80,
+        "personalRelevance": 75,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Sparrow Quantum nåede spin-foton-sammenfiltring på bestilling med alle ydeevnemål over 90 procent i én komponent.",
+          "sourceUrls": [
+            "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Firmaet vurderer, at én kilde kan erstatte 100-1.000 fotonkilder; resultatet er postet som preprint arXiv:2611.40634.",
+          "sourceUrls": [
+            "https://arxiv.org/abs/2611.40634"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sparrow Quantum demonstrates high-fidelity spin-photon entanglement on demand, tackling a key bottleneck in scaling quantum computers",
+          "publisher": "Sparrow Quantum",
+          "url": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+          "publishedAt": "2026-12-02T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
+          "publisher": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/02/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand/",
+          "publishedAt": "2026-12-02T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Deterministic Multiphoton Entanglement Towards Fault Tolerance",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40634",
+          "publishedAt": "2026-11-30T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "materialFacts": [
+        "Sparrow Quantum, with the Niels Bohr Institute and Ruhr-Universität Bochum, demonstrated a solid-state spin-photon interface producing entangled light on demand with every key performance metric at 90% or higher in a single device.",
+        "The company estimates one such chip could replace 100-1,000 conventional multiplexed photon sources.",
+        "The result is published as a preprint, Deterministic Multiphoton Entanglement Towards Fault Tolerance (arXiv:2611.40634), ahead of peer review.",
+        "Sparrow targets its first universal photonic processor, Sparrow Flock, in 2027."
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-16/03-9c7d85c2.jpg",
+        "credit": "Kilde: Sparrow Quantum",
+        "alt": "Sparrow Quantum demonstrates high-fidelity spin-photon entanglement on demand, tackling a key bottleneck in scaling quantum computers",
+        "sourceUrl": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+        "origin": "article",
+        "fingerprint": "c52494814881c3efc12000014a41c1efc0202010484a45cd40602010c84ac4c54040200090c8c1c4a04060209090c880",
+        "lookedAt": "c52494814881c3efc12000014a41c1efc0202010484a45cd40602010c84ac4c54040200090c8c1c4a04060209090c880",
+        "originalUrl": "https://cdn.prod.website-files.com/6721f6603ca1e674e1539dfb/6b0fd4892efd8a4ab860f68e_sparrow-entanglement-web-hero.jpg",
+        "focus": {
+          "x": 0.17,
+          "y": 0.446
+        }
+      }
+    },
+    {
+      "id": "story-anthropic-russia-scam-20261216",
+      "eventKey": "anthropic-openai-meta-russia-recruitment-scam-2026-12",
+      "isLead": false,
+      "isOutsideProfile": false,
+      "section": "AI-sikkerhed",
+      "headline": "Disrupting a deceptive recruitment operation",
+      "primarySourceUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "subheadline": "Anthropic, OpenAI og Meta stoppede russisk AI-hvervning",
+      "body": [
+        "De tre selskaber afslørede sammen Skala Technologies, et Moskva-skuffeselskab, der hvervede udenlandske mænd til krigen i Ukraine via Claude-byggede CRM-systemer, hverveskripter og en visumapp. Mindst 52 drev operationen; mindst 15 nåede Rusland for 2,4-3,4 millioner rubler per rekrut."
+      ],
+      "whyItMatters": "Ingen enkelt virksomhed kunne se hele operationens omfang; kun ved at dele data på tværs af konkurrenter kunne den stoppes.",
+      "analysis": "Sagen viser, at AI-sikkerhed i stigende grad kræver koordinering mellem rivaler, ikke kun interne kontroller.",
+      "topics": [
+        "ai",
+        "sikkerhedspolitik",
+        "rusland"
+      ],
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "Meta",
+        "Skala Technologies",
+        "Valentina Ivanovna Rybnikova"
+      ],
+      "scores": {
+        "importance": 76,
+        "decisionValue": 65,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "personalRelevance": 65,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Anthropic, OpenAI og Meta afslørede sammen Skala Technologies, der hvervede udenlandske mænd til Ruslands krig i Ukraine.",
+          "sourceUrls": [
+            "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Operationen tog 2,4-3,4 millioner rubler per rekrut, og mindst 15 nåede frem til Rusland.",
+          "sourceUrls": [
+            "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Disrupting a deceptive recruitment operation",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Anthropic, OpenAI, Meta Expose Russian AI-Driven Military Recruiting Scam",
+          "publisher": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93057",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "materialFacts": [
+        "Anthropic, OpenAI and Meta jointly disrupted Skala Technologies, a Moscow-registered front recruiting foreign men for the Russian war in Ukraine.",
+        "The operation used Claude to build a CRM, draft multilingual recruitment scripts, build a visa-pipeline app, and generate payroll documents and border-crossing cover stories.",
+        "At least 52 people ran the operation; roughly 190 people entered the pipeline in September 2026, at least 61 were processed for visas and at least 15 reached Russia, charged 2.4-3.4 million RUB (about $29,000-41,500) per recruit.",
+        "Anthropic said no single company can see the scope of an entire operation, and individual account bans are not enough to stop these networks."
+      ],
+      "imageRejected": [
+        {
+          "url": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+          "fingerprint": "125878586467e4e55a785858e4e664e4d9585ad8a4e5e6a458d858b826e5e7a5dcd9d8b86665e5a7d9d8d87a65a4e666",
+          "reason": "chart-or-text-card"
+        },
+        {
+          "url": "https://assets.claude.com/f9a076122038a8f90b40a07bf1d63f1aa7eccb73.webp?w=2560&q=70&fm=webp&fit=max",
+          "fingerprint": "6664aab3939b26326666aa333399a22666662b3333393b62cb632971393939c2c3417d717939794dd1cd7cf1f03c7cfc",
+          "reason": "chart-or-text-card"
+        },
+        {
+          "url": "https://assets.claude.com/866cafeec9a3d04bf5b62fea4e888cd6fa59d320.webp?w=2560&q=70&fm=webp&fit=max",
+          "fingerprint": "0000023222062626000002322323272700010373632307630101017141610763000000d841416583000000f88040e127",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://assets.claude.com/e343b14365ca781263d53dfd73bbd1f6d7b1e179.webp?w=2560&q=70&fm=webp&fit=max",
+          "fingerprint": "014c64660c060e000d44444e0e0626320ec6c6c60616470ec6c6c6c51616130fc38687cd160303038387a78607031153",
+          "reason": "chart-or-text-card"
+        }
+      ]
+    },
+    {
+      "id": "story-g20-superintelligence-20261216",
+      "eventKey": "g20-miami-super-intelligence-footnote-2026-12",
+      "isLead": false,
+      "isOutsideProfile": false,
+      "section": "Geopolitik og AI",
+      "headline": "Trump tells G20 the US 'totally rejects' global rules on superintelligence",
+      "primarySourceUrl": "https://mlq.ai/news/trump-tells-g20-the-us-totally-rejects-global-rules-on-superintelligence/",
+      "subheadline": "G20-tekst kalder AI 'Super Intelligence' efter pres fra Trump",
+      "body": [
+        "En fodnote i G20-teksten fra Miami kalder AI 'Super Intelligence' af respekt for USA's præsidentembede. Trump afviser et globalt reguleringsregime for AI. Kina og Rusland brugte fortsat ordet 'AI'."
+      ],
+      "whyItMatters": "Når ordvalget om AI bliver en magtkamp, viser det, hvor svært fælles regulering er.",
+      "analysis": "At Kina og Rusland springer termen over, er tegn på, at AI-styring nu er symbolpolitik lige så meget som substans.",
+      "counterpoint": "Trump vil drøfte AI-sikkerhed med Xi Jinping; global afvisning er ikke afvisning af alt samarbejde.",
+      "topics": [
+        "ai",
+        "usa",
+        "geopolitik"
+      ],
+      "entities": [
+        "Donald Trump",
+        "G20",
+        "Xi Jinping",
+        "Vladimir Putin"
+      ],
+      "scores": {
+        "importance": 68,
+        "decisionValue": 55,
+        "novelty": 65,
+        "sourceQuality": 65,
+        "personalRelevance": 72,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "G20-slutteksten fra Miami har en fodnote om, at lederne kalder AI for 'Super Intelligence' af respekt for det amerikanske præsidentembede.",
+          "sourceUrls": [
+            "https://mlq.ai/news/trump-tells-g20-the-us-totally-rejects-global-rules-on-superintelligence/",
+            "https://tldrdailynews.com/news/nation/politics/g20-communique-adopts-trumps-super-intelligence-term-in-footnote-z2pgo6xjv"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Trump sagde, USA totalt afviser et globalistisk reguleringsregime for super intelligence, men vil drøfte AI-sikkerhed med Xi Jinping.",
+          "sourceUrls": [
+            "https://mlq.ai/news/trump-tells-g20-the-us-totally-rejects-global-rules-on-superintelligence/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump tells G20 the US 'totally rejects' global rules on superintelligence",
+          "publisher": "MLQ.ai",
+          "url": "https://mlq.ai/news/trump-tells-g20-the-us-totally-rejects-global-rules-on-superintelligence/",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "G20 Communique Adopts Trump's 'Super Intelligence' Term in Footnote",
+          "publisher": "TLDR Daily News",
+          "url": "https://tldrdailynews.com/news/nation/politics/g20-communique-adopts-trumps-super-intelligence-term-in-footnote-z2pgo6xjv",
+          "publishedAt": "2026-12-15T21:42:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "materialFacts": [
+        "The G20 Miami communique carries a footnote stating leaders refer to AI as Super Intelligence out of respect for the US presidency.",
+        "Trump told the summit the US totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence, while separately saying he would raise AI safeguards with Xi Jinping.",
+        "Chinese and Russian leaders avoided the term, preferring AI in their own remarks.",
+        "The summit, held 14-15 December 2026 at Trump National Doral Miami, also saw EU ministers unanimously approve a 22nd Russia sanctions package."
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-16/05-a89d2521.jpg",
+        "credit": "Kilde: TLDR Daily News",
+        "alt": "G20 Communique Adopts Trump's 'Super Intelligence' Term in Footnote",
+        "sourceUrl": "https://tldrdailynews.com/news/nation/politics/g20-communique-adopts-trumps-super-intelligence-term-in-footnote-z2pgo6xjv",
+        "origin": "source",
+        "fingerprint": "080c1c0fb55a5ab1184c1d1f247a5ab10c5c1e1f6a76db998c961e176a649b9986165f17c966b999361a5f560dcde709",
+        "lookedAt": "080c1c0fb55a5ab1184c1d1f247a5ab10c5c1e1f6a76db998c961e176a649b9986165f17c966b999361a5f560dcde709",
+        "originalUrl": "https://article-images.tldrdailynews.com/tldr-article-images/8q2a8tPkxtgBPA2w8.webp",
+        "focus": {
+          "x": 0.227,
+          "y": 0.85
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://tldrdailynews.com/og/8q2a8tPkxtgBPA2w8.png",
+          "fingerprint": "0e51b0f051c030348131b0f0c1893031897938c8c8218978097878c8c900806988686888a90802096464040404040a00",
+          "reason": "sliced-text"
+        }
+      ]
+    },
+    {
+      "id": "story-wikimedia-hardware-20261216",
+      "eventKey": "wikimedia-hardware-costs-triple-ai-2026-12",
+      "isLead": false,
+      "isOutsideProfile": true,
+      "section": "Teknologi",
+      "headline": "Wikipedia's owner is paying three times as much for servers, and it blames AI data centers",
+      "primarySourceUrl": "https://theoutpost.ai/news-story/wikipedia-s-owner-is-paying-three-times-as-much-for-servers-and-it-blames-ai-data-centers-35098/",
+      "subheadline": "AI-boomet presser hardwarepriser op for Wikipedias drift",
+      "body": [
+        "Wikimedia Foundation siger, at årlige hardwareudgifter er tredoblet fra 4-5 til et ventet niveau på 13 millioner dollar. Fonden peger på global mangel på chips drevet af AI-datacentre, samt dyr trafik fra AI-bots. Wikimedia driver cirka 2.500 egne servere."
+      ],
+      "whyItMatters": "Når almennyttig infrastruktur som Wikipedia mærker AI-boomets priseffekt direkte, rammer det langt bredere end techsektoren selv.",
+      "analysis": "Komponentmanglen viser, at AI-udbygningens omkostninger spreder sig til almindelig internetinfrastruktur.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "entities": [
+        "Wikimedia Foundation"
+      ],
+      "scores": {
+        "importance": 60,
+        "decisionValue": 58,
+        "novelty": 70,
+        "sourceQuality": 65,
+        "personalRelevance": 45,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Wikimedia Foundations årlige hardwareudgifter er tredoblet til et ventet niveau på 13 millioner dollar, fra 4-5 millioner tidligere.",
+          "sourceUrls": [
+            "https://theoutpost.ai/news-story/wikipedia-s-owner-is-paying-three-times-as-much-for-servers-and-it-blames-ai-data-centers-35098/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Fonden peger på global komponentmangel drevet af AI-datacentre samt dyr bot-trafik som årsager.",
+          "sourceUrls": [
+            "https://theoutpost.ai/news-story/wikipedia-s-owner-is-paying-three-times-as-much-for-servers-and-it-blames-ai-data-centers-35098/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia's owner is paying three times as much for servers, and it blames AI data centers",
+          "publisher": "The Outpost",
+          "url": "https://theoutpost.ai/news-story/wikipedia-s-owner-is-paying-three-times-as-much-for-servers-and-it-blames-ai-data-centers-35098/",
+          "publishedAt": "2026-12-14T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "materialFacts": [
+        "Wikimedia Foundation's annual hardware spending has risen from $4-5 million to a projected $13 million this fiscal year.",
+        "The Foundation attributes this to a global shortage of memory, processors and storage driven by AI data-centre demand, plus costly automated bot and scraper traffic.",
+        "Wikimedia operates roughly 2,500 self-hosted servers; it is diversifying suppliers and buying hardware in advance to manage costs.",
+        "The Foundation stated its hardware costs have tripled since December 2025 with no sign of easing in the near future."
+      ],
+      "imageRejected": [
+        {
+          "url": "https://cdn.theoutpost.ai/files/article_569056_Wikimedia_Foundation_server_1024x648_1797366496609_67f95897f4.jpeg",
+          "fingerprint": "d0de8e8e8e9e5ccdd28e8e8e8e9e1e9c9a8e0f0f0f0e1e96a70d0d0d0d0f1f961505060f1e0e1f172646060e1e0e0616",
+          "reason": "off-topic"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-16/06-d3f0d383.jpg",
+        "credit": "Victor Grigas / Wikimedia Foundation (CC BY-SA)",
+        "alt": "Arkivfoto af Wikimedia Foundations servere, kabler og lysdioder i et serverrum (2015).",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015-88.jpg",
+        "origin": "library",
+        "fingerprint": "dbc6d6d6d7d6d2d6dbc696d296d6d2d2cd9396d39297c3d3c7b3b783b2b3c3938137b7a13333c3a3212f272129332121",
+        "lookedAt": "dbc6d6d6d7d6d2d6dbc696d296d6d2d2cd9396d39297c3d3c7b3b783b2b3c3938137b7a13333c3a3212f272129332121",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Wikimedia_Foundation_Servers_2015-88.jpg/1920px-Wikimedia_Foundation_Servers_2015-88.jpg",
+        "focus": {
+          "x": 0.1,
+          "y": 0.725
+        }
+      }
+    },
+    {
+      "id": "story-dk-cyberpakke-20261216",
+      "eventKey": "denmark-cybersecurity-package-822m-2026-12",
+      "isLead": false,
+      "isOutsideProfile": false,
+      "section": "Danmark",
+      "headline": "Denmark allocates DKK 822 million to strengthen cybersecurity",
+      "primarySourceUrl": "https://cphpost.dk/2026-12-15/news/round-up/denmark-allocates-dkk-822-million-to-strengthen-cybersecurity/",
+      "subheadline": "Bred aftale sender 822 mio. kr. til it-sikkerhed 2027-2030",
+      "body": [
+        "Regeringen og alle Folketingets partier på nær Borgernes Parti aftalte 15. december en cyberpakke på 822 millioner kroner for 2027-2030. Pengene går til 14 initiativer, heriblandt beskyttelse af sundhedsdata, it hos politiet og cybersikkerhed hos DMI."
+      ],
+      "whyItMatters": "Det er en sjælden bred politisk aftale om it-sikkerhed, der sætter konkrete kroner bag beskyttelse af kritisk infrastruktur.",
+      "analysis": "At pengene først er øremærket fra 2027, betyder, at effekten afhænger af, om fordelingsarbejdet lander rettidigt.",
+      "topics": [
+        "danmark",
+        "sikkerhedspolitik",
+        "industripolitik"
+      ],
+      "entities": [
+        "Lisbeth Bech-Nielsen",
+        "Folketinget",
+        "DMI",
+        "Digitaliseringsstyrelsen"
+      ],
+      "scores": {
+        "importance": 58,
+        "decisionValue": 55,
+        "novelty": 55,
+        "sourceQuality": 68,
+        "personalRelevance": 55,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Regeringen og alle partier undtagen Borgernes Parti aftalte 15. december en cyberpakke på 822 mio. kr. for 2027-2030 fordelt på 14 initiativer.",
+          "sourceUrls": [
+            "https://cphpost.dk/2026-12-15/news/round-up/denmark-allocates-dkk-822-million-to-strengthen-cybersecurity/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Denmark allocates DKK 822 million to strengthen cybersecurity",
+          "publisher": "The Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-15/news/round-up/denmark-allocates-dkk-822-million-to-strengthen-cybersecurity/",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Cyberpakke: 822 mio. kr. til it-sikkerhed i staten fra 2027 til 2030",
+          "publisher": "Lovguiden",
+          "url": "https://www.lovguiden.dk/det-offentlige/ministeriet-for-samfundssikkerhed-og-beredskab/2026-12-15-cyberpakke-822-mio-kr-til-it-sikkerhed-i-staten-fra-2027-til-2030",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "materialFacts": [
+        "The Danish government and all Folketing parties except Borgernes Parti agreed on 15 December 2026 to a DKK 822 million cybersecurity package covering 2027-2030.",
+        "The package funds 14 initiatives including better protection of citizens' health data, upgraded police IT systems, strengthened cybersecurity at DMI, a security review of critical state IT systems and a third data centre for the Agency for Digital Government.",
+        "Minister for Resilience and Preparedness Lisbeth Bech-Nielsen said the serious cyber threat is the new normal, the new reality, and therefore we must act now."
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-16/07-1542ad51.jpg",
+        "credit": "Foto: Mads Claus Rasmussen/Ritzau Scanpix",
+        "alt": "Minister for samfundssikkerhed og beredskab Lisbeth Bech-Nielsen (SF) præsenterer cyberpakken.",
+        "sourceUrl": "https://www.kristeligt-dagblad.dk/danmark/822-millioner-kroner-skal-styrke-cybersikkerheden",
+        "origin": "coverage",
+        "fingerprint": "dd5b5b5965f6c6e6595b1959f5b6d7e2dada1a1de477f6c3db1a981c667776b79919999ae2b3f3339d1d1a9ae272b3f2",
+        "lookedAt": "dd5b5b5965f6c6e6595b1959f5b6d7e2dada1a1de477f6c3db1a981c667776b79919999ae2b3f3339d1d1a9ae272b3f2",
+        "originalUrl": "https://k9-drupal-images.k.dk/k9-drupal-images.k.dk/styles/main_image_1880x1058/s3/2026/12-15/2026121508293698_1000.jpg?itok=WvxgmK2V",
+        "focus": {
+          "x": 0.393,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-transnistria-election-20261216",
+      "eventKey": "transnistria-presidential-election-economic-emergency-2026-12",
+      "isLead": false,
+      "isOutsideProfile": true,
+      "section": "Udland",
+      "headline": "Moldova's breakaway Transnistria declares new economic emergency after presidential vote",
+      "primarySourceUrl": "https://www.intellinews.com/moldovas-breakaway-transnistria-declares-new-economic-emergency-after-presidential-vote/",
+      "subheadline": "Ruslandstro Neagu vinder, udbryderregion erklærer krise",
+      "body": [
+        "Vitali Neagu, bakket af Rusland og konglomeratet Sheriff, vandt 13. december valget i Transnistrien med 72,77 procent mod Vadim Kravtjuks 22,28 procent. Vadim Krasnoselskij indgav samme dag et dekret om 30 dages økonomisk nødtilstand, efter BNP faldt 19,4 procent i 2025."
+      ],
+      "whyItMatters": "Et suverænt valg til en Ruslandsvenlig kandidat, plus reel økonomisk nød, fastholder en ustabil uanerkendt grænsezone.",
+      "analysis": "Krisen viser, at Transnistriens afhængighed af russisk energi nu koster mere, end Moskvas opbakning kan opveje.",
+      "topics": [
+        "geopolitik",
+        "rusland",
+        "eu"
+      ],
+      "entities": [
+        "Vitali Neagu",
+        "Vadim Krasnoselskij",
+        "Moldova",
+        "Igor Grosu",
+        "Rusland"
+      ],
+      "scores": {
+        "importance": 60,
+        "decisionValue": 45,
+        "novelty": 68,
+        "sourceQuality": 68,
+        "personalRelevance": 25,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Vitali Neagu vandt Transnistriens præsidentvalg 13. december med 72,77 procent mod Vadim Kravtjuks 22,28 procent, ved 50,21 procent fremmøde.",
+          "sourceUrls": [
+            "https://www.intellinews.com/moldovas-breakaway-transnistria-declares-new-economic-emergency-after-presidential-vote/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Vadim Krasnoselskij indgav 14. december et dekret om 30 dages økonomisk undtagelsestilstand, efter at BNP faldt 19,4 procent i 2025.",
+          "sourceUrls": [
+            "https://www.intellinews.com/moldovas-breakaway-transnistria-declares-new-economic-emergency-after-presidential-vote/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Moldova's breakaway Transnistria declares new economic emergency after presidential vote",
+          "publisher": "IntelliNews",
+          "url": "https://www.intellinews.com/moldovas-breakaway-transnistria-declares-new-economic-emergency-after-presidential-vote/",
+          "publishedAt": "2026-12-14T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "materialFacts": [
+        "Vitali Neagu, backed by Russia and the Sheriff conglomerate, won Transnistria's 13 December presidential election with 72.77% (141,014 votes) against Vadim Kravchuk's 22.28%; turnout was 50.21% versus 35.3% in 2021.",
+        "Outgoing president Vadim Krasnoselsky, term-limited and under a five-year Moldovan exit ban, submitted a 30-day economic-emergency decree on 14 December citing a general economic crisis.",
+        "Transnistria's GDP collapsed 19.4% in 2025 after Russia ended free gas supplies in January 2025.",
+        "Moldova does not recognise the election; parliament speaker Igor Grosu says dialogue with Tiraspol over residents must continue."
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-16/08-4fab3367.jpg",
+        "credit": "Kilde: IntelliNews",
+        "alt": "Moldova’s breakaway Transnistria declares new economic emergency after presidential vote",
+        "sourceUrl": "https://www.intellinews.com/moldovas-breakaway-transnistria-declares-new-economic-emergency-after-presidential-vote/",
+        "origin": "article",
+        "fingerprint": "cbede4e48491c1c9cb64e4e6a0b4a0c0cae4a4e3a2b4a0a0cea6a6e321242aa0c626a6a161242a6a4767a725c5666c6b",
+        "lookedAt": "cbede4e48491c1c9cb64e4e6a0b4a0c0cae4a4e3a2b4a0a0cea6a6e321242aa0c626a6a161242a6a4767a725c5666c6b",
+        "originalUrl": "https://www.intellinews.com/wp-content/uploads/2026/12/bnePeople-Moldova-Transnistria-Vadim-Krasnoselsky-2026-vote.webp",
+        "focus": {
+          "x": 0.279,
+          "y": 1
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "headline": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+      "text": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+      "url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+      "publisher": "The Quantum Insider",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "topics": [
+        "quantum",
+        "ai"
+      ]
+    },
+    {
+      "headline": "After classified hearing with Nvidia's Jensen Huang, top intel Democrat decries \"counterintelligence catastrophe\"",
+      "text": "After classified hearing with Nvidia's Jensen Huang, top intel Democrat decries \"counterintelligence catastrophe\"",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+      "publisher": "CBS News",
+      "section": "USA",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "topics": [
+        "usa",
+        "sikkerhedspolitik"
+      ]
+    },
+    {
+      "headline": "EU AI Act: Fines of up to €35 million from 2 December",
+      "text": "EU AI Act: Fines of up to €35 million from 2 December",
+      "url": "https://i6eal.de/en/newsroom/eu-ai-act-fines-up-to-35-million-from-2-december/",
+      "publisher": "i6eal",
+      "section": "EU",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "topics": [
+        "ai",
+        "eu"
+      ]
+    },
+    {
+      "headline": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "text": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "publisher": "ScienceDaily",
+      "section": "Videnskab",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "topics": [
+        "videnskab"
+      ]
+    },
+    {
+      "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "text": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "publisher": "CNBC",
+      "section": "USA",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "topics": [
+        "ai",
+        "usa"
+      ]
+    },
+    {
+      "headline": "Tesla Secures Approval to Launch Assisted Driving Across the EU (TSLA)",
+      "text": "Tesla Secures Approval to Launch Assisted Driving Across the EU (TSLA)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu",
+      "publisher": "Bloomberg",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "topics": [
+        "teknologi",
+        "eu"
+      ]
+    },
+    {
+      "headline": "New York Times Strikes AI Content Licensing Deal With Google",
+      "text": "New York Times Strikes AI Content Licensing Deal With Google",
+      "url": "https://finance.yahoo.com/technology/ai/articles/york-times-strikes-ai-content-135642525.html",
+      "publisher": "Yahoo Finance",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "topics": [
+        "ai",
+        "teknologi"
+      ]
+    },
+    {
+      "headline": "EU Countries Politically Agree on 22nd Package of Russia Sanctions, Diplomats Say",
+      "text": "EU Countries Politically Agree on 22nd Package of Russia Sanctions, Diplomats Say",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-14/eu-countries-politically-agree-on-22nd-package-of-russia-sanctions-diplomats-say",
+      "publisher": "U.S. News (Reuters)",
+      "section": "Udland",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "topics": [
+        "eu",
+        "rusland",
+        "geopolitik"
+      ]
+    },
+    {
+      "headline": "AI agents at Anthropic now outnumber employees 8 to 1",
+      "text": "AI agents at Anthropic now outnumber employees 8 to 1",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+      "publisher": "Tom's Hardware",
+      "section": "AI",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "topics": [
+        "ai"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec-fire-ice-20261216",
+      "tier": "featured",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "available",
+      "title": "Fire & Ice: On Belonging and Becoming in Kalaallit Nunaat",
+      "creator": "Martin Brandt Hansen, Emilia Sølvsten, Inuuteq Storch, Jessie Kleemann, Inuk Silis Høegh, Kim Kleist-Eriksen, Lisbeth Karline Poulsen, Julie Edel Hardenberg",
+      "provider": "Copenhagen Contemporary",
+      "url": "https://copenhagencontemporary.org/en/fire-ice",
+      "availability": "Copenhagen Contemporary, til og med 31. december 2026",
+      "commitment": "1-2 timer",
+      "description": "Otte grønlandske kunstnere udforsker identitet, tilhørsforhold og kolonihistorie gennem billedkunst, performance, litteratur og aktivisme, med flere nye storskalaværker lavet til udstillingen.",
+      "rationale": "Grønland er igen en geopolitisk brik i stormagtspolitik, men her kommer stemmen fra kunstnerne selv, ikke fra forhandlingsbordet - en direkte, ucureret modvægt til ugens strategiske Grønlandssnak.",
+      "topics": [
+        "kunst",
+        "groenland",
+        "kolonihistorie"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-16/r01-ec06d8e8.jpg",
+        "credit": "David Stjernholm",
+        "alt": "Installationsfoto fra udstillingen Fire & Ice på Copenhagen Contemporary",
+        "sourceUrl": "https://copenhagencontemporary.org/en/fire-ice",
+        "originalUrl": "https://pub-9197c3231b124e16ba861d7731d9ca6c.r2.dev/Fire-and-Ice_Copenhagen-Contemporary_011_Photo-by-David-Stjernholm-1400x699.webp",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec-tracey-emin-20261216",
+      "tier": "short",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "available",
+      "title": "Tracey Emin: A Second Life",
+      "creator": "Tracey Emin",
+      "provider": "Louisiana Museum of Modern Art",
+      "url": "https://louisiana.dk/en/exhibition/tracey-emin/",
+      "availability": "Louisiana, til 18. april 2027",
+      "commitment": "1-2 timer",
+      "topics": [
+        "kunst"
+      ],
+      "isFeatured": false,
+      "note": "Fire årtiers maleri, skulptur og installation om sygdom, krop og overlevelse efter kræftkirurgi - Emins hidtil største udstilling."
+    },
+    {
+      "id": "rec-sparrow-preprint-20261216",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Forskningsartikel",
+      "status": "new",
+      "title": "Deterministic Multiphoton Entanglement Towards Fault Tolerance",
+      "creator": "Bálint Sárközi, Ming Lai Chan et al.",
+      "provider": "arXiv",
+      "url": "https://arxiv.org/abs/2611.40634",
+      "availability": "Åbent tilgængeligt preprint",
+      "commitment": "20-30 minutter",
+      "topics": [
+        "quantum",
+        "forskning"
+      ],
+      "isFeatured": false,
+      "note": "Selve preprinten bag dagens Sparrow Quantum-historie - primærkilden, ikke dækningen af den."
+    },
+    {
+      "id": "rec-lyria4-20261216",
+      "tier": "short",
+      "mode": "try",
+      "kind": "AI-værktøj",
+      "status": "new",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "creator": "Google DeepMind",
+      "provider": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "availability": "Google Flow Music, Gemini API og AI Studio",
+      "commitment": "15-20 minutter",
+      "topics": [
+        "ai",
+        "vaerktoej"
+      ],
+      "isFeatured": false,
+      "note": "Ny musikmodel, der planlægger hele sangen og lader dig redigere ét afsnit ad gangen - værd at afprøve, ikke kun læse om."
+    },
+    {
+      "id": "rec-nber-unafraid-20261216",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Working paper",
+      "status": "new",
+      "title": "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI",
+      "creator": "Joshua S. Gans, Peter Landry",
+      "provider": "NBER",
+      "url": "https://www.nber.org/papers/w36094",
+      "availability": "NBER Working Paper 36094",
+      "commitment": "30-40 minutter",
+      "topics": [
+        "ai",
+        "arbejdsmarked"
+      ],
+      "isFeatured": false,
+      "note": "Model for, hvorfor arbejdstagere, der undervurderer AI's fremtidige indgreb i deres fag, accepterer lavere løn nu."
+    },
+    {
+      "id": "rec-nber-eurodollars-20261216",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Working paper",
+      "status": "new",
+      "title": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods",
+      "creator": "Guillaume Bazot, Eric Monnet, Matthias Morys",
+      "provider": "NBER",
+      "url": "https://www.nber.org/papers/w36088",
+      "availability": "NBER Working Paper 36088",
+      "commitment": "30-40 minutter",
+      "topics": [
+        "oekonomi",
+        "pengepolitik"
+      ],
+      "isFeatured": false,
+      "note": "Ren monetær historie uden AI-vinkel - den slags økonomifaglighed, der ikke findes på din læseliste i forvejen."
+    },
+    {
+      "id": "rec-chinatalk-robots-20261216",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Analyse",
+      "status": "new",
+      "title": "China will build more robots than anyone",
+      "creator": "Nathanael Cheng, Sunny Cheung",
+      "provider": "ChinaTalk",
+      "url": "https://www.chinatalk.media/",
+      "availability": "Gratis nyhedsbrev",
+      "commitment": "15-20 minutter",
+      "topics": [
+        "kina",
+        "industripolitik"
+      ],
+      "isFeatured": false,
+      "note": "Hvorfor Kinas forspring i fabriksrobotter kan blive sværere at kopiere end dets forspring i chips."
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "generationstidens-ur",
+    "title": "Generationstidens ur",
+    "thesis": "Generationstid forklarer artsforskelle i mutationsrate bedst - men er det årsag, eller blot følgeskab med stofskifte?",
+    "horizon": "Når sekventering kan skille generationstid fra stofskifte i samme art",
+    "body": [
+      "Korte generationer ophober DNA-fejl hurtigst hos pattedyr. Korrelationen dækker dog konkurrerende forklaringer."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis fremtidige studier, der sammenligner søskendearter med samme stofskifte og kropsstørrelse men forskellig generationstid, stadig finder den samme sammenhæng mellem generationstid og mutationsrate - for så er det ikke et artefakt af stofskifte eller størrelse, men generationstiden selv, der gør arbejdet.",
+    "topics": [
+      "videnskab",
+      "biologi",
+      "forskning"
+    ],
+    "claims": [
+      {
+        "text": "I en undersøgelse af 32 pattedyrarter var generationstid den stærkeste enkeltfaktor til at forklare forskelle i substitutionsrate.",
+        "sourceUrls": [
+          "https://www.pnas.org/doi/10.1073/pnas.1600374113"
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Variation in the molecular clock of primates",
+        "publisher": "PNAS",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.1600374113",
+        "publishedAt": "2016-05-02T00:00:00Z",
+        "kind": "primary"
+      }
+    ]
+  },
+  "quality": {
+    "sourceCoverage": 90,
+    "freshness": 92,
+    "novelty": 78,
+    "perspectiveBalance": 80,
+    "render": 100
+  }
+}
