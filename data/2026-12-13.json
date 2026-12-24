@@ -1,0 +1,1007 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2026-12-13-claude",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T06:00:00Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief",
+  "dek": "Dagpengeangreb i USA, en kinesisk Mercor-pause, Anthropic i Nasdaq-100 og en dansk undersøgelse af Ruslands skyggeflåde.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "quality": {
+    "sourceCoverage": 92,
+    "freshness": 88,
+    "novelty": 80,
+    "perspectiveBalance": 85,
+    "render": 100
+  },
+  "stories": [
+    {
+      "id": "story-maryland-ai-attack",
+      "eventKey": "maryland-ai-unemployment-attack-2026-12",
+      "materialFacts": [
+        "Maryland's governor declared the state's first cybersecurity state of emergency on 2026-12-11",
+        "At least 17 US states' unemployment systems were affected, seven portals taken offline",
+        "Claims filed under dead people's names and changed bank/email details were the main fraud markers",
+        "IT secretary Katie Savage said the attack pattern differs by state and the investigation is ongoing"
+      ],
+      "section": "Sikkerhed",
+      "headline": "Moore declares state of emergency following AI attack on unemployment insurance site",
+      "primarySourceUrl": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+      "subheadline": "17 amerikanske delstater ramt af formodet AI-drevet angreb på dagpengesider",
+      "body": [
+        "Maryland erklærede fredag undtagelsestilstand efter et AI-drevet angreb mod dagpengesiden, siger guvernør Wes Moore. 17 delstater er ramt, syv portaler lukket. Angrebet ses som krav i afdøde navn og ændrede bankoplysninger, hurtigere end et svindelnetværk plejer."
+      ],
+      "whyItMatters": "Moore kræver føderal regulering, fordi systemerne ikke er bygget til angreb i realtid.",
+      "analysis": "It-chefen siger, mønstret varierer fra stat til stat, og ingen er udpeget som ansvarlig.",
+      "counterpoint": "Forskere advarer mod at bruge hastighed som bevis for AI: mønstret er kendt, adfærden tæller.",
+      "topics": [
+        "ai",
+        "sikkerhed",
+        "usa"
+      ],
+      "entities": [
+        "Wes Moore",
+        "Maryland",
+        "Katie Savage"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 55,
+        "novelty": 78,
+        "sourceQuality": 78,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Maryland Governor Wes Moore declared the state's first cybersecurity state of emergency on 2026-12-11 after a suspected AI-driven attack on its unemployment system.",
+          "sourceUrls": [
+            "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Unemployment systems in at least 17 states were hit, with seven taking portals offline; the pattern differs by state and the probe is ongoing.",
+          "sourceUrls": [
+            "https://www.kwch.com/2026/12/11/experts-say-ai-makes-cyberattacks-easier-after-unemployment-website-maintenance-notice/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+          "publisher": "Maryland Matters",
+          "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+          "publishedAt": "2026-12-11T23:50:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Experts say AI makes cyberattacks easier after unemployment website maintenance notice",
+          "publisher": "KWCH",
+          "url": "https://www.kwch.com/2026/12/11/experts-say-ai-makes-cyberattacks-easier-after-unemployment-website-maintenance-notice/",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/01-9533db72.jpg",
+        "credit": "Foto: AP",
+        "alt": "Guvernør Wes Moore (Maryland), der har erklæret undtagelsestilstand efter AI-drevne cyberangreb mod delstatens arbejdsløshedssystem",
+        "sourceUrl": "https://www.washingtonexaminer.com/policy/technology/4831710/wes-moore-state-of-emergency-maryland-cyberattack/",
+        "origin": "coverage",
+        "fingerprint": "ae2c6e4a8caa12062e6e4bdb8d281b036e5edbd70d2c1909cfdfdd951c6c1909dbdf9db71cec3d08db8a3636966ca418",
+        "lookedAt": "ae2c6e4a8caa12062e6e4bdb8d281b036e5edbd70d2c1909cfdfdd951c6c1909dbdf9db71cec3d08db8a3636966ca418",
+        "originalUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/02/AP25350758257123.jpg?resize=1200,683",
+        "focus": {
+          "x": 0.146,
+          "y": 0.03
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://gray-kwch-prod.gtv-cdn.com/resizer/v2/https%3A%2F%2Fdo0bihdskp9dy.cloudfront.net%2F12-11-2026%2Ft_a516cc88eae24a62a3bcfc53c2614d32_name_file_1280x720_2000_v3_1_.jpg?auth=e45e6e9bf2bd49ee38deead5ed3f14ae70e370db5f7cfdab6f817b13d3574ca5&width=1920&height=1080&smart=true",
+          "fingerprint": "9389acb68ccdd185194c45250ccfc5b5594c65244cce87b54e0664265c4f47128eb2c626a40f8f8626a4b626a29e8f8f",
+          "reason": "screen-text"
+        }
+      ]
+    },
+    {
+      "id": "story-google-mercor-pause",
+      "eventKey": "google-mercor-suspension-2026-12",
+      "materialFacts": [
+        "Google suspended its commercial relationship with Mercor, one of its largest data-labeling suppliers",
+        "Competitor Micro1 alleged Mercor let Chinese AI labs access US training data via distillation",
+        "Mercor CEO Brendan Foody says China is under 1% of revenue and the firm is winding down China operations",
+        "A source told Forbes Google's move is unrelated to Mercor's China business; Google declined comment"
+      ],
+      "section": "AI",
+      "headline": "Google Pauses Work With Data-Labeling Startup Mercor Amid China-Sales Controversy",
+      "primarySourceUrl": "https://gazewire.com/technology-innovation/ai-and-automation/google-pauses-work-with-data-labeling-startup-mercor-amid-china-sales-controversy",
+      "subheadline": "Google sætter samarbejde med Mercor på pause midt i Kina-strid",
+      "body": [
+        "Google har sat samarbejdet med Mercor, en af sine største leverandører af AI-træningsdata, på pause. Det sker efter at konkurrenten Micro1 anklagede Mercor for at lade kinesiske AI-labs få adgang til amerikanske modellers output via destillation. Mercors topchef afviser og siger, Kina er under 1 pct. af omsætningen."
+      ],
+      "whyItMatters": "Sagen rammer midt i Washingtons frygt for, at AI-data lækker til Kina via underleverandører.",
+      "analysis": "En kilde siger, beslutningen intet har med Kina at gøre; Google afviser at kommentere.",
+      "topics": [
+        "ai",
+        "usa",
+        "kina"
+      ],
+      "entities": [
+        "Google",
+        "Mercor",
+        "Brendan Foody",
+        "Micro1"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 60,
+        "novelty": 68,
+        "sourceQuality": 65,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Google suspended its commercial relationship with Mercor after Micro1's distillation allegations.",
+          "sourceUrls": [
+            "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Mercor CEO Brendan Foody says China is under 1% of revenue and the company is winding down its China operations.",
+          "sourceUrls": [
+            "https://gazewire.com/technology-innovation/ai-and-automation/google-pauses-work-with-data-labeling-startup-mercor-amid-china-sales-controversy"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Google Pauses Work With AI Data Labeler Mercor",
+          "publisher": "Forbes",
+          "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Google Pauses Work With Data-Labeling Startup Mercor Amid China-Sales Controversy",
+          "publisher": "GazeWire",
+          "url": "https://gazewire.com/technology-innovation/ai-and-automation/google-pauses-work-with-data-labeling-startup-mercor-amid-china-sales-controversy",
+          "publishedAt": "2026-12-13T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/02-3e90e1f5.jpg",
+        "credit": "TechCrunch / Getty Images",
+        "alt": "Mercor-stifter og topchef Brendan Foody på TechCrunch Disrupt 2025",
+        "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "origin": "coverage",
+        "fingerprint": "32307b3b331c9c197270fb7b311c0c1d72f07979313c9c1cb4b179f970341c9cb4b0bdb5b0703416b2b4b4b4b0b03636",
+        "lookedAt": "32307b3b331c9c197270fb7b311c0c1d72f07979313c9c1cb4b179f970341c9cb4b0bdb5b0703416b2b4b4b4b0b03636",
+        "originalUrl": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg",
+        "focus": {
+          "x": 0.898,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-anthropic-nasdaq100",
+      "eventKey": "anthropic-nasdaq100-inclusion-2026-12",
+      "materialFacts": [
+        "Anthropic joins the Nasdaq-100 before market open on 2026-12-21 under the fast-entry rule",
+        "Fast entry lets a newly listed company join after as few as 15 trading days",
+        "JPMorgan estimates more than $12 billion in index-fund demand for Anthropic shares",
+        "The inclusion comes six weeks after Anthropic's roughly $81.3 billion IPO on 2026-11-19"
+      ],
+      "section": "Investering",
+      "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "primarySourceUrl": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "subheadline": "Anthropic optages i Nasdaq-100 21. december, seks uger efter børsnoteringen",
+      "body": [
+        "Anthropic bliver medlem af Nasdaq-100 før børsåbning 21. december under indeksets fast entry-regel for nynoterede selskaber. JPMorgan venter, optagelsen udløser over 12 milliarder dollar i køb fra indeksfonde. Det sker seks uger efter børsnoteringen til cirka 81,3 milliarder dollar."
+      ],
+      "whyItMatters": "Optagelsen betyder tvungne køb fra passive fonde, uanset hvad der reelt sker i forretningen.",
+      "analysis": "Det er et mekanisk signal om indeksregler, ikke om Anthropics forretning eller nye resultater.",
+      "topics": [
+        "investeringer",
+        "ai",
+        "usa"
+      ],
+      "entities": [
+        "Anthropic",
+        "Nasdaq",
+        "Nasdaq-100",
+        "JPMorgan"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 62,
+        "novelty": 55,
+        "sourceQuality": 72,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Anthropic joins the Nasdaq-100 before market open on 2026-12-21 under the fast-entry rule.",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "JPMorgan estimates the inclusion could generate more than $12 billion in index-fund demand.",
+          "sourceUrls": [
+            "https://mugglehead.com/nasdaq-100-reconstitution-anthropic-coreweave/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+          "publishedAt": "2026-12-03T20:18:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Nasdaq-100 to add Anthropic and drop CoreWeave on Dec. 21",
+          "publisher": "Mugglehead",
+          "url": "https://mugglehead.com/nasdaq-100-reconstitution-anthropic-coreweave/",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/03-550530ba.jpg",
+        "credit": "Foto: AFP / Getty Images",
+        "alt": "Anthropics topchef Dario Amodei taler ved Nasdaq i forbindelse med børsnoteringen",
+        "sourceUrl": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+        "origin": "coverage",
+        "fingerprint": "f9dd19b4e4ee260bdd9d1a36e6ce663ed41d1a36e6ce676794293276668e47671c0d33726606c7e72e1d7363e34716c7",
+        "lookedAt": "f9dd19b4e4ee260bdd9d1a36e6ce663ed41d1a36e6ce676794293276668e47671c0d33726606c7e72e1d7363e34716c7",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108555263-1795098883172-gettyimages-2305298355-AFP_D7ZH8BU.jpeg?v=1795098907&w=1920&h=1080",
+        "focus": {
+          "x": 0.379,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://www.trendingtopics.eu/wp-content/uploads/2026/11/anthropic-gruender-collage-16x9-1-scaled.webp",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "id": "story-atom-computing-seriesd",
+      "eventKey": "atom-computing-series-d-2026-12",
+      "materialFacts": [
+        "Atom Computing raised $355 million Series D at a $5.9 billion post-money valuation, announced 2026-12-09",
+        "Round led by US Innovative Technology, with Fidelity International and J.P. Morgan as new investors",
+        "Total 2026 capital, including federal awards, now exceeds $780 million",
+        "Funds expand fault-tolerant quantum hardware manufacturing in Boulder, Colorado"
+      ],
+      "section": "Kvante",
+      "headline": "Atom Computing Adds $355 Million in Financing",
+      "primarySourceUrl": "https://www.photonics.com/Articles/Atom-Computing-Adds-355-Million-in-Financing/a72833",
+      "subheadline": "Kvantefirmaet Atom Computing rejser 355 mio. dollar til 5,9 mia. i værdi",
+      "body": [
+        "Atom Computing har rejst 355 millioner dollar i en Series D-runde til 5,9 milliarder dollar i værdi, anført af US Innovative Technology med Fidelity International og J.P. Morgan som nye investorer. Selskabets kapital i 2026 er nu over 780 millioner dollar, øremærket fejltolerant kvantehardware i Boulder."
+      ],
+      "whyItMatters": "Endnu et tegn på, at kvanteinvesteringer i 2026 er gået fra tilskud til milliardrunder.",
+      "analysis": "Teknologien mangler stadig at bevise fejltolerance i stor skala, så værdien er et væddemål på en vej.",
+      "topics": [
+        "quantum",
+        "investeringer",
+        "usa"
+      ],
+      "entities": [
+        "Atom Computing",
+        "US Innovative Technology",
+        "Fidelity International",
+        "J.P. Morgan"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 48,
+        "decisionValue": 58,
+        "novelty": 58,
+        "sourceQuality": 62,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Atom Computing raised $355 million in Series D financing at a $5.9 billion post-money valuation, announced 2026-12-09.",
+          "sourceUrls": [
+            "https://www.photonics.com/Articles/Atom-Computing-Adds-355-Million-in-Financing/a72833"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Total 2026 capital raised by Atom Computing, including federal awards, now exceeds $780 million.",
+          "sourceUrls": [
+            "https://techfundingnews.com/atom-computing-raises-355m-at-5-9b-valuation-as-usit-bets-on-neutral-atom-quantum-computers/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Atom Computing Adds $355 Million in Financing",
+          "publisher": "Photonics Media",
+          "url": "https://www.photonics.com/Articles/Atom-Computing-Adds-355-Million-in-Financing/a72833",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Atom Computing raises $355m at $5.9bn valuation as USIT bets on neutral-atom quantum computers",
+          "publisher": "Tech Funding News",
+          "url": "https://techfundingnews.com/atom-computing-raises-355m-at-5-9b-valuation-as-usit-bets-on-neutral-atom-quantum-computers/",
+          "publishedAt": "2026-12-09T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/04-f7db7fd4.jpg",
+        "credit": "Kilde: Atom Computing",
+        "alt": "Atom Computings kontor- og laboratoriebygning i Boulder, Colorado, set fra luften",
+        "sourceUrl": "https://atom-computing.com/about-us/",
+        "origin": "source",
+        "fingerprint": "f486dcfa03e2c182e28edc3b0acee48b869cdc3d4ac3e082079c9c3d4993ec200e9ebf7cc9abcf683e1a25bcc82901ce",
+        "lookedAt": "f486dcfa03e2c182e28edc3b0acee48b869cdc3d4ac3e082079c9c3d4993ec200e9ebf7cc9abcf683e1a25bcc82901ce",
+        "originalUrl": "https://atom-computing.com/wp-content/uploads/2024/06/AtomBoulderDroneView.jpg",
+        "focus": {
+          "x": 0.9,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-ucph-shadow-fleet",
+      "eventKey": "ucph-shadow-fleet-sanctions-study-2026-12",
+      "materialFacts": [
+        "University of Copenhagen study tracked 3,312 crude oil tankers and 94 million AIS readings, 2021-2025",
+        "233 tankers were on EU, US or UK sanctions lists in that period",
+        "Sanctioned tankers made 53% fewer port calls and sailed about 84% less distance than before listing",
+        "Published in the Journal of Peace Research; lead author Yevgeniy Golovchenko"
+      ],
+      "section": "Forskning",
+      "headline": "Sanctions against Russia's shadow fleet are working",
+      "primarySourceUrl": "https://phys.org/news/2026-12-sanctions-russia-shadow-fleet.html",
+      "subheadline": "Studie: sanktionerede tankskibe sejler 84 procent mindre end før",
+      "body": [
+        "Et studie fra Københavns Universitet har sporet 3.312 råolietankere via 94 millioner AIS-positioner fra 2021 til 2025, heraf 233 på sanktionslister. Sanktionerede skibe har 53 procent færre havneanløb og sejler cirka 84 procent kortere. En liste fjerner tvivlen om et skibs rolle, siger forskerne."
+      ],
+      "whyItMatters": "Det besvarer konkret en ofte stillet tvivl: virker målrettede sanktioner mod skyggeflåden?",
+      "analysis": "Effekten er stor, men ufuldstændig — skibene sejler stadig, bare mindre, og færre overførsler er ikke bevist.",
+      "topics": [
+        "danmark",
+        "udenrigspolitik",
+        "sanktioner"
+      ],
+      "entities": [
+        "Yevgeniy Golovchenko",
+        "Københavns Universitet",
+        "Journal of Peace Research"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 40,
+        "novelty": 70,
+        "sourceQuality": 75,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "The study tracked 3,312 crude oil tankers via 94 million AIS position readings from 2021 to 2025, with 233 sanctioned vessels.",
+          "sourceUrls": [
+            "https://phys.org/news/2026-12-sanctions-russia-shadow-fleet.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Sanctioned tankers made 53% fewer port calls and sailed about 84% less distance than before being listed.",
+          "sourceUrls": [
+            "https://phys.org/news/2026-12-sanctions-russia-shadow-fleet.html",
+            "https://www.eurekalert.org/news-releases/1154868"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sanctions against Russia's shadow fleet are working",
+          "publisher": "Phys.org",
+          "url": "https://phys.org/news/2026-12-sanctions-russia-shadow-fleet.html",
+          "publishedAt": "2026-12-08T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Sanctions against Russia's shadow fleet are working",
+          "publisher": "EurekAlert!",
+          "url": "https://www.eurekalert.org/news-releases/1154868",
+          "publishedAt": "2026-12-08T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/05-990e0992.jpg",
+        "credit": "Kilde: Phys.org",
+        "alt": "Sanctions against Russia's shadow fleet are working",
+        "sourceUrl": "https://phys.org/news/2026-12-sanctions-russia-shadow-fleet.html",
+        "origin": "article",
+        "fingerprint": "d7d3fdfd9ed6e6ded3dbfffdbea6b606c3fdf7fe3fa3a30711fdf6ff5f23e333bcfcfbfddd23a1abdefbfbef946b29d1",
+        "lookedAt": "d7d3fdfd9ed6e6ded3dbfffdbea6b606c3fdf7fe3fa3a30711fdf6ff5f23e333bcfcfbfddd23a1abdefbfbef946b29d1",
+        "originalUrl": "https://scx2.b-cdn.net/gfx/news/hires/2026/oil-ships.jpg",
+        "focus": {
+          "x": 0.102,
+          "y": 0.625
+        }
+      }
+    },
+    {
+      "id": "story-novo-nordisk-chair",
+      "eventKey": "novo-nordisk-foundation-chair-change-2026-12",
+      "materialFacts": [
+        "Lars Rebien Sorensen gave up chairing the Novo Nordisk Foundation on 2026-12-11, keeping the company chairmanship",
+        "Minority shareholders had protested the dual role",
+        "Mads Krogsgaard Thomsen, Novo's former research chief, becomes foundation chair; Flemming Konradsen becomes foundation CEO",
+        "The Foundation controls 77% of voting rights and about 28% of share capital"
+      ],
+      "section": "Erhverv",
+      "headline": "Novo Nordisk stock: Foundation names Mads Krogsgaard Thomsen chair",
+      "primarySourceUrl": "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-foundation-names-mads-krogsgaard-thomsen-chair/70666171",
+      "subheadline": "Rebien Sorensen opgiver formandsposten i Novo Fonden efter kritik",
+      "body": [
+        "Lars Rebien Sorensen har opgivet formandsposten i Novo Nordisk Fonden, efter at minoritetsaktionærer protesterede mod, at han samtidig var selskabets bestyrelsesformand. Han beholder selskabsposten. Mads Krogsgaard Thomsen, tidligere forskningschef i Novo, bliver fondsformand; Flemming Konradsen bliver fondens direktør."
+      ],
+      "whyItMatters": "Fonden kontrollerer 77 procent af stemmerne, så posten afgør reel magt over selskabet.",
+      "analysis": "Adskillelsen er et forsigtigt svar på kritik af magtkoncentration, ikke et brud med kontrollen.",
+      "topics": [
+        "danmark",
+        "erhverv"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "Novo Nordisk Fonden",
+        "Lars Rebien Sorensen",
+        "Mads Krogsgaard Thomsen",
+        "Flemming Konradsen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 48,
+        "novelty": 55,
+        "sourceQuality": 68,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Lars Rebien Sorensen gave up chairing the Novo Nordisk Foundation on 2026-12-11 after shareholder criticism of the dual role; he keeps the company chairmanship.",
+          "sourceUrls": [
+            "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-foundation-names-mads-krogsgaard-thomsen-chair/70666171"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Mads Krogsgaard Thomsen becomes Foundation chair; Flemming Konradsen becomes Foundation CEO.",
+          "sourceUrls": [
+            "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-foundation-names-mads-krogsgaard-thomsen-chair/70666171"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Novo Nordisk stock: Foundation names Mads Krogsgaard Thomsen chair",
+          "publisher": "ad-hoc-news.de",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/novo-nordisk-stock-foundation-names-mads-krogsgaard-thomsen-chair/70666171",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Novo Nordisk chair gives up dual role after investor criticism",
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/novo-nordisk-chair-gives-up-dual-role-after-investor-criticism",
+          "publishedAt": "2026-12-11T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/06-1fa44eff.jpg",
+        "credit": "Kilde: Novo Nordisk Fonden",
+        "alt": "Mads Krogsgaard Thomsen (til venstre), ny formand, og Flemming Konradsen, ny adm. direktør for Novo Nordisk Fonden",
+        "sourceUrl": "https://novonordiskfonden.dk/en/news/the-novo-nordisk-foundation-appoints-a-new-chair-and-a-new-ceo",
+        "origin": "source",
+        "fingerprint": "1b3333064c4e6c2c333323264e4c4d0d33356326cecd4d6d71646327969edecc61e0e32796969686e1e0e123279716b6",
+        "lookedAt": "1b3333064c4e6c2c333323264e4c4d0d33356326cecd4d6d71646327969edecc61e0e32796969686e1e0e123279716b6",
+        "originalUrl": "https://novonordiskfonden.dk/storage/media/Untitled-Design-6.png",
+        "focus": {
+          "x": 0.134,
+          "y": 0.239
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://mdb.ad-hoc-news.de/bild/bild-2671187_1200_675.webp",
+          "fingerprint": "a262e67d46c6cc5861e26ae44686cecec1e37ae6c78782cec1c359e6c607838be1d1dde2c643238be1daede3c78b4321",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "story-taiwan-danger-year",
+      "eventKey": "taiwan-china-danger-year-2028-2026-12",
+      "materialFacts": [
+        "Taiwan's Deputy Foreign Minister Chen Ming-chi warned China could act militarily around the 2028 election",
+        "Taiwanese officials now talk about 2028 rather than 2027 as the point of greatest danger",
+        "Chen cites Xi's purge of top military leadership as a partial delay factor",
+        "Taiwan's defence ministry logged dozens of Chinese aircraft sorties and ship movements in early December"
+      ],
+      "section": "Udenrigspolitik",
+      "headline": "China could 'launch something major' after Taiwan's 2028 elections, Taiwanese official warns",
+      "primarySourceUrl": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
+      "subheadline": "Taiwansk minister: Kina kan handle militært efter valget i 2028",
+      "body": [
+        "Taiwans vicenudenrigsminister Chen Ming-chi sagde på Halifax-forummet, Kina kan lancere noget stort, hvis valget i 2028 ikke falder Beijing i smag. Taipei taler nu om 2028 snarere end 2027, blandt andet fordi Xi har udrenset militærledelsen. Taiwan så dusinvis af kinesiske fly og skibe i december."
+      ],
+      "whyItMatters": "Det flytter tidspunktet for den største ventede risiko for en kinesisk aktion.",
+      "analysis": "Chen siger selv, truslen kan udskydes yderligere — det er en forsigtighedsregel, ikke en forudsigelse.",
+      "topics": [
+        "udenrigspolitik",
+        "kina",
+        "sikkerhed"
+      ],
+      "entities": [
+        "Chen Ming-chi",
+        "Taiwan",
+        "Kina",
+        "Xi Jinping"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 25,
+        "novelty": 45,
+        "sourceQuality": 65,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Chen Ming-chi said at the Halifax International Security Forum China might act militarily if displeased with the 2028 election result.",
+          "sourceUrls": [
+            "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Taiwan's defence ministry detected 7 PLAN vessels and 2 official ships around the island in the 24 hours to 2026-12-12.",
+          "sourceUrls": [
+            "https://clashreport.com/world/articles/taiwan-tracks-nine-chinese-ships-as-military-pressure-persists-elx5eniso0q"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "China could 'launch something major' after Taiwan's 2028 elections, Taiwanese official warns",
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
+          "publishedAt": "2026-12-02T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists",
+          "publisher": "Clash Report",
+          "url": "https://clashreport.com/world/articles/taiwan-tracks-nine-chinese-ships-as-military-pressure-persists-elx5eniso0q",
+          "publishedAt": "2026-12-12T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/07-b9608a49.jpg",
+        "credit": "Kilde: Clash Report",
+        "alt": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists · Clash Report",
+        "sourceUrl": "https://clashreport.com/world/articles/taiwan-tracks-nine-chinese-ships-as-military-pressure-persists-elx5eniso0q",
+        "origin": "source",
+        "fingerprint": "11133020d0220c8013103060902b2e901b3070a090616f141a70604030516b1e3070604120b1486f70e0e000403098cb",
+        "lookedAt": "11133020d0220c8013103060902b2e901b3070a090616f141a70604030516b1e3070604120b1486f70e0e000403098cb",
+        "originalUrl": "https://imagedelivery.net/qIvImu8MgTZD-kGvW-i83w/production.gdh/0ae01d4b-f0e9-4cff-81a3-0020e47892cb/w=1200,h=630,fit=cover,gravity=auto,quality=85",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "story-gladstone-cart-alzheimer",
+      "eventKey": "gladstone-engineered-tcells-brain-2026-12",
+      "materialFacts": [
+        "Gladstone Institutes/UCSF engineered CAR T cells persisting in mouse brains at least 90 days after one IV injection",
+        "The cells cross the intact blood-brain barrier without damage",
+        "Targeted at amyloid plaques and secreting chGas6, they reduced plaques and improved memory in mice",
+        "Published as Xie et al., Cell (2026), DOI 10.1016/j.cell.2026.11.019"
+      ],
+      "section": "Videnskab",
+      "headline": "Engineered immune cells open new possibilities for treating Alzheimer's and other diseases",
+      "primarySourceUrl": "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html",
+      "subheadline": "Immunceller lever i musehjerner i 90 dage og reducerer plak",
+      "body": [
+        "Forskere fra Gladstone Institutes og UCSF har konstrueret CAR-T-celler, der overlever i musers hjerner i mindst 90 dage og krydser blod-hjerne-barrieren uden skade. Rettet mod amyloid-plak og programmeret til at udskille proteinet chGas6 reducerede cellerne plakken og bedrede hukommelsen hos mus."
+      ],
+      "whyItMatters": "Det løser et praktisk problem: at få cellebaseret terapi forbi blod-hjerne-barrieren.",
+      "analysis": "Platformen er modulær og kan ramme andre hjernesygdomme, men resultatet er stadig kun i mus.",
+      "topics": [
+        "videnskab",
+        "sundhed"
+      ],
+      "entities": [
+        "Gladstone Institutes",
+        "UC San Francisco",
+        "William H. Xie"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 30,
+        "novelty": 72,
+        "sourceQuality": 60,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Engineered CAR T cells persisted in mouse brains at least 90 days after a single IV injection, crossing the intact blood-brain barrier.",
+          "sourceUrls": [
+            "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Cells targeted at amyloid plaques and secreting chGas6 reduced plaque and improved memory in Alzheimer's mouse models, published as Xie et al., Cell (2026).",
+          "sourceUrls": [
+            "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Engineered immune cells open new possibilities for treating Alzheimer's and other diseases",
+          "publisher": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html",
+          "publishedAt": "2026-12-07T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/08-8f9b23a5.jpg",
+        "credit": "Kilde: Medical Xpress",
+        "alt": "Engineered immune cells open new possibilities for treating Alzheimer's and other diseases",
+        "sourceUrl": "https://medicalxpress.com/news/2026-12-immune-cells-possibilities-alzheimer-diseases.html",
+        "origin": "article",
+        "fingerprint": "353f8ddddfbe970f3f3f0d9fdfbebe9f3b1f0c9fdfdf2bbb5b1e0e9f9fdf2b2b1f1e0e1fbfbf5f6b3f0f2f1f3f3f9fdd",
+        "lookedAt": "353f8ddddfbe970f3f3f0d9fdfbebe9f3b1f0c9fdfdf2bbb5b1e0e9f9fdf2b2b1f1e0e1fbfbf5f6b3f0f2f1f3f3f9fdd",
+        "originalUrl": "https://scx2.b-cdn.net/gfx/news/hires/2026/engineered-immune-cell-3.jpg",
+        "focus": {
+          "x": 0.116,
+          "y": 1
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Trump says Putin agreed to holiday ceasefires in Ukraine",
+      "headline": "Trump says Putin agreed to holiday ceasefires in Ukraine",
+      "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095",
+      "publisher": "NBC News",
+      "section": "Udenrigspolitik",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "summary": "Nyt siden i går: en forhandlet udveksling af 3.404 fanger og tre konkrete våbenhvile-vinduer (24.-26. dec, 31. dec-2. jan, 6.-8. jan).",
+      "topics": [
+        "udenrigspolitik",
+        "usa"
+      ]
+    },
+    {
+      "text": "French PM Survives Two No-Confidence Votes",
+      "headline": "French PM Survives Two No-Confidence Votes",
+      "url": "https://www.riotimesonline.com/france-lecornu-survives-two-censure-motions-social-security-2027/",
+      "publisher": "Rio Times Online",
+      "section": "Europa",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "summary": "Mistillidsforslagene fik 172 og 125 stemmer, langt fra de 288 nødvendige; Nationalt Samlings 120 mandater stemte ikke for at vælte regeringen.",
+      "topics": [
+        "eu",
+        "frankrig"
+      ]
+    },
+    {
+      "text": "Perplexity adds GPT-6.3 Astra to Perplexity and Computer",
+      "headline": "Perplexity adds GPT-6.3 Astra to Perplexity and Computer",
+      "url": "https://news.sulat.com/2026/12/13/perplexity-gpt-6-3-astra/",
+      "publisher": "Sulat AI & Tech News",
+      "section": "AI",
+      "publishedAt": "2026-12-13T00:00:00Z",
+      "summary": "Modellen scorer 84,6% på Perplexitys eget WANDR-benchmark til 3,13 dollar pr. opgave, for Max- og Enterprise Max-abonnenter.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "text": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
+      "headline": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
+      "url": "https://www.spokesman.com/stories/2026/dec/12/experts-sound-the-alarm-about-ai-enabled-toys-ahea/",
+      "publisher": "The Spokesman-Review",
+      "section": "Forbrugere",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "summary": "Alle fem AI-legetøj testet af Youth AI Safety Institute dumpede; store forhandlere er begyndt at fjerne dem fra hylderne.",
+      "topics": [
+        "ai",
+        "forbrugere"
+      ]
+    },
+    {
+      "text": "Maersk stock rating downgraded by BofA on ocean rate outlook",
+      "headline": "Maersk stock rating downgraded by BofA on ocean rate outlook",
+      "url": "https://www.investing.com/news/analyst-ratings/maersk-stock-rating-downgraded-by-bofa-on-ocean-rate-outlook-93CH-5078701",
+      "publisher": "Investing.com",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "summary": "Bank of America nedjusterede Mærsk til Underperform med kursmål 17.400 kr., med henvisning til overkapacitet og faldende fragtrater.",
+      "topics": [
+        "danmark",
+        "erhverv",
+        "investeringer"
+      ]
+    },
+    {
+      "text": "FDA Approves Oral Semaglutide 25 mg (Ozempic pill) for Type 2 Diabetes",
+      "headline": "FDA Approves Oral Semaglutide 25 mg (Ozempic pill) for Type 2 Diabetes",
+      "url": "https://www.hcplive.com/view/fda-approves-oral-semaglutide-25-mg-ozempic-pill-for-type-2-diabetes",
+      "publisher": "HCPLive",
+      "section": "Sundhed",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "summary": "FDA godkendte en 25 mg Ozempic-tablet; i PIONEER PLUS-studiet sænkede den HbA1c 1,8 procentpoint efter 52 uger. Lancering i USA ventes januar 2027.",
+      "topics": [
+        "danmark",
+        "sundhed",
+        "erhverv"
+      ]
+    },
+    {
+      "text": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists",
+      "headline": "Taiwan Tracks Nine Chinese Ships as Military Pressure Persists",
+      "url": "https://clashreport.com/world/articles/taiwan-tracks-nine-chinese-ships-as-military-pressure-persists-elx5eniso0q",
+      "publisher": "Clash Report",
+      "section": "Udenrigspolitik",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "summary": "Taiwans forsvarsministerium registrerede 7 kinesiske flådefartøjer og 2 officielle skibe på 24 timer, del af 66 flyvninger og 96 skibsobservationer i december.",
+      "topics": [
+        "kina",
+        "udenrigspolitik"
+      ]
+    },
+    {
+      "text": "TRACE Act Would Require ID Checks to Download Some Open-Weight AI Models",
+      "headline": "TRACE Act Would Require ID Checks to Download Some Open-Weight AI Models",
+      "url": "https://particle.news/story/trace-act-would-require-id-checks-to-download-some-openweight-ai-models",
+      "publisher": "Particle News",
+      "section": "AI",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "summary": "Lovforslag fra Gottheimer og Moolenaar vil kræve navn, land og telefonnummer, før Hugging Face eller GitHub udleverer visse åbne modeller knyttet til Kina, Rusland, Iran eller Nordkorea.",
+      "topics": [
+        "ai",
+        "usa",
+        "regulering"
+      ]
+    },
+    {
+      "text": "Minister kræver hurtig cyberoprustning og varsler nye tiltag inden jul",
+      "headline": "Minister kræver hurtig cyberoprustning og varsler nye tiltag inden jul",
+      "url": "https://tidende.dk/ind-og-udland/erhverv-politik/minister-kraever-hurtig-cyberoprustning-og-varsler-nye-tiltag-inden-jul/410926",
+      "publisher": "Bornholms Tidende",
+      "section": "Danmark",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "summary": "Lisbeth Bech-Nielsen kalder cybertruslen mod Danmark 'den alvorligste nogensinde' og kræver kvanteresistent kryptering i kritisk infrastruktur i 2029.",
+      "topics": [
+        "danmark",
+        "sikkerhed",
+        "quantum"
+      ]
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "storbyens-praemie",
+    "title": "Storbyens præmie",
+    "thesis": "Superstjernebyers boligpræmie overlever fjernarbejde, fordi hjemmearbejde sorterer efter tiltrækning, ikke afstand til kontor.",
+    "horizon": "inden for fem år",
+    "body": [
+      "Pendlertid forsvinder som argument for central bopæl, men tiltrækning af mennesker gør det ikke. Storbyen holder sin præmie."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis boligpræmien i superstjernebyer falder relativt til omegnskommuner over de næste fem år, mens andelen af fjernarbejde fortsat stiger.",
+    "topics": [
+      "økonomi",
+      "byer",
+      "boligmarked"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-bengio-abc-interview",
+      "tier": "featured",
+      "mode": "watch",
+      "kind": "tv-interview",
+      "status": "available",
+      "title": "'Godfather of AI' Yoshua Bengio calls for rapid regulation",
+      "creator": "Sarah Ferguson, Yoshua Bengio",
+      "provider": "ABC News (7.30)",
+      "url": "https://www.abc.net.au/news/2026-12-10/-godfather-of-ai-yoshua-bengio-calls-for-rapid-regulation/107486606",
+      "availability": "Frit tilgængeligt på abc.net.au",
+      "commitment": "ca. 15 min",
+      "description": "Et interview, hvor Yoshua Bengio argumenterer for, at regeringer — ikke laboratorierne selv — må stoppe udviklingen af ukontrollerbare systemer, og at AI-forstærkede cyberangreb kun er toppen af isbjerget sammenlignet med biologiske våben.",
+      "topics": [
+        "ai",
+        "sikkerhed",
+        "regulering"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-13/r01-eb0ca422.jpg",
+        "credit": "ABC News",
+        "alt": "Sarah Ferguson interviewer professor Yoshua Bengio",
+        "sourceUrl": "https://www.abc.net.au/news/2026-12-10/-godfather-of-ai-yoshua-bengio-calls-for-rapid-regulation/107486606",
+        "originalUrl": "https://live-production.wcms.abc-cdn.net.au/2c02af135d12e2c458d00331a4cf1d68?impolicy=wcms_crop_resize&cropH=2160&cropW=3840&xPos=0&yPos=0&width=862&height=485",
+        "focus": {
+          "x": 0.5,
+          "y": 0.929
+        }
+      }
+    },
+    {
+      "id": "rec-sep-social-choice",
+      "tier": "short",
+      "mode": "read",
+      "kind": "encyclopedia-entry",
+      "status": "available",
+      "title": "Social Choice Theory",
+      "creator": "Christian List",
+      "provider": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/social-choice/",
+      "commitment": "ca. 40 min",
+      "note": "Encyklopædiopslag om hvorfor ingen afstemningsmetode kan opfylde alle rimelige krav til retfærdighed på samme tid.",
+      "topics": [
+        "filosofi",
+        "oekonomi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-huang-testimony",
+      "tier": "short",
+      "mode": "read",
+      "kind": "congressional-transcript",
+      "status": "available",
+      "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+      "provider": "U.S. House Committee on Foreign Affairs",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+      "commitment": "253 sider",
+      "note": "253-siders kongreshøring om Nvidias eksportkontrol og Kina-eksponering; Huang sagde 'jeg husker ikke' 138 gange.",
+      "topics": [
+        "ai",
+        "usa",
+        "kina"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-epoch-anthropic-hiring",
+      "tier": "short",
+      "mode": "read",
+      "kind": "data-insight",
+      "status": "new",
+      "title": "Anthropic's life sciences job postings have grown 6× since March",
+      "provider": "Epoch AI",
+      "url": "https://epoch.ai/data-insights",
+      "note": "Anthropics ledige stillinger inden for biosikkerhed, sundhed og life science er tredoblet siden marts og har nu overhalet OpenAI.",
+      "topics": [
+        "ai",
+        "investeringer"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-rawls-harvard-lectures",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "lecture-series",
+      "status": "classic",
+      "title": "Modern Political Philosophy - John Rawls Ph.D. (1984)",
+      "creator": "John Rawls",
+      "provider": "Harvard University / YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLez3PPtnpncQ2PuqJhp1GlP1C-gM5Sk_Y",
+      "availability": "Frit tilgængeligt, 23 forelæsninger",
+      "commitment": "flere sessioner",
+      "topics": [
+        "filosofi"
+      ],
+      "isFeatured": false,
+      "note": "Findes hos Harvard University / YouTube."
+    },
+    {
+      "id": "rec-grok-build",
+      "tier": "short",
+      "mode": "try",
+      "kind": "coding-tool",
+      "status": "new",
+      "title": "Grok Build",
+      "provider": "xAI / SpaceX",
+      "url": "https://grok.com/product/build",
+      "note": "xAI har omskrevet kodeassistenten Cursor til Grok Build, nu 3-10 gange hurtigere og med adgang til GPT-6-modeller.",
+      "topics": [
+        "ai",
+        "tools"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-google-antigravity",
+      "tier": "short",
+      "mode": "try",
+      "kind": "coding-tool",
+      "status": "new",
+      "title": "Google Antigravity",
+      "provider": "Google",
+      "url": "https://antigravity.google",
+      "note": "Googles gratis, agentbaserede kodeværktøj med ugentlig kvote — et alternativ at teste mod egne værktøjer.",
+      "topics": [
+        "ai",
+        "tools"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-neurips-best-papers",
+      "tier": "short",
+      "mode": "watch",
+      "kind": "conference-video",
+      "status": "new",
+      "title": "Paper Digest: NeurIPS 2026 Papers & Highlights",
+      "provider": "Paper Digest / YouTube",
+      "url": "https://www.paperdigest.org/2026/10/neurips-2026-papers-highlights/",
+      "note": "To-minutters forklaringer af årets fem bedste NeurIPS-papers og fire runner-ups, inklusive Bengios keynote om AI-sikkerhed.",
+      "topics": [
+        "ai",
+        "forskning"
+      ],
+      "isFeatured": false
+    }
+  ]
+}

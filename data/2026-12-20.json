@@ -1,0 +1,1321 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "run-2026-12-20-p832",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:40:00Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief – 20. december 2026",
+  "dek": "Jule-våbenhvile i Ukraine, Rusland anklages for droneangreb i Rumænien, en kongelig indblanding i Overhuset, og et EIFO-lån med en intern strid.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "s-ua-ceasefire-2026-12-20",
+      "eventKey": "russia-ukraine-holiday-ceasefire-2026-12",
+      "materialFacts": [
+        "Ruslands forsvarsministerium meddelte tre 48-timers våbenhviler: 24.-26. dec, nytår, 6.-8. jan",
+        "Fangeudveksling aftalt, af Zelenskyj kaldt krigens hidtil største",
+        "Rusland kræver fortsat Donetsk og Luhansk overdraget"
+      ],
+      "section": "Verden",
+      "headline": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
+      "primarySourceUrl": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
+      "subheadline": "Rusland erklærer tre 48-timers våbenhviler om jul og nytår, og en stor fangeudveksling er aftalt.",
+      "body": [
+        "Rusland meddelte tre våbenhviler: 24.-26. december, nytår og 6.-8. januar med stop for artilleri-, missil- og droneild. En fangeudveksling er aftalt - ifølge Zelenskyj krigens hidtil største."
+      ],
+      "whyItMatters": "Det er den første datosatte pause siden sommerens brudte våbenhviler.",
+      "analysis": "Ruslands forbehold om at svare igen ved brud viser at krigens logik stadig gælder, ikke fredens.",
+      "counterpoint": "Rusland fastholder kravet om Donetsk og Luhansk, og i 2023 afviste Kyiv en lignende julevåbenhvile uden tilbagetrækning.",
+      "topics": [
+        "ukraine",
+        "rusland",
+        "usa"
+      ],
+      "entities": [
+        "Rusland",
+        "Ukraine",
+        "Vladimir Putin",
+        "Volodymyr Zelenskyj",
+        "Donald Trump"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 85,
+        "decisionValue": 55,
+        "novelty": 55,
+        "sourceQuality": 85,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Ruslands forsvarsministerium meddelte tre 48-timers våbenhviler om jul og nytår.",
+          "sourceUrls": [
+            "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Rusland kræver fortsat Donetsk og Luhansk overdraget som betingelse for en varig fred.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Russia declares ceasefire in Ukraine war over Christmas and New Year holidays",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
+          "publishedAt": "2026-12-14T19:22:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+          "publishedAt": "2026-12-12T12:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/01-31eb8076.jpg",
+        "credit": "Foto: Evgeniy Maloletka/AP",
+        "alt": "Politi undersøger stedet efter en bileksplosion i det centrale Kyiv, Ukraine (arkivfoto)",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+        "origin": "article",
+        "fingerprint": "c078584a6e2c2c2cd1f9d8d2ce2c644cd9b599d3ce2c6444f4b49883cf6c76c6369e188acd4c66c6771d50094f4ee263",
+        "lookedAt": "c078584a6e2c2c2cd1f9d8d2ce2c644cd9b599d3ce2c6444f4b49883cf6c76c6369e188acd4c66c6771d50094f4ee263",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1d2182a04c9-1797071234.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.331,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "s-eifo-bond-2026-12-20",
+      "eventKey": "eifo-pension-bond-dispute-2026-12",
+      "materialFacts": [
+        "EIFO rejser 2,125 mia. kr. fra pensionskasser, sikret i andele af Dansk Vækstkapital (5,2 mia. kr.)",
+        "EIFO og Erhvervsministeriet uenige om pengene skal bruges bredt eller samles i ny vækstfond"
+      ],
+      "section": "Erhverv",
+      "headline": "Strid om nyt EIFO-lån finansieret af pensionskasser",
+      "primarySourceUrl": "https://ugebrev.dk/finans/strid-om-nyt-eifo-laan-finansieret-af-pensionskasser/",
+      "subheadline": "EIFO rejser 2,125 mia. kr. fra pensionskasser, men er uenig med ejeren om brugen.",
+      "body": [
+        "EIFO forbereder et obligationslån på 2,125 mia. kr. fra pensionskasser, sikret i fondens andele af Dansk Vækstkapital. Ministeriet vil samle pengene i en ny vækstfond; EIFO foretrækker bredere investeringer."
+      ],
+      "whyItMatters": "Det er en reel uenighed om hvordan statens fond allokerer milliarder til vækstselskaber.",
+      "analysis": "Når ejer og fond trækker hver sin vej om samme milliarder, afslører det hvem der styrer vækstkapitalpolitikken.",
+      "counterpoint": "Ministeriet mener en samlet vækstfond bedre fastholder selskaber i Danmark end EIFOs bredere model.",
+      "topics": [
+        "danmark",
+        "industripolitik",
+        "venturekapital"
+      ],
+      "entities": [
+        "EIFO",
+        "Erhvervsministeriet",
+        "Dansk Vækstkapital"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 70,
+        "novelty": 65,
+        "sourceQuality": 65,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "EIFO rejser 2,125 mia. kr. fra pensionskasser gennem et obligationslån sikret i andele af Dansk Vækstkapital.",
+          "sourceUrls": [
+            "https://ugebrev.dk/finans/strid-om-nyt-eifo-laan-finansieret-af-pensionskasser/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Strid om nyt EIFO-lån finansieret af pensionskasser",
+          "publisher": "Ugebrev",
+          "url": "https://ugebrev.dk/finans/strid-om-nyt-eifo-laan-finansieret-af-pensionskasser/",
+          "publishedAt": "2026-12-15T06:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/02-5e620c83.jpg",
+        "credit": "Foto: Mathias Svold/Ritzau Scanpix",
+        "alt": "Martin Lidegaard, minister for erhverv og konkurrencekraft",
+        "sourceUrl": "https://ugebrev.dk/finans/strid-om-nyt-eifo-laan-finansieret-af-pensionskasser/",
+        "origin": "article",
+        "fingerprint": "314f4f87c5cccc246d4f8f86c5cccc244f8f8786c6cc8c4d8f878f8786c4864c8f870b27a6868696070b2b2727a60606",
+        "lookedAt": "314f4f87c5cccc246d4f8f86c5cccc244f8f8786c6cc8c4d8f878f8786c4864c8f870b27a6868696070b2b2727a60606",
+        "originalUrl": "https://ugebrev.dk/wp-content/uploads/2026/09/Martin-Lidegaard-er-minister-for-erhverv-og-konkurrencekraft.jpg",
+        "focus": {
+          "x": 0.438,
+          "y": 0.393
+        }
+      }
+    },
+    {
+      "id": "s-anthropic-ivo-2026-12-20",
+      "eventKey": "anthropic-embedded-evaluators-policy-2026-12",
+      "materialFacts": [
+        "Anthropic offentliggjorde 15. dec syv principper for indlejrede uafhængige evaluatorer",
+        "Anthropic navngiver sig selv som eneste selskab med en indlejret evaluator (METR)"
+      ],
+      "section": "AI",
+      "headline": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "primarySourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "subheadline": "Anthropic foreslår syv principper for at indlejre uafhængige evaluatorer hos AI-selskaber.",
+      "body": [
+        "Anthropic foreslår syv principper for at indlejre uafhængige evaluatorer hos AI-selskaber, med fokus på katastrofale risici og myndighedsret til at gribe ind. Kun Anthropic har allerede en evaluator, fra METR."
+      ],
+      "whyItMatters": "Forslaget kommer fra selskabet selv, mens tilsyn med frontier-AI stadig er frivilligt.",
+      "analysis": "At bede om magt til at standse egen udvikling er sjældent, men selskabet sætter stadig dagsordenen.",
+      "topics": [
+        "ai",
+        "ai-governance"
+      ],
+      "entities": [
+        "Anthropic",
+        "METR"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 60,
+        "novelty": 60,
+        "sourceQuality": 85,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Anthropic offentliggjorde 15. december syv principper for at indlejre uafhængige evaluatorer hos frontier-AI-selskaber.",
+          "sourceUrls": [
+            "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "publishedAt": "2026-12-15T12:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/03-1505375b.jpg",
+        "credit": "Credit: Anthropic",
+        "alt": "Anthropics medstiftere Dario Amodei og Daniela Amodei",
+        "sourceUrl": "https://thenextweb.com/news/ft-people-of-the-year-dario-daniela-amodei-anthropic",
+        "origin": "coverage",
+        "fingerprint": "3bbeb48486a4e4403ba6268686a6e6c43b262626062666c66b6a6227072662866b63e3272627e3e3e9e9e1032323e1c1",
+        "lookedAt": "3bbeb48486a4e4403ba6268686a6e6c43b262626062666c66b6a6227072662866b63e3272627e3e3e9e9e1032323e1c1",
+        "originalUrl": "https://media.thenextweb.com/2026/11/dario-daniela-amodei-anthropic-leadership-portraits.jpg",
+        "focus": {
+          "x": 0.629,
+          "y": 0.868
+        }
+      }
+    },
+    {
+      "id": "s-india-ai-jobs-2026-12-20",
+      "eventKey": "india-ai-driven-it-hiring-slump-2026-12",
+      "materialFacts": [
+        "IT-praktikpladser faldet 10-20 pct i Chennai/Pune/Jaipur, op til 50 pct i Bhopal",
+        "Stanford: 19 pct lavere beskæftigelse i AI-eksponerede fag siden ChatGPT",
+        "Frankrigs centralbank: 28 pct lavere ansættelse af 21-29-årige i AI-udsatte fag"
+      ],
+      "section": "AI",
+      "headline": "AI-driven IT hiring slump leaves young graduates' futures in limbo",
+      "primarySourceUrl": "https://www.dailysabah.com/business/tech/ai-driven-it-hiring-slump-leaves-young-graduates-futures-in-limbo",
+      "subheadline": "Praktikpladser for indiske it-studerende falder op til 50 pct., mens AI overtager opgaver.",
+      "body": [
+        "Praktikoptaget for indiske it-studerende er faldet 10-20 pct. i Chennai, Pune og Jaipur, op til 50 pct. i Bhopal. Stanford måler 19 pct. lavere beskæftigelse i AI-udsatte fag siden ChatGPT, Frankrig 28 pct. blandt unge."
+      ],
+      "whyItMatters": "Det er et af de første konkrete datapunkter på AI's effekt på begynderjob, ikke kun en frygt.",
+      "analysis": "Tre uafhængige kilder - Indien, USA, Frankrig - peger samme vej, hvilket gør mønstret sværere at afvise.",
+      "topics": [
+        "ai",
+        "arbejdsmarked"
+      ],
+      "entities": [
+        "Indien"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 50,
+        "novelty": 60,
+        "sourceQuality": 70,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "IT-praktikpladser er faldet 10-20 pct i Chennai, Pune og Jaipur og op til 50 pct i Bhopal i 2026-optaget.",
+          "sourceUrls": [
+            "https://www.dailysabah.com/business/tech/ai-driven-it-hiring-slump-leaves-young-graduates-futures-in-limbo"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Stanford-forskning finder 19 pct lavere beskæftigelse blandt unge i AI-eksponerede amerikanske erhverv siden ChatGPT.",
+          "sourceUrls": [
+            "https://www.dailysabah.com/business/tech/ai-driven-it-hiring-slump-leaves-young-graduates-futures-in-limbo"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI-driven IT hiring slump leaves young graduates' futures in limbo",
+          "publisher": "Daily Sabah",
+          "url": "https://www.dailysabah.com/business/tech/ai-driven-it-hiring-slump-leaves-young-graduates-futures-in-limbo",
+          "publishedAt": "2026-12-19T06:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/04-f4bcd2be.jpg",
+        "credit": "Foto: Reuters",
+        "alt": "Rekrutterere afholder samtaler under en jobmesse i Bengaluru, Indien, i november",
+        "sourceUrl": "https://www.japantimes.co.jp/business/2026/12/20/tech/young-ai-jobs/",
+        "origin": "coverage",
+        "fingerprint": "fafafdbe2e290d0dfafef43e3e2c2c0cf9ee763a574c244cede6667b575c246ceee6ea79d3de6466efe76bd9a3bb9c65",
+        "lookedAt": "fafafdbe2e290d0dfafef43e3e2c2c0cf9ee763a574c244cede6667b575c246ceee6ea79d3de6466efe76bd9a3bb9c65",
+        "originalUrl": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/20/580059.JPG",
+        "focus": {
+          "x": 0.1,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/19/thumbs/1200x675/475610.jpg",
+          "fingerprint": "928bc96b121634358b89496b5316362409094d69d3b33656090cccadd11333360ccc8c24953133334c0c0c66b4103131",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "s-ms-pqc-2026-12-20",
+      "eventKey": "microsoft-post-quantum-crypto-2027-2026-12",
+      "materialFacts": [
+        "Microsoft rykker PQC-deadline frem fra 2029 til udgangen af 2027",
+        "Ni selskaber (bl.a. Anthropic, OpenAI, Google) tilslutter sig samme alliance"
+      ],
+      "section": "Teknologi",
+      "headline": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+      "primarySourceUrl": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "subheadline": "Microsoft rykker sin deadline for kvantesikker kryptering frem til udgangen af 2027.",
+      "body": [
+        "Microsoft rykker sin deadline for post-kvante-kryptografi fra 2029 til 2027 og går med i Linux Foundations alliance sammen med Amazon, Anthropic, Apple, Google, Meta, OpenAI og Oracle. Azure-CTO Russinovich peger på at AI finder nye angreb på dagens kryptografi."
+      ],
+      "whyItMatters": "Det kobler for første gang AI direkte til et hasteskifte i kryptografisk infrastruktur.",
+      "analysis": "At ni store selskaber samler sig om samme 2027-deadline gør skiftet til en de facto branchestandard.",
+      "topics": [
+        "quantum",
+        "ai",
+        "sikkerhed"
+      ],
+      "entities": [
+        "Microsoft",
+        "Mark Russinovich",
+        "Linux Foundation"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 55,
+        "novelty": 65,
+        "sourceQuality": 80,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Microsoft rykker sin deadline for post-kvante-kryptografi frem fra 2029 til udgangen af 2027.",
+          "sourceUrls": [
+            "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+          "publisher": "CyberScoop",
+          "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+          "publishedAt": "2026-12-18T14:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg",
+          "fingerprint": "00ce4b03c1d84e3222cf4b01e1d8de0b039f4b01e1d8de5f099f4100e1d8bedf9f8d4100e098fe9f3f84912ca390ce3d",
+          "reason": "logo-or-card"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/05-ee722167.jpg",
+        "credit": "Foto: Microsoft Azure",
+        "alt": "Mark Russinovich (til højre), Microsoft Azures Chief Technology Officer, i interview med Adam Bogobowicz",
+        "sourceUrl": "https://azure.microsoft.com/en-us/blog/author/mark-russinovich/",
+        "origin": "source",
+        "fingerprint": "5f392d2fb11a1a7a5a3d2d2b351d1ada1e6c4d6b343d1a98686c4d697234191ae0468d6962ba1c3dd6966dece369a758",
+        "lookedAt": "5f392d2fb11a1a7a5a3d2d2b351d1ada1e6c4d6b343d1a98686c4d697234191ae0468d6962ba1c3dd6966dece369a758",
+        "originalUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/Designing-for-Resilience-6.jpg",
+        "focus": {
+          "x": 0.839,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "s-romania-drones-2026-12-20",
+      "eventKey": "romania-black-sea-drone-strikes-2026-12",
+      "materialFacts": [
+        "Tre fragtskibe ramt af droner nær Sulina-kanalen 18. december, en kaptajn savnet",
+        "Rumænsk præsident: 'absolut ingen tvivl' om russisk ansvar"
+      ],
+      "section": "Verden",
+      "headline": "Romania accuses Russia over Black Sea drone attacks on three merchant ships",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+      "subheadline": "Tre fragtskibe ramt af droner ud for Rumænien, en kaptajn stadig savnet.",
+      "body": [
+        "Tre fragtskibe blev ramt af droner nær Sulina-kanalen ved Rumæniens Sortehavskyst; en kaptajn er fortsat savnet. Præsident Nicusor Dan siger der er 'ingen tvivl' om russisk ansvar, og rumænske F-16-fly skød en drone ned dagen efter."
+      ],
+      "whyItMatters": "Et angreb på handelsskibe i et NATO-lands farvande er en eskalering ud over kampene i Ukraine.",
+      "analysis": "Sulina-kanalen er Ukraines vigtigste eksportrute, så angrebet rammer præcis den omvej krigen har skabt.",
+      "topics": [
+        "rusland",
+        "sikkerhedspolitik"
+      ],
+      "entities": [
+        "Rumænien",
+        "Rusland",
+        "Nicusor Dan",
+        "NATO"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 40,
+        "novelty": 70,
+        "sourceQuality": 80,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Tre fragtskibe blev ramt af droner nær Sulina-kanalen 18. december; en kaptajn er fortsat savnet.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Romania accuses Russia over Black Sea drone attacks on three merchant ships",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+          "publishedAt": "2026-12-18T16:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/06-9dcbbd3c.jpg",
+        "credit": "Kilde: Al Jazeera",
+        "alt": "Romania accuses Russia over Black Sea drone attacks on three merchant ships",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+        "origin": "article",
+        "fingerprint": "1f1f0f86162f8c1d3e1f0d3236271f0d3f1f05233227190d2f1f04233346591d170d46713b434d1c1a0dc2647951c576",
+        "lookedAt": "1f1f0f86162f8c1d3e1f0d3236271f0d3f1f05233227190d2f1f04233346591d170d46713b434d1c1a0dc2647951c576",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.738,
+          "y": 0.5
+        }
+      }
+    },
+    {
+      "id": "s-germany-defence-2026-12-20",
+      "eventKey": "germany-20bn-defence-procurement-2026-12",
+      "materialFacts": [
+        "Bundestag godkendte 16. dec 20,7 mia. euro til 15 forsvarsprojekter",
+        "75 Leopard 2 A8-kampvogne og Taurus NEO-krydsermissil blandt indkøbene"
+      ],
+      "section": "Verden",
+      "headline": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+      "primarySourceUrl": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+      "subheadline": "Bundestag godkender 20,7 mia. euro til 15 forsvarsprojekter og nye krydsermissiler.",
+      "body": [
+        "Bundestag godkendte 20,7 mia. euro til 15 forsvarsprojekter: 75 Leopard 2 A8-kampvogne, Taurus NEO-missiler, satellitter og opgraderede Patriot-systemer. Udvalget afviste dog knap 1,2 mia. euro i indkøb."
+      ],
+      "whyItMatters": "Det er konkrete, navngivne indkøb - ikke strategisk sprog - der viser farten i den tyske oprustning.",
+      "analysis": "At udvalget siger nej til specifikke aftaler viser reel budgetprioritering, ikke en åben pengetank.",
+      "topics": [
+        "forsvar",
+        "tyskland"
+      ],
+      "entities": [
+        "Tyskland",
+        "Bundestag",
+        "KNDS Deutschland"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 45,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Bundestags budgetudvalg godkendte 16. december 20,7 mia. euro til 15 forsvarsprojekter, heriblandt 75 Leopard 2 A8 og Taurus NEO.",
+          "sourceUrls": [
+            "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+          "publishedAt": "2026-12-17T10:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/07-528cc7bc.jpg",
+        "credit": "Foto: Getty Images / Defense News",
+        "alt": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+        "sourceUrl": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+        "origin": "article",
+        "fingerprint": "1f1723c1d97224861f1323c1d97266061f2321499dd862461b23a1cd9cb9f3462161c1849cbca9c3614584941e322ca1",
+        "lookedAt": "1f1723c1d97224861f1323c1d97266061f2321499dd862461b23a1cd9cb9f3462161c1849cbca9c3614584941e322ca1",
+        "originalUrl": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2299606946.jpg",
+        "focus": {
+          "x": 0.1,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "s-kingcharles-lords-2026-12-20",
+      "eventKey": "king-charles-house-of-lords-abolition-2026-12",
+      "materialFacts": [
+        "Burnham foreslår valgt kammer til erstatning for Overhuset inden 2030",
+        "Buckingham Palace stillede offentligt spørgsmål til planen - sjældent skridt"
+      ],
+      "section": "Verden",
+      "headline": "Britain's leader lays out plan to abolish the House of Lords, sparking rare intervention by King Charles",
+      "primarySourceUrl": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+      "subheadline": "Buckingham Palace stiller offentligt spørgsmål til Burnhams plan om at afskaffe Overhuset.",
+      "body": [
+        "Burnham foreslår at erstatte det 700 år gamle Overhus med et valgt kammer inden 2030. Buckingham Palace brød sin tilbageholdenhed og spurgte offentligt hvordan Overhusets erfaring skal 'sikres'. Lorden Harriet Harman kritiserede indblandingen."
+      ],
+      "whyItMatters": "En regerende monark kommenterer normalt aldrig omstridt politik, så spørgsmålet selv er nyheden.",
+      "analysis": "At afskaffe et arveligt kammer rejser spørgsmål om legitimitet, der minder om monarkiets eget.",
+      "topics": [
+        "storbritannien",
+        "demokrati"
+      ],
+      "entities": [
+        "Kong Charles III",
+        "Andy Burnham",
+        "Buckingham Palace",
+        "Harriet Harman"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 35,
+        "novelty": 80,
+        "sourceQuality": 80,
+        "contrast": 65
+      },
+      "claims": [
+        {
+          "text": "Premierminister Andy Burnham foreslår at erstatte Overhuset med et valgt kammer inden 2030; Buckingham Palace stillede offentligt spørgsmål til planen.",
+          "sourceUrls": [
+            "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Britain's leader lays out plan to abolish the House of Lords, sparking rare intervention by King Charles",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+          "publishedAt": "2026-12-17T18:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/08-b8047ffe.jpg",
+        "credit": "Kilde: NBC News",
+        "alt": "Britain's leader lays out plan to abolish the House of Lords, sparking rare intervention by King Charles",
+        "sourceUrl": "https://www.nbcnews.com/world/united-kingdom/britain-abolish-house-lords-andy-burnham-parliament-10-year-vision-rcna615128",
+        "origin": "article",
+        "fingerprint": "943b9b899d399e17373b99099c381a167b3b990d9a38181a793a384c1a3a5a5a69313c4c1a3a484a49784e4d597bdd9d",
+        "lookedAt": "943b9b899d399e17373b99099c381a167b3b990d9a38181a793a384c1a3a5a5a69313c4c1a3a484a49784e4d597bdd9d",
+        "originalUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261217-house-of-lords-mb-1228-441ebc.jpg",
+        "focus": {
+          "x": 0.429,
+          "y": 0.15
+        }
+      }
+    },
+    {
+      "id": "s-diamond-maser-2026-12-20",
+      "eventKey": "oist-diamond-maser-amplifier-2026-12",
+      "materialFacts": [
+        "OIST bygger diamant-maser der forstærker signaler 1.000+ gange",
+        "Når 2,55 kvanta støj mod kvantegrænsen på 0,5 kvanta"
+      ],
+      "section": "Videnskab",
+      "headline": "A near-quantum-limited diamond maser amplifier operating at millikelvin temperatures",
+      "primarySourceUrl": "https://doi.org/10.1038/s41467-026-79021-7",
+      "subheadline": "Japanske forskere bygger en diamant-forstærker nær kvantemekanikkens støjgrænse.",
+      "body": [
+        "OIST-forskere har bygget en diamant-maser, der forstærker svage signaler over 1.000 gange nær det absolutte nulpunkt, med 2,55 kvanta støj mod kvantegrænsen på 0,5. Den virker også i magnetfelter, hvor andre typer fejler."
+      ],
+      "whyItMatters": "En lavstøjs-forstærker er en flaskehals for at læse kvantebits uden at ødelægge dem.",
+      "analysis": "At den virker i magnetfelter, hvor andre typer fejler, gør den særligt relevant for kvantesensorer.",
+      "topics": [
+        "quantum",
+        "videnskab"
+      ],
+      "entities": [
+        "OIST",
+        "Yuimaru Kubo"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 40,
+        "decisionValue": 30,
+        "novelty": 70,
+        "sourceQuality": 75,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "OIST-forskere har bygget en diamant-maser der forstærker svage signaler over 1.000 gange med 2,55 kvanta støj.",
+          "sourceUrls": [
+            "https://doi.org/10.1038/s41467-026-79021-7"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "A near-quantum-limited diamond maser amplifier operating at millikelvin temperatures",
+          "publisher": "Nature Communications",
+          "url": "https://doi.org/10.1038/s41467-026-79021-7",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "72-year-old invention could unlock more powerful quantum computers",
+          "publisher": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+          "publishedAt": "2026-12-15T10:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/09-91a2a520.jpg",
+        "credit": "Foto: Yuimaru Kubo / OIST",
+        "alt": "Fotografi af den åbnede kobber-mikrobølgeresonator med den lille lyserøde diamant monteret i midten",
+        "sourceUrl": "https://www.oist.jp/news-center/news/2026/11/16/ultracold-diamond-microwave-laser-amplifies-quantum-signals-1000-fold",
+        "origin": "source",
+        "fingerprint": "0f2bebcc2b310f0f0f9fab8c2d790d071f2b8c8c5d795d073f0d4c8c5d787d0f6d0ecc0e16d8f80e4d9f8c0e33aefaf8",
+        "lookedAt": "0f2bebcc2b310f0f0f9fab8c2d790d071f2b8c8c5d795d073f0d4c8c5d787d0f6d0ecc0e16d8f80e4d9f8c0e33aefaf8",
+        "originalUrl": "https://www.oist.jp/sites/default/files/styles/embed_lg_1x/public/2026-11/Amplifier_Yuimaru%20Kubo.jpg?itok=9scqsiuM",
+        "focus": {
+          "x": 0.1,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://www.sciencedaily.com/images/1920/quantum-computer-processor-with-superconducting-circuits.webp",
+          "fingerprint": "3bba370f0b23339a3bbb370f0b2b339a2933360f0f2b33b32933230f0d69633175730b8f0d6d697153530f0f4d4cccc9",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "s-france-protests-2026-12-20",
+      "eventKey": "france-cost-of-living-protests-2026-12",
+      "materialFacts": [
+        "662 anholdt, 73.000 demonstrerede 19. dec mod leveomkostninger",
+        "70.000 politifolk udstationeret"
+      ],
+      "section": "Verden",
+      "headline": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "primarySourceUrl": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+      "subheadline": "662 anholdt, da 73.000 demonstrerede mod leveomkostninger midt i julehandlen.",
+      "body": [
+        "73.000 demonstrerede mod leveomkostninger i Frankrig, 5.500 i Paris, mens 70.000 politifolk var udstationeret. Politiet anholdt 662 og brugte tåregas; domstole forbød march i centrale Paris."
+      ],
+      "whyItMatters": "Protesterne rammer bevidst den travleste shoppingperiode og presser regeringen i en anstrengt sæson.",
+      "analysis": "At spredte, fredelige demonstrationer udløser 70.000 politifolk viser hvor lav tærsklen nu er.",
+      "topics": [
+        "frankrig",
+        "social-uro"
+      ],
+      "entities": [
+        "Frankrig",
+        "Laurent Nunez"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 25,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "662 personer blev anholdt og omkring 73.000 demonstrerede mod leveomkostninger 19. december.",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+          "publishedAt": "2026-12-19T23:05:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/10-6d6e5c4b.jpg",
+        "credit": "Kilde: CNBC",
+        "alt": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+        "sourceUrl": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+        "origin": "article",
+        "fingerprint": "2d17e2d2968757140712f2d2b2221312175373dab12212921b53db9a312a5b1ad9e599b1736b5b5bb4a119b5b84bd9d9",
+        "lookedAt": "2d17e2d2968757140712f2d2b2221312175373dab12212921b53db9a312a5b1ad9e599b1736b5b5bb4a119b5b84bd9d9",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108575172-17977214022026-12-19t212046z_1039935233_rc24bpamrfr7_rtrmadp_0_france-protest.jpeg?v=1797721446&w=1920&h=1080",
+        "focus": {
+          "x": 0.37,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "s-venezuela-icc-2026-12-20",
+      "eventKey": "icc-venezuela-arrest-warrants-2026-12",
+      "materialFacts": [
+        "ICC afslørede 17. dec arrestordrer mod to tidligere sikkerhedsofficerer",
+        "Ordrerne dækker tortur, voldtægt og forfølgelse 2017-2020"
+      ],
+      "section": "Verden",
+      "headline": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
+      "subheadline": "ICC afslører arrestordrer mod to tidligere sikkerhedsfolk for tortur under Maduro.",
+      "body": [
+        "ICC afslørede arrestordrer mod to tidligere venezuelanske sikkerhedsofficerer for tortur og forfølgelse af regimekritikere 2017-2020. Ordrerne blev udstedt i 2025, men holdt hemmelige. Begge sidder stadig i magtfulde poster."
+      ],
+      "whyItMatters": "Det er de første offentligt kendte arrestordrer fra ICC's Venezuela-undersøgelse siden 2017.",
+      "analysis": "At begge stadig sidder i magtfulde poster viser hvor lidt en arrestordre fra Haag reelt ændrer.",
+      "topics": [
+        "venezuela",
+        "folkeret"
+      ],
+      "entities": [
+        "Alexander Enrique Granko Arteaga",
+        "Ivan Rafael Hernandez Dala",
+        "ICC",
+        "Nicolas Maduro"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 20,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "ICC afslørede 17. december arrestordrer mod to tidligere venezuelanske sikkerhedsofficerer for forbrydelser mod menneskeheden begået 2017-2020.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
+          "publishedAt": "2026-12-17T15:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/11-87183b2a.jpg",
+        "credit": "Kilde: Al Jazeera",
+        "alt": "Arkivfoto af Den Internationale Straffedomstols (ICC) hovedsæde i Haag",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes",
+        "origin": "article",
+        "fingerprint": "f2c4ecec3e9f7314c2c6ececb79f8a36d2c6eeaeb53d0b369aa6eeae67342df39be66e6f66262da9666e4f4fe6a6666d",
+        "lookedAt": "f2c4ecec3e9f7314c2c6ececb79f8a36d2c6eeaeb53d0b369aa6eeae67342df39be66e6f66262da9666e4f4fe6a6666d",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2406a3-1797523107.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.9,
+          "y": 0.114
+        }
+      }
+    },
+    {
+      "id": "s-gaza-deaths-2026-12-20",
+      "eventKey": "gaza-ceasefire-violations-deaths-2026-12",
+      "materialFacts": [
+        "Israelsk angreb dræbte mor og datter i Al-Maghazi-lejren 19. dec",
+        "Næsten 1.800 dræbt siden oktober-våbenhvilen"
+      ],
+      "section": "Verden",
+      "headline": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+      "subheadline": "Endnu to dræbt i Gaza, mens næsten 1.800 er døde siden våbenhvilen i oktober.",
+      "body": [
+        "Et israelsk angreb dræbte Suha Abu Shawarib, 43, og datteren Alma, 14, i Al-Maghazi-lejren. Næsten 1.800 palæstinensere er dræbt siden oktober-våbenhvilen; kun 290 af 4.200 ventede hjælpelastbiler nåede ind sidste uge."
+      ],
+      "whyItMatters": "Våbenhvilen er reelt ikke en våbenhvile, men krig i lavere, stadig dødelig intensitet.",
+      "analysis": "At dødsfald fortsætter dagligt under en formel 'ceasefire' viser hvor lidt ordet dækker.",
+      "counterpoint": "Eisenkot siger tropperne bliver 'meget lang tid', da krigens mål ifølge ham ikke er nået.",
+      "topics": [
+        "mellemøsten",
+        "humanitaer-krise"
+      ],
+      "entities": [
+        "Gaza",
+        "Israel",
+        "Gadi Eisenkot",
+        "Suha Abu Shawarib",
+        "Alma Ismail"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 15,
+        "novelty": 30,
+        "sourceQuality": 70,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Et israelsk luftangreb dræbte en mor og hendes 14-årige datter i Al-Maghazi-lejren 19. december; næsten 1.800 palæstinensere er dræbt siden oktober-våbenhvilen.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+          "publishedAt": "2026-12-19T09:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/12-a7bf604f.jpg",
+        "credit": "Kilde: Al Jazeera",
+        "alt": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
+        "origin": "article",
+        "fingerprint": "41131b272733230c51111b652333618d53394b652323612132384b644363614032b9cdc5c263418839adc58583cbd181",
+        "lookedAt": "41131b272733230c51111b652333618d53394b652323612132384b644363614032b9cdc5c263418839adc58583cbd181",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b263847-1797666887.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.236,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "headline": "Rattle",
+      "text": "Rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "publisher": "GitHub / Anthropic",
+      "section": "AI",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "Anthropic open-sourcede et Rust-lignende programmeringssprog med formel verifikation ned til maskinkode - en forskningspreview, ikke produktionsklar.",
+      "topics": [
+        "ai",
+        "programmering"
+      ]
+    },
+    {
+      "headline": "Germany launches OrQa Consortium to accelerate quantum communication technology transfer",
+      "text": "Germany launches OrQa Consortium to accelerate quantum communication technology transfer",
+      "url": "https://quantumzeitgeist.com/defence-flows-into-quantum-computing",
+      "publisher": "Quantum Zeitgeist",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "Tyskland lancerer et konsortium på 9,08 mio. euro for at fremme teknologioverførsel inden for kvantekommunikation.",
+      "topics": [
+        "quantum"
+      ],
+      "imageRejected": [
+        {
+          "url": "https://quantumzeitgeist.com/wp-content/uploads/defence-flows-into-quantum-computing-illustration-1200x630.jpg",
+          "fingerprint": "4c939334e7c0b8c384839334e6c260b985193b66e7c1e03901313be64309c26c303939e6c31881c8303878e78b88a1c1",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-241.png",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "headline": "FDA Approves GRAIL's Galleri as the First and Only Approved Multi-Cancer Detection Test",
+      "text": "FDA Approves GRAIL's Galleri as the First and Only Approved Multi-Cancer Detection Test",
+      "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+      "publisher": "GRAIL",
+      "section": "Sundhed",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "summary": "FDA godkendte 15. december Galleri, den første blodprøve til at screene for flere kræftformer, til voksne 50+.",
+      "topics": [
+        "sundhed"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/s03-a8c85656.jpg",
+        "credit": "Kilde: GRAIL",
+        "alt": "FDA Approves GRAIL's Galleri as the First and Only Approved Multi-Cancer Detection Test",
+        "sourceUrl": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+        "origin": "article",
+        "fingerprint": "c006464b0f3fcbc9c6064b4f0d3fcfc9060bcbcd0d7f7bc90bcb8d8d0e0f7fc3db85459e1ec63ff39100ce9f0fca0f7f",
+        "lookedAt": "c006464b0f3fcbc9c6064b4f0d3fcfc9060bcbcd0d7f7bc90bcb8d8d0e0f7fc3db85459e1ec63ff39100ce9f0fca0f7f",
+        "originalUrl": "https://grail.com/wp-content/uploads/2026/12/GRAIL-October-2026_MCDT-13.jpg",
+        "focus": {
+          "x": 0.764,
+          "y": 0.536
+        }
+      }
+    },
+    {
+      "headline": "Dune apologises after costume inspired controversy leads to Chinese premiere cancellation",
+      "text": "Dune apologises after costume inspired controversy leads to Chinese premiere cancellation",
+      "url": "https://www.dr.dk/nyheder",
+      "publisher": "DR",
+      "section": "Kultur",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "summary": "Den kinesiske premiere på den nye Dune-film aflyst efter en kostumekontrovers.",
+      "topics": [
+        "kultur",
+        "kina"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/s04-cff32cc2.jpg",
+        "credit": "Foto: Reuters / Al Jazeera via MSN",
+        "alt": "A woman walks past a poster for the film Dune: Part Three outside a cinema in Beijing, China, on December 19, 2026 [Tingshu Wang/Reuters]",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy",
+        "origin": "coverage",
+        "fingerprint": "4d470f0f137b3f72cd470f0f136b5f63c6470f0f116b7b4bc6470f0711e9eb5f831b530310f0e9af9393938799f0eced",
+        "lookedAt": "4d470f0f137b3f72cd470f0f136b5f63c6470f0f116b7b4bc6470f0711e9eb5f831b530310f0e9af9393938799f0eced",
+        "originalUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWQEQ.img",
+        "focus": {
+          "x": 0.125,
+          "y": 0
+        }
+      }
+    },
+    {
+      "headline": "ECB Raises Deposit Rate to 2.75% in Dec. 2026",
+      "text": "ECB Raises Deposit Rate to 2.75% in Dec. 2026",
+      "url": "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde",
+      "publisher": "Babypips",
+      "section": "Økonomi",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "ECB hævede indlånsrenten til 2,75 pct., den tredje forhøjelse i 2026, med energiinflation som begrundelse.",
+      "topics": [
+        "oekonomi",
+        "eu"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/s05-a4204002.jpg",
+        "credit": "Kilde: Euronews (English) via MSN",
+        "alt": "FILE. ECB President Christine Lagarde speaks at a press event in Frankfurt, 14 Dec. 2026",
+        "sourceUrl": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high?utm_source=microsoft&utm_campaign=feeds_business&utm_medium=referral",
+        "origin": "coverage",
+        "fingerprint": "ca8b8b06070f0f064b8b8d06261f0f0e4f8dad0626160f2f950fad0b4a160f0f936d2583ab1b0f0f0e6504854d110b0f",
+        "lookedAt": "ca8b8b06070f0f064b8b8d06261f0f0e4f8dad0626160f2f950fad0b4a160f0f936d2583ab1b0f0f0e6504854d110b0f",
+        "originalUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jM5qz.img",
+        "focus": {
+          "x": 0.848,
+          "y": 0.075
+        }
+      }
+    },
+    {
+      "headline": "EU, Ukraine Sign Defense Industry Pact to Scale Up Drone and Missile Defenses",
+      "text": "EU, Ukraine Sign Defense Industry Pact to Scale Up Drone and Missile Defenses",
+      "url": "https://thedefensepost.com/2026/12/17/eu-ukraine-defense-industry-pact/",
+      "publisher": "The Defense Post",
+      "section": "Verden",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "summary": "EU og Ukraine har underskrevet en forsvarsindustripagt støttet af 1 mia. euro til drone- og missilforsvar.",
+      "topics": [
+        "forsvar",
+        "eu"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/s06-858d4678.jpg",
+        "credit": "Kilde: The Defense Post",
+        "alt": "EU, Ukraine Sign Defense Industry Pact to Scale Up Drone and Missile Defenses",
+        "sourceUrl": "https://thedefensepost.com/2026/12/17/eu-ukraine-defense-industry-pact/",
+        "origin": "article",
+        "fingerprint": "1bd3d1645c74b0b49bd3f0e4dcf0b0209999f2e2defa2222b19ae2d2de7a6262b8b9c1d39fd9717b39d1a9919b9cd1d9",
+        "lookedAt": "1bd3d1645c74b0b49bd3f0e4dcf0b0209999f2e2defa2222b19ae2d2de7a6262b8b9c1d39fd9717b39d1a9919b9cd1d9",
+        "originalUrl": "https://thedefensepost.com/wp-content/uploads/2026/12/eu-ukraine-defense-pact-tdp.jpg",
+        "focus": {
+          "x": 0.473,
+          "y": 0
+        }
+      }
+    },
+    {
+      "headline": "Most 2026 Claude Models Trained on Under 1e26 FLOPs, Anthropic Co-Founder Says",
+      "text": "Most 2026 Claude Models Trained on Under 1e26 FLOPs, Anthropic Co-Founder Says",
+      "url": "https://i10x.ai/news/anthropic-claude-training-compute-under-1e26-flops-mccandlish",
+      "publisher": "i10x.ai",
+      "section": "AI",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "Anthropic-medstifter Sam McCandlish siger de fleste 2026-Claude-modeller er trænet under 1e26 FLOPs.",
+      "topics": [
+        "ai"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/s07-600765f5.jpg",
+        "credit": "Kilde: Anthropic/YouTube via New York Post",
+        "alt": "Anthropics syv medstiftere, heriblandt Sam McCandlish, siddende rundt om et bord i en video udgivet december 2024",
+        "sourceUrl": "https://nypost.com",
+        "origin": "coverage",
+        "fingerprint": "4cccaefc8c329a98cece6ade8c33b298ce8f53de8e72319acf4dd75e0e53732dcda5b7d65e8bf3400614b7969f1da9ba",
+        "lookedAt": "4cccaefc8c329a98cece6ade8c33b298ce8f53de8e72319acf4dd75e0e53732dcda5b7d65e8bf3400614b7969f1da9ba",
+        "originalUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/11/pictured-left-right-antropic-co-148254317_9ffe13.jpg",
+        "focus": {
+          "x": 0.1,
+          "y": 0
+        }
+      }
+    },
+    {
+      "headline": "Russian jailed in US for role in ICS hacking spree",
+      "text": "Russian jailed in US for role in ICS hacking spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "publisher": "SecurityWeek",
+      "section": "Cybersikkerhed",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "summary": "En russisk statsborger er idømt over 8 års fængsel i USA for hacking af olie- og gasanlæg for en statsstøttet gruppe.",
+      "topics": [
+        "cybersikkerhed"
+      ]
+    },
+    {
+      "headline": "Introducing GPT-Live-1.2 with full-duplex video",
+      "text": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publisher": "OpenAI",
+      "section": "AI",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "summary": "OpenAI lancerede 18. december GPT-Live-1.2 med full-duplex video.",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "headline": "Advancing the Model Hardware Standard with Arm",
+      "text": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publisher": "Anthropic",
+      "section": "AI",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "summary": "Anthropic og Arm udvider Model Hardware Standard til flere fysiske enheder, AI-agenter kan betjene.",
+      "topics": [
+        "ai"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/s10-99942f4b.jpg",
+        "credit": "Kilde: Wikimedia Commons",
+        "alt": "Arkivfoto af Arms hovedkvarter i Cambridge, Storbritannien",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Arm_Holdings",
+        "origin": "library",
+        "fingerprint": "11a63f0f8ecccc2f232a3f168eccccaa232f3f560fd4d4aa637f7f560f9696864f6d77961f9796867f6db797960fb2aa",
+        "lookedAt": "11a63f0f8ecccc2f232a3f168eccccaa232f3f560fd4d4aa637f7f560f9696864f6d77961f9796867f6db797960fb2aa",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/ARM-Cambridge.jpg/1920px-ARM-Cambridge.jpg",
+        "focus": {
+          "x": 0.518,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+          "fingerprint": "e8f8e8c83327331bc8f8e8c83327235988f8c8c833674359acf8cccc55654d51fcfccccc942448d0dcac8c8c9c2464d8",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://newsroom.arm.com/wp-content/uploads/2026/12/MHS_1600X900_Newsroom-2-1.png",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "headline": "Romanian F-16s Down Drone After Russian Strikes on Three Ships",
+      "text": "Romanian F-16s Down Drone After Russian Strikes on Three Ships",
+      "url": "https://www.hngn.com/articles/274171/20261219/romania-blames-russian-drones-strikes-three-ships.htm",
+      "publisher": "HNGN",
+      "section": "Verden",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "summary": "Rumænske F-16-fly skød en drone ned over Sortehavet dagen efter angrebene på tre fragtskibe.",
+      "topics": [
+        "sikkerhedspolitik"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/s11-ebec0395.jpg",
+        "credit": "Foto: Capt. Andrew Layton/US Air Force via The Defense Post",
+        "alt": "Rumænsk F-16 kampfly fra det rumænske luftvåben lander på Borcea Air Base, Rumænien, under en øvelse i oktober 2021 (filfoto)",
+        "sourceUrl": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/",
+        "origin": "coverage",
+        "fingerprint": "0062109fd7fc34490061109f97fc34400440101fb3fc36b48100301f23b476b58000301d2334f6328008311c633c767b",
+        "lookedAt": "0062109fd7fc34490061109f97fc34400440101fb3fc36b48100301f23b476b58000301d2334f6328008311c633c767b",
+        "originalUrl": "https://thedefensepost.com/wp-content/uploads/2026/12/romania-f-16-balloon-tdp-1280x720.jpg",
+        "focus": {
+          "x": 0.379,
+          "y": 0.832
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://d.hngn.com/en/full/309032/file-fishermen-row-past-ship-danubes-sulina-channel.jpg",
+          "fingerprint": "344c4c5edade858d36cecededa9e858d66cedc9e9abe97958f9d9f9ebebebf84b7b69e9e3f363f2616361e5b3d3fbb7f",
+          "reason": "off-topic"
+        },
+        {
+          "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261220-romania-nd-e3a089.jpg",
+          "fingerprint": "f0640c2726ee8b8ef0464e2b26caca4ff2c64e2b27cfcb4ac2865a4b67c5cb4b8797db4b67c7cd490f1bd9d3f7e3864c",
+          "reason": "wrong-person"
+        }
+      ]
+    }
+  ],
+  "keyNumber": {
+    "label": "Smuglede AI-chips til Kina, andel af global beregningskraft",
+    "indicator": "china-ai-chip-smuggling-share",
+    "value": "under 2",
+    "unit": "%",
+    "asOf": "2026 (2. og 3. kvartal)",
+    "previous": {
+      "value": "9",
+      "asOf": "primo 2025",
+      "change": "fald på over 7 procentpoint"
+    },
+    "caption": "Epoch AI vurderer smuglet AI-chip-andel af verdens beregningskraft ud fra toldregistre og chipsalgsdata; faldet tilskrives amerikansk håndhævelse og Kinas egne importbegrænsninger, men bedre skjul kan også forklare færre opdagede sendinger.",
+    "sourceUrl": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
+    "sourceTitle": "China's AI chip smuggling is shrinking after peaking in 2025"
+  },
+  "column": {
+    "authoredBy": "ai",
+    "slug": "vidensprojektets-kviksand",
+    "title": "Vidensprojektets kviksand",
+    "thesis": "Ingen fjerde betingelse har lukket hullet Gettier åbnede i 1963; epistemologien bør opgive viden som berettiget sand tro plus noget.",
+    "horizon": "Hvis en sådan analyse nogensinde opnår bred konsensus",
+    "body": [
+      "Hvert forslag møder nye moteksempler inden få år - et mønster, ikke et svar der nærmer sig."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis en bred konsensus inden for epistemologi samler sig om én analyse af viden, der overlever nye Gettier-stil moteksempler i mindst et årti uden selv at blive revideret.",
+    "topics": [
+      "filosofi",
+      "epistemologi"
+    ],
+    "claims": [
+      {
+        "text": "Edmund Gettier udgav i 1963 en tre-siders artikel, der viste at berettiget sand tro ikke er tilstrækkeligt for viden.",
+        "sourceUrls": [
+          "https://plato.stanford.edu/entries/knowledge-analysis/"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Analysis of Knowledge",
+        "publisher": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/knowledge-analysis/",
+        "publishedAt": "2021-06-02T00:00:00Z",
+        "kind": "analysis"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-econtalk-mastroianni-2026-12-20",
+      "tier": "featured",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "new",
+      "title": "Desire, AI, and the Future of Work (with Adam Mastroianni)",
+      "creator": "Russ Roberts, Adam Mastroianni",
+      "provider": "EconTalk / Econlib",
+      "url": "https://www.econtalk.org/desire-ai-and-the-future-of-work-with-adam-mastroianni",
+      "availability": "Gratis podcast og transskript, econtalk.org",
+      "commitment": "64 minutter",
+      "description": "Psykolog Adam Mastroianni genfortolker 'lump of labor'-fejlslutningen som en 'begrænsede-behov'-fejlslutning: menneskelige behov er umættelige, så nye job opstår i takt med at teknologi dækker eksisterende ønsker - som da kvinders arbejdsstyrke voksede fra 20 til 78 mio. uden at fortrænge mænd.",
+      "topics": [
+        "ai",
+        "arbejdsmarked",
+        "oekonomi"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-20/r01-a5c1d736.jpg",
+        "credit": "Econlib / EconTalk",
+        "alt": "Illustration til episoden, med reference til 'If You Give a Mouse a Cookie'",
+        "sourceUrl": "https://www.econtalk.org/desire-ai-and-the-future-of-work-with-adam-mastroianni",
+        "originalUrl": "https://www.econlib.org/wp-content/uploads/2026/12/If_you_Give_a_Mouse_a_Cookie.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec-nyk-dffas-2026-12-20",
+      "tier": "short",
+      "mode": "watch",
+      "kind": "documentary",
+      "status": "available",
+      "title": "NYK Line_\"Challenge to Realize Fully Autonomous Ship\" (Short version) — DFFAS Consortium Documentary",
+      "creator": "DFFAS Consortium / NYK Line",
+      "provider": "YouTube (NYK)",
+      "url": "https://www.youtube.com/watch?v=oWy0l15OzmA",
+      "topics": [
+        "maritim",
+        "automatisering"
+      ],
+      "isFeatured": false,
+      "note": "Findes hos YouTube (NYK)."
+    },
+    {
+      "id": "rec-nber-accelerators-2026-12-20",
+      "tier": "short",
+      "mode": "read",
+      "kind": "working paper",
+      "status": "new",
+      "title": "What Do Startup Accelerators Accelerate?",
+      "creator": "Youn Baek, Deepak Hegde",
+      "provider": "NBER",
+      "url": "https://www.nber.org/papers/w35063",
+      "note": "Revideret december 2026; måler hvad accelerator-programmer reelt fremskynder hos startups, ikke kun om de hjælper.",
+      "topics": [
+        "venturekapital"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-nber-capital-poor-2026-12-20",
+      "tier": "short",
+      "mode": "read",
+      "kind": "working paper",
+      "status": "new",
+      "title": "How Does Capital Flow To Poor Countries? Evidence from Venture Capital and Private Equity",
+      "provider": "NBER",
+      "url": "https://www.nber.org/papers/w36036",
+      "note": "November 2026-papir om hvordan venturekapital og private equity faktisk når frem til fattigere lande.",
+      "topics": [
+        "venturekapital"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-epoch-chip-2026-12-20",
+      "tier": "short",
+      "mode": "read",
+      "kind": "data insight",
+      "status": "new",
+      "title": "China's AI chip smuggling is shrinking after peaking in 2025",
+      "provider": "Epoch AI",
+      "url": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share",
+      "note": "Samme tal som dagens 'Tal der betyder noget' udfoldet med metode: toldregistre plus chipsalgsdata, 10 minutter.",
+      "topics": [
+        "ai",
+        "kina"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-sep-art-ethics-2026-12-20",
+      "tier": "short",
+      "mode": "read",
+      "kind": "encyclopedia entry",
+      "status": "new",
+      "title": "Art and Ethical Value",
+      "creator": "A. W. Eaton, Nils-Hennes Stear",
+      "provider": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/art-ethical-value/",
+      "topics": [
+        "filosofi"
+      ],
+      "isFeatured": false,
+      "note": "Findes hos Stanford Encyclopedia of Philosophy."
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 92,
+    "freshness": 88,
+    "novelty": 70,
+    "perspectiveBalance": 75,
+    "render": 100
+  }
+}

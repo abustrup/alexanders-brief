@@ -1,0 +1,1373 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "run-2026-12-22-01",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T06:30:00.000Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief, 22. december 2026",
+  "dek": "Kongressen sender en chip-eksportlov til Trump, Anthropic bremser sig selv, og Danmarks datacenterplan glider til 2027.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-uschip-2026-12-22",
+      "eventKey": "us-ai-chip-export-controls-house-passage-2026-12",
+      "materialFacts": [
+        "Repræsentanternes Hus vedtog pakken 331-0 den 21. december 2026",
+        "Senatet vedtog den 20. december; loven går nu til Trumps underskrift",
+        "Pakken samler AI OVERWATCH Act, Chip Security Act og MATCH Act",
+        "EU beklager MATCH-lovens konsekvenser for ASML; Kina truer med modforanstaltninger på sjældne jordarter"
+      ],
+      "section": "Teknologi og geopolitik",
+      "headline": "House passes AI chip export restrictions, sending bill to Trump's desk",
+      "primarySourceUrl": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "subheadline": "Kongressen vedtager enstemmigt chip-eksportlov til Trump efter Nvidia-smuglersagen.",
+      "body": [
+        "Repræsentanternes Hus vedtog pakken 331-0 den 21. december, en dag efter Senatet. Loven samler tre forslag: strammere eksport af AI-chips til Kina, sporingskrav i chips, og fælles eksportregler med allierede. Den går nu til Trumps underskrift."
+      ],
+      "whyItMatters": "Loven er USAs bredeste svar på sagen om Nvidia-chips smuglet til Kina.",
+      "analysis": "Om Trump underskriver er uvist; hans ministre taler for håndhævelse frem for nye regler.",
+      "counterpoint": "EU beklager, at ASML kan miste 10% af omsætningen; Kina truer med modsvar på sjældne jordarter.",
+      "topics": [
+        "ai",
+        "usa",
+        "industripolitik",
+        "teknologi"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "USA",
+        "Kongressen",
+        "Donald Trump",
+        "ASML",
+        "Kina"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 88,
+        "decisionValue": 75,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "contrast": 80
+      },
+      "claims": [
+        {
+          "text": "Repræsentanternes Hus vedtog eksportkontrolpakken 331-0 den 21. december 2026 og sendte den til Trump",
+          "sourceUrls": [
+            "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "EU udtrykker beklagelse over MATCH-lovens konsekvenser for ASML; Kina truer med modforanstaltninger på sjældne jordarter",
+          "sourceUrls": [
+            "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "House passes AI chip export restrictions, sending bill to Trump's desk",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+          "publishedAt": "2026-12-21T21:34:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/01-7f9263e2.jpg",
+        "credit": "Kilde: NBC News",
+        "alt": "House passes AI chip export restrictions, sending bill to Trump's desk",
+        "sourceUrl": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+        "origin": "article",
+        "fingerprint": "9bb333536b650787bbbb33535b400787ba7bb3d9d94846877b79b9b9d9cd87a3797929b1b08d85a3f8786824b4988423",
+        "lookedAt": "9bb333536b650787bbbb33535b400787ba7bb3d9d94846877b79b9b9d9cd87a3797929b1b08d85a3f8786824b4988423",
+        "originalUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/rockcms/2026-11/261109-trump-huang-vsb-1713-efce7c.jpg",
+        "focus": {
+          "x": 0.175,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-anthropicspeed-2026-12-22",
+      "eventKey": "anthropic-speed-limit-self-improvement-2026-12",
+      "materialFacts": [
+        "Anthropic testede en 14-dages karensperiode for sin nyeste model før kapacitetsforskning",
+        "Kun 0,3% af modellens compute gik til kapacitetsforskning mod 12% for forgængeren",
+        "Anthropic fandt det svært at skelne sikkerhedsarbejde fra kapacitetsarbejde"
+      ],
+      "section": "Kunstig intelligens",
+      "headline": "Piloting a speed limit on AI self-improvement",
+      "primarySourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "subheadline": "Anthropic testede en 14-dages pause på kapacitetsforskning i sin nyeste model.",
+      "body": [
+        "Anthropic holdt sin nyeste model fra forskning i hurtigere træning og algoritmiske forbedringer i 14 dage, mens sikkerhedsarbejde fortsatte. Kun 0,3% af beregningskraften gik til kapacitetsforskning mod 12% for forgængeren - et fald på cirka 98%."
+      ],
+      "whyItMatters": "Det er det første forsøg på at bremse tempoet, hvormed AI forbedrer AI.",
+      "analysis": "Anthropic indrømmer, at grænsen mellem sikkerhed og kapacitet var svær at holde skarp.",
+      "counterpoint": "EU's AI-videnskabspanel efterlyste en global aftale om at begrænse AI-selvforbedring, bredere end ét labs pilotforsøg.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 65,
+        "novelty": 68,
+        "sourceQuality": 80,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Anthropic testede en 14-dages karensperiode på sin nyeste model, der forbød brug til kapacitetsforskning men tillod sikkerhedsarbejde",
+          "sourceUrls": [
+            "https://www.anthropic.com/news/piloting-a-speed-limit"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Kun 0,3% af compute gik til kapacitetsforskning under karensperioden mod 12% for forgængermodellen i dens første 14 dage",
+          "sourceUrls": [
+            "https://www.anthropic.com/news/piloting-a-speed-limit"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "EU's AI-videnskabspanel opfordrede den 17. december til en global aftale om at begrænse AI-selvforbedring, indtil sikkerhed er påvist",
+          "sourceUrls": [
+            "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Piloting a speed limit on AI self-improvement",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "publisher": "Simon Willison's Weblog",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "kind": "analysis"
+        },
+        {
+          "title": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
+          "publisher": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "kind": "primary"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+          "fingerprint": "a525a46727a5d0422424a6e322a494d22525e7e22265a5932624a6e523e424b22726e3a5a326e766252565a4a1a4a545",
+          "reason": "chart-or-text-card"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/02-f59ea523.jpg",
+        "credit": "Kilde: Anthropic",
+        "alt": "Arkivfoto af medarbejdere hos Anthropic på virksomhedens kontor",
+        "sourceUrl": "https://www.anthropic.com/company",
+        "origin": "source",
+        "fingerprint": "4c4c4c5d99d98903cccccc9c90998903cc8c8c9c9099ad218e8e0e1a10311c2d8e8e9a9a32301c6c0f0f19193134345e",
+        "lookedAt": "4c4c4c5d99d98903cccccc9c90998903cc8c8c9c9099ad218e8e0e1a10311c2d8e8e9a9a32301c6c0f0f19193134345e",
+        "originalUrl": "https://assets.claude.com/d03ac017eeb446695852358f9dc3d9d9c6e06216.jpg?w=2560&q=70&fm=webp&fit=max",
+        "focus": {
+          "x": 0.857,
+          "y": 0.943
+        }
+      }
+    },
+    {
+      "id": "story-dkdatacenter-2026-12-22",
+      "eventKey": "denmark-datacenter-strategy-delayed-2026-12",
+      "materialFacts": [
+        "Handlingsplanen for datacentre, ventet før jul, udskydes til starten af 2027",
+        "Lolland og Holbæk kommuner har sat konkrete datacenterprojekter på pause",
+        "Planen skal afklare behov for regnekraft, placering og tilslutning til elnettet"
+      ],
+      "section": "Danmark",
+      "headline": "Regeringens plan for datacentre bliver forsinket",
+      "primarySourceUrl": "https://www.kristeligt-dagblad.dk/danmark/regeringens-plan-datacentre-bliver-forsinket",
+      "subheadline": "Handlingsplanen for datacentre udskydes til 2027, bekræfter minister Lidegaard.",
+      "body": [
+        "Regeringens strategiske handlingsplan for datacentre, der skal afklare behov for regnekraft, placering og tilslutning til elnettet, var ventet før jul, men udskydes til begyndelsen af det nye år. Lolland og Holbæk Kommuner har sat konkrete datacenterprojekter på pause, indtil de nationale retningslinjer ligger fast."
+      ],
+      "whyItMatters": "Forsinkelsen rammer konkrete projekter og lægger kommunernes beslutninger i venteposition.",
+      "analysis": "Planen skal også afgøre, hvem der leder udbygningen, mens Enhedslisten kræver et midlertidigt stop.",
+      "topics": [
+        "danmark",
+        "industripolitik",
+        "teknologi"
+      ],
+      "entities": [
+        "Martin Lidegaard",
+        "Lolland Kommune",
+        "Holbæk Kommune",
+        "Danmark"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 60,
+        "novelty": 55,
+        "sourceQuality": 70,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Regeringens handlingsplan for datacentre, ventet før jul, er udskudt til begyndelsen af 2027 ifølge erhvervsminister Martin Lidegaard",
+          "sourceUrls": [
+            "https://www.kristeligt-dagblad.dk/danmark/regeringens-plan-datacentre-bliver-forsinket",
+            "https://cphpost.dk/2026-12-22/news/round-up/denmarks-national-guidelines-for-data-centers-may-be-delayed/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Lolland og Holbæk kommuner har sat konkrete datacenterprojekter på pause i afventning af planen",
+          "sourceUrls": [
+            "https://cphpost.dk/2026-12-22/news/round-up/denmarks-national-guidelines-for-data-centers-may-be-delayed/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Regeringens plan for datacentre bliver forsinket",
+          "publisher": "Kristeligt Dagblad",
+          "url": "https://www.kristeligt-dagblad.dk/danmark/regeringens-plan-datacentre-bliver-forsinket",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Denmark's national guidelines for data centers may be delayed",
+          "publisher": "The Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-22/news/round-up/denmarks-national-guidelines-for-data-centers-may-be-delayed/",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/03-72795b2a.jpg",
+        "credit": "Kilde: DR",
+        "alt": "Demonstranter med banner mod datacentre ved protest i Lille Skensved i november 2026",
+        "sourceUrl": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
+        "origin": "coverage",
+        "fingerprint": "9d65e4494b5b7ef0a4e5c841d9f5dff824e5c8ccd9ddd7fae6d4c884d89df53ff6d988ae989df48b92980a2aa8096a5a",
+        "lookedAt": "9d65e4494b5b7ef0a4e5c841d9f5dff824e5c8ccd9ddd7fae6d4c884d89df53ff6d988ae989df48b92980a2aa8096a5a",
+        "originalUrl": "https://asset.dr.dk/drdk/umbraco-images/ugedlz2z/20261107-155150-l_crop001.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "focus": {
+          "x": 0.757,
+          "y": 0.536
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://k9-drupal-images.k.dk/k9-drupal-images.k.dk/styles/metatag/s3/2026/12-22/20261222070352269_1000.jpg?itok=u1cAVShC",
+          "fingerprint": "2f1f3f4fc0a04a5a5f1f3f4b80a15adb3f3f57de80245adb3f6e778b8001c9dbbf6eddad001146992a9dcd2d05002a88",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "story-eisenkot-2026-12-22",
+      "eventKey": "trump-eisenkot-first-meeting-2026-12",
+      "materialFacts": [
+        "Eisenkot og Trump mødes for første gang ansigt til ansigt på Mar-a-Lago den 22. december",
+        "Eisenkot tiltrådte i december efter at have væltet Netanyahu ved et oktobervalg",
+        "Iran topper dagsordenen ifølge Eisenkot"
+      ],
+      "section": "Mellemøsten",
+      "headline": "Trump, Israel's Eisenkot to Meet for First Time, With Iran and Gaza on Agenda",
+      "primarySourceUrl": "https://www.usnews.com/news/world/articles/2026-12-22/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+      "subheadline": "Trump og Eisenkot mødes for første gang med Iran øverst på dagsordenen.",
+      "body": [
+        "Israels premierminister Gadi Eisenkot, der tiltrådte i december efter at have væltet Benjamin Netanyahu ved et oktobervalg, mødes den 22. december for første gang ansigt til ansigt med Trump på Mar-a-Lago. Eisenkot siger selv, at Iran topper dagsordenen; Gaza og regional sikkerhed ventes også drøftet."
+      ],
+      "whyItMatters": "Mødet sætter retningen for, hvordan USA og Israel vil håndtere Iran under en ny israelsk regering.",
+      "analysis": "Trump har sagt, at han og Eisenkot 'ser ens på truslen', men har ikke lovet konkrete skridt.",
+      "topics": [
+        "mellemøsten",
+        "usa",
+        "geopolitik"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Gadi Eisenkot",
+        "Iran",
+        "Gaza",
+        "Mar-a-Lago"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 45,
+        "novelty": 60,
+        "sourceQuality": 70,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Trump og Eisenkot mødes for første gang ansigt til ansigt på Mar-a-Lago den 22. december med Iran og Gaza på dagsordenen",
+          "sourceUrls": [
+            "https://www.usnews.com/news/world/articles/2026-12-22/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump, Israel's Eisenkot to Meet for First Time, With Iran and Gaza on Agenda",
+          "publisher": "U.S. News & World Report",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-22/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Trump, Israel's Eisenkot Set to Discuss Iran, Regional Security",
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/trump-israel-s-eisenkot-set-to-discuss-iran-regional-security",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/04-d80a88b3.jpg",
+        "credit": "Foto: Reuters / France 24",
+        "alt": "Trump, Israel's Eisenkot to Meet for First Time, With Iran and Gaza on Agenda",
+        "sourceUrl": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+        "origin": "coverage",
+        "fingerprint": "6c242424a4aeac466e646446666e4e064e66464666674c6646e6c6c66667454b87c7c387a7e7a5c50747450763e76785",
+        "lookedAt": "6c242424a4aeac466e646446666e4e064e66464666674c6646e6c6c66667454b87c7c387a7e7a5c50747450763e76785",
+        "originalUrl": "https://s.france24.com/media/display/1ee87b42-fc5a-11f1-b973-b345180e84f4/w:1280/p:16x9/2026-12-20T080906Z-2145055011-RC2JBPA6CXY0-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
+        "focus": {
+          "x": 0.45,
+          "y": 0.957
+        }
+      }
+    },
+    {
+      "id": "story-gazababy-2026-12-22",
+      "eventKey": "gaza-infant-hypothermia-deaths-2026-12",
+      "materialFacts": [
+        "En 38 dage gammel pige døde af underafkøling i Gaza den 20. december, den fjerde siden november",
+        "1,7 millioner af Gazas 2,1 millioner indbyggere bor i telte eller skadede bygninger ifølge UNICEF",
+        "Sidste vinter døde mindst 11 spædbørn af kulde i området"
+      ],
+      "section": "Mellemøsten",
+      "headline": "Baby dies of cold in Gaza, fourth since November",
+      "primarySourceUrl": "https://www.manilatimes.net/2026/12/21/world/americas-emea/baby-dies-of-cold-in-gaza-fourth-since-november/2495040",
+      "subheadline": "Et spædbarn er det fjerde, der dør af kulde i Gaza siden november.",
+      "body": [
+        "En 38 dage gammel pige døde af underafkøling i Gaza den 20. december efter indlæggelse på Al-Rantisi Hospital, oplyser sundhedsministeriets talsmand. Det er det fjerde spædbarn, der dør af kulde siden vinterens begyndelse. Ifølge UNICEF bor 1,7 millioner af Gazas 2,1 millioner indbyggere i telte eller skadede bygninger."
+      ],
+      "whyItMatters": "Dødsfaldene viser, hvor lidt ly fire vintre med krig har efterladt civile i Gaza.",
+      "analysis": "FN vurderer, at den tilgængelige hjælp dækker under 10% af vinterbehovet for husly.",
+      "topics": [
+        "mellemøsten",
+        "humanitær"
+      ],
+      "entities": [
+        "Gaza",
+        "UNICEF",
+        "Al-Rantisi Hospital"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 20,
+        "novelty": 40,
+        "sourceQuality": 70,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "En 38 dage gammel pige døde af underafkøling i Gaza den 20. december, den fjerde siden november",
+          "sourceUrls": [
+            "https://www.manilatimes.net/2026/12/21/world/americas-emea/baby-dies-of-cold-in-gaza-fourth-since-november/2495040"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "1,7 millioner af Gazas 2,1 millioner indbyggere bor i telte, skure eller skadede bygninger ifølge UNICEF",
+          "sourceUrls": [
+            "https://www.manilatimes.net/2026/12/21/world/americas-emea/baby-dies-of-cold-in-gaza-fourth-since-november/2495040"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Baby dies of cold in Gaza, fourth since November",
+          "publisher": "Manila Times (AFP)",
+          "url": "https://www.manilatimes.net/2026/12/21/world/americas-emea/baby-dies-of-cold-in-gaza-fourth-since-november/2495040",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Gaza Health Ministry: Fourth Baby Dies of Cold in Gaza Since Start of Winter",
+          "publisher": "Haaretz",
+          "url": "https://www.haaretz.com/gaza/2026-12-20/ty-article/.premium/gaza-health-ministry-fourth-baby-dies-of-cold-in-gaza-since-start-of-winter/000001a2-9506-d5b3-a5af-955721d40000",
+          "publishedAt": "2026-12-20T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/05-8aa693a1.jpg",
+        "credit": "Kilde: Manila Times (AFP)",
+        "alt": "Baby dies of cold in Gaza, fourth since November",
+        "sourceUrl": "https://www.manilatimes.net/2026/12/21/world/americas-emea/baby-dies-of-cold-in-gaza-fourth-since-november/2495040",
+        "origin": "article",
+        "fingerprint": "23a0e41e3c9d8c8523c0c41e6c1d9e4400c0c23e6c1c1cc680c20337ee1c1c1782c00337cf3e3d1e81c01737cf1f361f",
+        "lookedAt": "23a0e41e3c9d8c8523c0c41e6c1d9e4400c0c23e6c1c1cc680c20337ee1c1c1782c00337cf3e3d1e81c01737cf1f361f",
+        "originalUrl": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/21/1402050.jpg",
+        "focus": {
+          "x": 0.607,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "story-dkmarine-2026-12-22",
+      "eventKey": "denmark-marine-protected-areas-expansion-2026-12",
+      "materialFacts": [
+        "16 nye havområder på 2150 km2 udpeges som strengt beskyttede, svarende til 2% af dansk havareal",
+        "Dermed er 8% af dansk hav strengt beskyttet mod målet på 10% i 2030",
+        "Alt fiskeri, lystfiskeri og jetski forbydes i områderne"
+      ],
+      "section": "Danmark",
+      "headline": "Yderligere 2150 km2 hav udpeges nu som strengt beskyttet",
+      "primarySourceUrl": "https://www.em.dk/aktuelt/nyheder/2026/dec/yderligere-2150-km2-hav-udpeges-nu-som-strengt-beskyttet",
+      "subheadline": "16 nye havområder på 2.150 km2 fredes nu totalt for fiskeri og sejlads.",
+      "body": [
+        "Et bredt politisk flertal har udpeget 16 nye havområder på 2.150 km2 - 2% af dansk hav - som strengt beskyttede. Områderne ligger i Storebælt, øst for Samsø, Kattegat, Nordsøen og Skagerrak. Dermed er 8% af dansk hav strengt beskyttet, på vej mod målet om 10% i 2030. Alt fiskeri, lystfiskeri og jetski forbydes i zonerne."
+      ],
+      "whyItMatters": "Aftalen er et skridt mod målet i Danmarks Havplan 2023 om beskyttede gydeområder.",
+      "analysis": "Minister Lidegaard kalder det fristeder fri for menneskelig aktivitet, der skal genoprette biodiversiteten.",
+      "topics": [
+        "danmark",
+        "miljø"
+      ],
+      "entities": [
+        "Martin Lidegaard",
+        "Danmark",
+        "Storebælt",
+        "Kattegat"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 48,
+        "decisionValue": 40,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "16 nye havområder på 2.150 km2 (2% af dansk hav) udpeges som strengt beskyttede; dermed er 8% af dansk hav strengt beskyttet mod målet på 10% i 2030",
+          "sourceUrls": [
+            "https://www.em.dk/aktuelt/nyheder/2026/dec/yderligere-2150-km2-hav-udpeges-nu-som-strengt-beskyttet"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Alt fiskeri, lystfiskeri og jetski forbydes i de nye områder",
+          "sourceUrls": [
+            "https://www.em.dk/aktuelt/nyheder/2026/dec/yderligere-2150-km2-hav-udpeges-nu-som-strengt-beskyttet"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yderligere 2150 km2 hav udpeges nu som strengt beskyttet",
+          "publisher": "Erhvervsministeriet",
+          "url": "https://www.em.dk/aktuelt/nyheder/2026/dec/yderligere-2150-km2-hav-udpeges-nu-som-strengt-beskyttet",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Havet får mere ro med 16 nye strengt beskyttede områder",
+          "publisher": "Nordjyske",
+          "url": "https://nordjyske.dk/nyheder/politik/havet-faar-mere-ro-med-16-nye-strengt-beskyttede-omraader/6294914",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/06-39ab3442.jpg",
+        "credit": "Kilde: Erhvervsministeriet",
+        "alt": "Martin Lidegaard, erhvervsminister, fotograferet ved havet",
+        "sourceUrl": "https://www.em.dk/aktuelt/nyheder/2026/dec/yderligere-2150-km2-hav-udpeges-nu-som-strengt-beskyttet",
+        "origin": "article",
+        "fingerprint": "f0b0b3b1b672b3b5b0bab2b1b273b3b2b0ba32b4b2f3f133393b303433f3f1717971707671737170fdf1f27171fbf170",
+        "lookedAt": "f0b0b3b1b672b3b5b0bab2b1b273b3b2b0ba32b4b2f3f133393b303433f3f1717971707671737170fdf1f27171fbf170",
+        "originalUrl": "https://cdn2.gopublic.dk/erhvervsministeriet/Media/639166787909990521/Martin%20Lidegaard-47.jpg?width=1024&height=512&format=jpg&mode=crop",
+        "focus": {
+          "x": 0.889,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://image.nordjyske.dk/users/nordjyske/images/170387818.jpg?t[strip]=true&t[quality]=75&t[crop][width]=4000&t[crop][height]=2100&t[crop][x]=0&t[crop][y]=282&t[resize][width]=1200&t[resize][height]=630&accessToken=2dcf665826fef7d1316a511203d26d8e328a499ccb778d4301381cf1bb7d0c69",
+          "fingerprint": "00a2bd2646cd1f7c006fbd67c5cc2f7c326d3f43c3cc2e3b75e4364381ce8e29e5ce36c3818e8e2dc6fb7381800b8f27",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "story-euev-2026-12-22",
+      "eventKey": "eu-ev-sales-record-november-2026-12",
+      "materialFacts": [
+        "EU-nybilsalget steg 7,8% i november, tiende måned i træk med vækst",
+        "Elbiler tog 24,2% af EU-markedet i januar-november mod 16,9% året før, og overhalede benzinbiler (20,3%)",
+        "Danmarks elbilsalg steg 43,8% år til dato"
+      ],
+      "section": "Erhverv og klima",
+      "headline": "EU car sales jump 7.8% in November; electric cars race past petrol in 2026",
+      "primarySourceUrl": "https://www.investing.com/news/economy-news/eu-car-sales-jump-78-in-november-electric-cars-race-past-petrol-in-2026-5099530",
+      "subheadline": "Elbiler overhalede benzinbiler i EU i 2026; Danmark vokser hurtigst.",
+      "body": [
+        "EU's nybilsalg steg 7,8% i november, tiende måned i træk med vækst. I januar-november tog elbiler 24,2% af markedet mod 16,9% året før og overhalede dermed benzinbiler, der faldt til 20,3%. Ifølge ACEA steg Danmarks elbilsalg 43,8% år til dato, en af de højeste vækstrater i EU."
+      ],
+      "whyItMatters": "Skiftet markerer, at elbiler nu er det klare andetvalg efter hybrider på det europæiske marked.",
+      "analysis": "Hybrider holder stadig den største samlede andel, men faldet i benzinbiler er opgørelsens hurtigste.",
+      "topics": [
+        "eu",
+        "industripolitik",
+        "klima"
+      ],
+      "entities": [
+        "ACEA",
+        "EU",
+        "Danmark"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 45,
+        "decisionValue": 40,
+        "novelty": 45,
+        "sourceQuality": 65,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "EU-nybilsalget steg 7,8% i november, og elbiler tog 24,2% af markedet i januar-november mod 16,9% året før, foran benzinbiler (20,3%)",
+          "sourceUrls": [
+            "https://www.investing.com/news/economy-news/eu-car-sales-jump-78-in-november-electric-cars-race-past-petrol-in-2026-5099530"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Danmarks elbilsalg steg 43,8% år til dato i samme periode",
+          "sourceUrls": [
+            "https://www.investing.com/news/economy-news/eu-car-sales-jump-78-in-november-electric-cars-race-past-petrol-in-2026-5099530"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "EU car sales jump 7.8% in November; electric cars race past petrol in 2026",
+          "publisher": "Investing.com",
+          "url": "https://www.investing.com/news/economy-news/eu-car-sales-jump-78-in-november-electric-cars-race-past-petrol-in-2026-5099530",
+          "publishedAt": "2026-12-22T00:52:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "EVs Close In on 25% of Europe's New Car Market",
+          "publisher": "OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/EVs-Close-In-on-25-of-Europes-New-Car-Market.html",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/07-749b377f.jpg",
+        "credit": "Foto: Reuters",
+        "alt": "Volkswagen præsenterer den elektriske ID.2all på en bilmesse, et eksempel på de elbiler der nu sælger mere end benzinbiler i EU",
+        "sourceUrl": "https://autos.yahoo.com/ev-and-future-tech/articles/car-sales-europe-rise-fifth-050801979.html",
+        "origin": "coverage",
+        "fingerprint": "2614975f1c5834366616973fbed8f8367696873f7fd8ec369792277f7dd8cc7213222f7f7dd8ce7131635bdfddb99eca",
+        "lookedAt": "2614975f1c5834366616973fbed8f8367696873f7fd8ec369792277f7dd8cc7213222f7f7dd8ce7131635bdfddb99eca",
+        "originalUrl": "https://s.yimg.com/lo/mysterio/api/0f1bbe7798740cdd55603f9d490c9685fef08a591a250927680e2ac674129153/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F4d7aa85619463737ae8267b9f6b90ba4",
+        "focus": {
+          "x": 0.102,
+          "y": 0.564
+        }
+      }
+    },
+    {
+      "id": "story-crimeabridge-2026-12-22",
+      "eventKey": "ukraine-crimea-bridge-attack-2026-12",
+      "materialFacts": [
+        "Ukraine affyrede over 200 droner og missiler mod Krim-broen den 21. december",
+        "Togtrafikken standsede; bro-buen, støttepiller og skinner blev ramt",
+        "Putin kalder angrebene mod 'udelukkende civil' infrastruktur og lover hårdere gengæld",
+        "Angrebet kommer forud for planlagte julevåbenhviler 24.-26. december"
+      ],
+      "section": "Ukraine og Rusland",
+      "headline": "Ukraine mounts fresh attack on Crimea bridge",
+      "primarySourceUrl": "https://www.manilatimes.net/2026/12/22/world/americas-emea/ukraine-mounts-fresh-attack-on-crimea-bridge/2495248",
+      "subheadline": "Over 200 droner og missiler ramte Krim-broen forud for julevåbenhvile.",
+      "body": [
+        "Ukraine affyrede over 200 droner og missiler mod Krim-broen den 21. december og ramte buen, støttepiller og skinner; togtrafikken standsede, oplyser Rusland. Angrebet kommer forud for planlagte tre-dages julevåbenhviler."
+      ],
+      "whyItMatters": "Broen er bindeleddet mellem Rusland og det annekterede Krim og har været mål siden 2022.",
+      "analysis": "Begge sider har før anklaget hinanden for at bryde aftalte våbenhviler.",
+      "counterpoint": "Putin kalder angrebet et slag mod civil infrastruktur; Ukraine kalder broen et militært mål.",
+      "topics": [
+        "rusland",
+        "geopolitik"
+      ],
+      "entities": [
+        "Ukraine",
+        "Rusland",
+        "Sergej Aksjonov",
+        "Vladimir Putin",
+        "Krim-broen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 30,
+        "novelty": 50,
+        "sourceQuality": 70,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "Ukraine affyrede over 200 droner og missiler mod Krim-broen den 21. december og ramte buen, støttepiller og skinner; togtrafikken standsede",
+          "sourceUrls": [
+            "https://www.manilatimes.net/2026/12/22/world/americas-emea/ukraine-mounts-fresh-attack-on-crimea-bridge/2495248"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Angrebet kommer forud for planlagte tre-dages julevåbenhviler 24.-26. december",
+          "sourceUrls": [
+            "https://www.manilatimes.net/2026/12/22/world/americas-emea/ukraine-mounts-fresh-attack-on-crimea-bridge/2495248"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ukraine mounts fresh attack on Crimea bridge",
+          "publisher": "Manila Times (AFP)",
+          "url": "https://www.manilatimes.net/2026/12/22/world/americas-emea/ukraine-mounts-fresh-attack-on-crimea-bridge/2495248",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Ukraine attacks key Crimean bridge for second time in days",
+          "publisher": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/",
+          "publishedAt": "2026-12-21T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/08-d23f3078.jpg",
+        "credit": "Kilde: Manila Times (AFP)",
+        "alt": "Ukraine mounts fresh attack on Crimea bridge",
+        "sourceUrl": "https://www.manilatimes.net/2026/12/22/world/americas-emea/ukraine-mounts-fresh-attack-on-crimea-bridge/2495248",
+        "origin": "article",
+        "fingerprint": "7f38e1079f8f473b7f38e1073e8fc77f3f78c1873e0f074338f8c1063e4f07c318e001173fcf4f83dcc000377b8b8f47",
+        "lookedAt": "7f38e1079f8f473b7f38e1073e8fc77f3f78c1873e0f074338f8c1063e4f07c318e001173fcf4f83dcc000377b8b8f47",
+        "originalUrl": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/21/1402555.jpg",
+        "focus": {
+          "x": 0.143,
+          "y": 0.743
+        }
+      }
+    },
+    {
+      "id": "story-nordicair-2026-12-22",
+      "eventKey": "nordic-air-power-joint-force-2026-12",
+      "materialFacts": [
+        "Sverige, Norge, Danmark og Finland samler ca. 250 kampfly i en fælles styrke, Nordic Air Power",
+        "Styrken ville rangere blandt verdens ti største luftvåben, foran Frankrig, Tyskland og Storbritannien",
+        "Norge afsætter 1,73 billioner kroner frem mod 2036; Danmark investerer 8,4 mia. dollar i luftforsvar"
+      ],
+      "section": "Forsvar",
+      "headline": "Peacemakers turned preppers, Nordics unite air power to deter Russia",
+      "primarySourceUrl": "https://www.investing.com/news/stock-market-news/peacemakers-turned-preppers-nordics-unite-air-power-to-deter-russia-5091765",
+      "subheadline": "Sverige, Norge, Danmark og Finland samler ca. 250 kampfly i én styrke.",
+      "body": [
+        "De fire nordiske lande bygger en fælles luftstyrke, Nordic Air Power, på omkring 250 F-35- og Gripen-jagerfly - større end Frankrigs, Tysklands eller Storbritanniens luftvåben. Målet er, at flyene kan operere som én styrke fra et øjebliks varsel uden at vente på en bredere NATO-mobilisering."
+      ],
+      "whyItMatters": "Opbygningen er et af de klareste tegn på, at de nordiske lande forbereder sig på konflikt med Rusland.",
+      "analysis": "En norsk forsvarsminister siger det rent ud: ingen kontrollerer Ukraines luftrum, det vil de.",
+      "topics": [
+        "forsvar",
+        "danmark",
+        "rusland"
+      ],
+      "entities": [
+        "Danmark",
+        "Norge",
+        "Sverige",
+        "Finland",
+        "NATO",
+        "F-35",
+        "Gripen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 35,
+        "novelty": 45,
+        "sourceQuality": 65,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Sverige, Norge, Danmark og Finland samler ca. 250 kampfly i en fælles styrke kaldet Nordic Air Power, som ville rangere blandt verdens ti største luftvåben",
+          "sourceUrls": [
+            "https://www.investing.com/news/stock-market-news/peacemakers-turned-preppers-nordics-unite-air-power-to-deter-russia-5091765"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Norge afsætter 1,73 billioner kroner frem mod 2036 og Danmark investerer 8,4 mia. dollar i luftforsvar som del af opbygningen",
+          "sourceUrls": [
+            "https://www.investing.com/news/stock-market-news/peacemakers-turned-preppers-nordics-unite-air-power-to-deter-russia-5091765"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia",
+          "publisher": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/peacemakers-turned-preppers-nordics-unite-air-power-to-deter-russia-5091765",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Bigger than France's, Germany's, or Britain's: Nordic countries build 250-jet air force to protect their skies from Russia's threat",
+          "publisher": "Euromaidan Press",
+          "url": "https://euromaidanpress.com/2026/12/17/bigger-than-frances-germanys-or-britains-nordic-countries-build-250-jet-air-force-to-protect-their-skies-from-russias-threat/",
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/09-6062ba57.jpg",
+        "credit": "Kilde: Newsweek",
+        "alt": "Svenske JAS 39 Gripen-kampfly under øvelsen Aurora 26 i Stockholm, maj 2026",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/nordic-countries-plan-250-plane-184152150.html",
+        "origin": "coverage",
+        "fingerprint": "1f774509c10101071f774409898501057fe30408988141017be30c0808804200f3a60e182800020021070e0c180c0209",
+        "lookedAt": "1f774509c10101071f774409898501057fe30408988141017be30c0808804200f3a60e182800020021070e0c180c0209",
+        "originalUrl": "https://media.zenfs.com/en/newsweek_sports_200/5a3015aad6c6101e0399acbadc0a4063.jpg",
+        "focus": {
+          "x": 0.889,
+          "y": 0.257
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Muse Network: Connect Your Muses and Get More Done Together",
+      "headline": "Muse Network: Connect Your Muses and Get More Done Together",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "publisher": "Meta Newsroom",
+      "section": "AI",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Meta lader brugere koble deres personlige AI-agenter sammen med betroede kontakters agenter til fælles planlægning og opgaver, med delte rum til projekter.",
+      "entities": [
+        "Meta"
+      ],
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s01-9f4a3e33.jpg",
+        "credit": "Kilde: AP/CNN",
+        "alt": "Metas topchef Mark Zuckerberg taler under Meta Connect i Menlo Park, hvor Muse blev præsenteret.",
+        "sourceUrl": "https://edition.cnn.com/2026/09/24/tech/meta-muse-ai-glasses-connect",
+        "origin": "coverage",
+        "fingerprint": "7dfbfbf3f0f2f274fcfbebfbf2f2f1f0fcf9fbdbf2f5f1f1d9d9d9dbfae4f1f0d9d9d9dbf9e4e0a29cd898d979e6e0e2",
+        "lookedAt": "7dfbfbf3f0f2f274fcfbebfbf2f2f1f0fcf9fbdbf2f5f1f1d9d9d9dbfae4f1f0d9d9d9dbf9e4e0a29cd898d979e6e0e2",
+        "originalUrl": "https://media.cnn.com/api/v1/images/stellar/prod/c-ap26266852695886.jpg?c=original&q=w_1041,c_fill",
+        "focus": {
+          "x": 0.111,
+          "y": 0
+        }
+      }
+    },
+    {
+      "text": "Introducing OpenAI Voyager",
+      "headline": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "publisher": "OpenAI",
+      "section": "AI",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "OpenAI giver udvalgte virksomheder og forskere adgang til kommende GPT-Ada-kapaciteter inden for chipdesign, software og robotteknik.",
+      "entities": [
+        "OpenAI"
+      ],
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s02-8f226d2f.jpg",
+        "credit": "Foto: Getty Images / CNBC",
+        "alt": "OpenAIs topchef Sam Altman taler ved et arrangement.",
+        "sourceUrl": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+        "origin": "coverage",
+        "fingerprint": "e3d3dd4defe33684d3d9cd4defc33606d199cecdcfc37206b9998ecdc7cbf2b7191e9fddc78bd0f35a1fad9db78f88f1",
+        "lookedAt": "e3d3dd4defe33684d3d9cd4defc33606d199cecdcfc37206b9998ecdc7cbf2b7191e9fddc78bd0f35a1fad9db78f88f1",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
+        "focus": {
+          "x": 0.379,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+          "fingerprint": "46464c145e56969446565c145e5e4694c2535e265e5ed2f6d3dfde26dfdbdbd3939a9f679f939b9ba9afaf63bdbdb5bd",
+          "reason": "chart-or-text-card"
+        }
+      ]
+    },
+    {
+      "text": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+      "headline": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+      "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
+      "publisher": "TechNode",
+      "section": "AI",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Kimi K3.2 Flash kører på kinesiske Huawei- og Alibaba-chips med 1 mio. tokens kontekst, rettet mod hurtigere og billigere drift end flagskibet K3.1 Pro.",
+      "entities": [
+        "Moonshot AI",
+        "Huawei",
+        "Alibaba"
+      ],
+      "topics": [
+        "ai",
+        "kina"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s03-5b3060d3.jpg",
+        "credit": "Kilde: Caixin Global (IC photo)",
+        "alt": "Arkivfoto af Yang Zhilin, medstifter af Moonshot AI, der taler på en scene.",
+        "sourceUrl": "https://www.caixinglobal.com/2026-09-09/in-profile-the-rock-music-aficionado-behind-chinas-moonshot-ai-102483285.html",
+        "origin": "coverage",
+        "fingerprint": "3139137468dad2f4b9a91174eadadbe4a9253174cadb99c42c3530f6cb9b99b1649132f6d999993562b073f2b51d993c",
+        "lookedAt": "3139137468dad2f4b9a91174eadadbe4a9253174cadb99c42c3530f6cb9b99b1649132f6d999993562b073f2b51d993c",
+        "originalUrl": "https://img.caixin.com/2026-09-09/178893914117221_1280_720.jpg",
+        "focus": {
+          "x": 0.536,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+          "fingerprint": "0d258c1d772c0d5904340c5d5304054d04748c9df34e460e06720e8cb046460e02420e96914b464213cf2f1650d98783",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "text": "GPT-Ada helps physicists make progress on decades-old problems",
+      "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publisher": "OpenAI",
+      "section": "AI og videnskab",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Fysikere brugte GPT-Ada til at rykke fremskridt på universets acceleration og simuleringer af Standardmodellen.",
+      "entities": [
+        "OpenAI",
+        "GPT-Ada"
+      ],
+      "topics": [
+        "ai",
+        "videnskab"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s04-f9f2f2c6.jpg",
+        "credit": "Kilde: UC Santa Barbara, The Current",
+        "alt": "Fysikeren Nathaniel Craig, en af forskerne bag arbejdet med GPT-Ada, underviser i partikelfysik (arkivfoto).",
+        "sourceUrl": "https://news.ucsb.edu/people/nathaniel-craig",
+        "origin": "coverage",
+        "fingerprint": "06f31119093953d903f111a9093cd3d98131b1a82d3cb1d1b9b971ac2c0cb0b13939786c6c0c76b07868f46c6e0cd770",
+        "lookedAt": "06f31119093953d903f111a9093cd3d98131b1a82d3cb1d1b9b971ac2c0cb0b13939786c6c0c76b07868f46c6e0cd770",
+        "originalUrl": "https://news.ucsb.edu/sites/default/files/styles/large_2340x1212/public/2023-03/Particle-physics-not-dead-1-uc-santa-barbara.jpg?itok=Klq1bO9o",
+        "focus": {
+          "x": 0.764,
+          "y": 0.046
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+          "fingerprint": "60b820605c59f9266030a0f8d498b93060301550d414b870746457d0d45334746068d590d2522c74e200b595939b087e",
+          "reason": "chart-or-text-card"
+        },
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/6eb8Ewv0N2BCFj21ZovBYD/6b9cd6a573e666642b7c1a97c1158903/gpt-ada-casimir-force.jpg?w=2048&q=90&fm=webp",
+          "fingerprint": "b4c7cf37f9d8080ea687cd26f998241e27839d23f998045a438d8e23f49a3406059c8f61d41b1c4a134c1be096393c12",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "text": "Updating Claude's constitution",
+      "headline": "Updating Claude's constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "publisher": "Anthropic",
+      "section": "AI",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Anthropic opdaterer retningslinjerne for Claudes karakter og adfærd.",
+      "entities": [
+        "Anthropic",
+        "Claude"
+      ],
+      "topics": [
+        "ai"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s05-8eb9b618.jpg",
+        "credit": "Kilde: Anthropic",
+        "alt": "Anthropic-medarbejdere arbejder med ligninger på en whiteboard i virksomhedens kontor.",
+        "sourceUrl": "https://www.anthropic.com/company",
+        "origin": "source",
+        "fingerprint": "ff343e3a2d193381f6561f1824283321b6565b59562c3031b29e131d5e465931ba9b123c0f366879193a322c8d0367e8",
+        "lookedAt": "ff343e3a2d193381f6561f1824283321b6565b59562c3031b29e131d5e465931ba9b123c0f366879193a322c8d0367e8",
+        "originalUrl": "https://assets.claude.com/e1a60eb6f2b0ff0f3d37ce0b5595c5a0ccf772cc.jpg?w=2560&q=70&fm=webp&fit=max",
+        "focus": {
+          "x": 0.9,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+          "fingerprint": "b4e7e6d69498d89265657656951159596565565695155959e4c4d6d694949cd8e696939616369698a2b3b3b3323232ba",
+          "reason": "off-topic"
+        },
+        {
+          "url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA14VSOw.img",
+          "fingerprint": "451b1b07171b2b4547191f07131b2b070b191f0317172b07291c1343331569151a5e13535595aab25e1219d754121ae8",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "text": "Sharing our current approach to aligning Claude",
+      "headline": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "publisher": "Anthropic",
+      "section": "AI",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Anthropic offentliggør tekniske rapporter om alignment-træning og -evalueringer af Claude.",
+      "entities": [
+        "Anthropic",
+        "Claude"
+      ],
+      "topics": [
+        "ai"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s06-ce9384dd.jpg",
+        "credit": "Kilde: Los Angeles Times",
+        "alt": "Anthropics topchef Dario Amodei går over en scene.",
+        "sourceUrl": "https://www.latimes.com/business/story/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
+        "origin": "coverage",
+        "fingerprint": "a1a9695c9c2d58522969a49c5c2c5c5a6969a41c5c2c2c5a6ccca4341c2c2c5acc4426b65e2e2eac8446a6325e27562e",
+        "lookedAt": "a1a9695c9c2d58522969a49c5c2c5c5a6969a41c5c2c2c5a6ccca4341c2c2c5acc4426b65e2e2eac8446a6325e27562e",
+        "originalUrl": "https://ca-times.brightspotcdn.com/dims4/default/a8c3e71/2147483647/strip/true/crop/7035x3693+0+499/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F68%2Fff%2F743b14ca4f60b1a3b8fca12a573e%2Fcode-with-claude-conference-08203.jpg",
+        "focus": {
+          "x": 0.721,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
+          "fingerprint": "130145946c6d2fa7255265926a6d6faf21d2a592e8ee6faf499224934dcd4e6f99064611c84cce4f3166c5999cc5c6cb",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "headline": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publisher": "OpenAI",
+      "section": "AI og sikkerhed",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Ny cybersikkerhedsmodel til sårbarhedsforskning og reverse engineering, med tidlig adgang til udvalgte partnere.",
+      "entities": [
+        "OpenAI"
+      ],
+      "topics": [
+        "ai",
+        "cybersikkerhed"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s07-713e2e6b.jpg",
+        "credit": "Kilde: OpenAI",
+        "alt": "To OpenAI-medarbejdere, en med firmaets logo på trøjen, arbejder i virksomhedens kontor.",
+        "sourceUrl": "https://openai.com/about",
+        "origin": "source",
+        "fingerprint": "e0ded6e8e9ec37a7f2dedef9c9ec65673f9bbf4ccdece477bf9ffeddcccce4f73dad7ad4cc8866e65f6ed595ce4a65e6",
+        "lookedAt": "e0ded6e8e9ec37a7f2dedef9c9ec65673f9bbf4ccdece477bf9ffeddcccce4f73dad7ad4cc8866e65f6ed595ce4a65e6",
+        "originalUrl": "https://images.ctfassets.net/kftzwdyauwt9/2ROfAZ7SlUiikj2Hp98LS0/7e71fd438017ce9cebe46fdce580bb04/stangel-2022-1534.webp?w=3840&q=90&fm=webp",
+        "focus": {
+          "x": 0.1,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/9b750b69-9cb0-7359-2a8b-c7268181fadf.f8b6a317.png",
+          "fingerprint": "696313169717332569135716171733124951171313177539d191171313175575b0161747031716f6341617dc4d179616",
+          "reason": "chart-or-text-card"
+        }
+      ]
+    },
+    {
+      "text": "Google brings its Antigravity coding app to phones, but not to Europe",
+      "headline": "Google brings its Antigravity coding app to phones, but not to Europe",
+      "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+      "publisher": "The Next Web",
+      "section": "AI og EU",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Googles AI-kodningsapp Antigravity lanceres på Android og iOS, men ikke i EØS, Storbritannien eller Schweiz.",
+      "entities": [
+        "Google"
+      ],
+      "topics": [
+        "ai",
+        "eu"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s08-997b7dc2.jpg",
+        "credit": "Foto: Justin Sullivan/Getty Images",
+        "alt": "Googles topchef Sundar Pichai (arkivfoto).",
+        "sourceUrl": "https://techcrunch.com/2025/07/11/windsurfs-ceo-goes-to-google-openais-acquisition-falls-apart/",
+        "origin": "coverage",
+        "fingerprint": "191c3c193c646f461c3c3c183c6647471c3c3c1c3c66c5c7363e3c1c3a76c7c7363e3e1c3a76d6973e3a361c3df3d296",
+        "lookedAt": "191c3c193c646f461c3c3c183c6647471c3c3c1c3c66c5c7363e3c1c3a76c7c7363e3e1c3a76d6973e3a361c3df3d296",
+        "originalUrl": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-1147600063.jpg?resize=1200,817",
+        "focus": {
+          "x": 0.545,
+          "y": 0.714
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://media.thenextweb.com/2026/12/google-antigravity-mobile-app-two-phones-code-review.jpg",
+          "fingerprint": "cc2b1f46575333314b339ec252d3333369379ec3d2937373ab2e95d3f39191712b3795d1c3b3b1f10b36b691c3b33030",
+          "reason": "screen-text"
+        },
+        {
+          "url": "https://media.thenextweb.com/2026/12/atal-setu-mumbai-trans-harbour-link-bay.avif",
+          "fingerprint": "ff7f372b3f2d885eef7f77175e350891ff7f37255ef70800ef737703def64c09fb736304bfda768975f36a057ddbf7f6",
+          "reason": "off-topic"
+        },
+        {
+          "url": "https://media.thenextweb.com/2026/12/neel-nanda-portrait-floral-hoodie.avif",
+          "fingerprint": "316c6c93332b0e86646c6a1b712b0e8e646ce83b716b1b8ece4e693972615dafceec3d39f165551fcf663879f0e0c494",
+          "reason": "wrong-person"
+        },
+        {
+          "url": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.avif",
+          "fingerprint": "f0e8dc988090f8f8f0ec9c8ca0a0f8f8fcec8ca4a4a088e8ecac2c24242408e8ec2e2e24246658c86e4f2e262652da58",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "text": "Constitutional Court to Hold Justices' Meeting Today; Chief Justice Cho Hee-dae to Submit Response",
+      "headline": "Constitutional Court to Hold Justices' Meeting Today; Chief Justice Cho Hee-dae to Submit Response",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901916",
+      "publisher": "SBS News",
+      "section": "Sydkorea",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "summary": "Cho Hee-daes forsvarere afviste alle seks rigsretsgrunde og kalder sagen magtmisbrug; forfatningsdommerne mødtes samme dag om sagen.",
+      "entities": [
+        "Cho Hee-dae",
+        "Sydkoreas Forfatningsdomstol"
+      ],
+      "topics": [
+        "sydkorea",
+        "geopolitik"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s09-352e143d.jpg",
+        "credit": "Kilde: SBS News",
+        "alt": "Constitutional Court to Hold Justices' Meeting Today; Chief Justice Cho Hee-dae to Submit Response",
+        "sourceUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008901916",
+        "origin": "article",
+        "fingerprint": "1e0e0e0c4cce8e338e8e8e0c4ccc8f310e8e8e84cccdcd311d0f8f05c6cd4d6f0f0f0d169696958d0f2f1d0696969696",
+        "lookedAt": "1e0e0e0c4cce8e338e8e8e0c4ccc8f310e8e8e84cccdcd311d0f8f05c6cd4d6f0f0f0d169696958d0f2f1d0696969696",
+        "originalUrl": "https://img.sbs.co.kr/newimg/news/20261221/202251880_1280.jpg",
+        "focus": {
+          "x": 0.438,
+          "y": 0.696
+        }
+      }
+    },
+    {
+      "text": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
+      "headline": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+      "publisher": "Yahoo Finance",
+      "section": "Finans",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "Nvidia faldt 4% i førhandel, mens chipaktier trak sig tilbage efter Kongressens nye eksportlov.",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "topics": [
+        "ai",
+        "finans"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/s10-c05a6228.jpg",
+        "credit": "Foto: Getty Images / CNBC",
+        "alt": "Børsmægler ved skærme på New York Stock Exchange's handelsgulv.",
+        "sourceUrl": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+        "origin": "coverage",
+        "fingerprint": "63324ecb494811873b5acbcb49c8b0057b5bcb8bcdccb8305bdb8989cccc283ab9c9090d4ccc4c39b80b0c0c8c9e4cec",
+        "lookedAt": "63324ecb494811873b5acbcb49c8b0057b5bcb8bcdccb8305bdb8989cccc283ab9c9090d4ccc4c39b80b0c0c8c9e4cec",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108575663-1797878587893-gettyimages-2310393675-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080",
+        "focus": {
+          "x": 0.2,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://s.yimg.com/lo/mysterio/api/bee2da484b618c1514fbbae60c844790d63e9f85badb0d9aedd3efd03ad48453/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2025-12%2Fcde934d0-d445-11f0-b3fe-af4387a1faf1",
+          "fingerprint": "1a03311e414c4d2d0b03701fc14c4c4c0b41780f81cccc4c09e07c0f818ccccc81e07f0f00848c8cc0fc1f2308800e0e",
+          "reason": "off-topic"
+        }
+      ]
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "attentatets-regnskab",
+    "title": "Attentatets regnskab",
+    "thesis": "Et vellykket attentat på en enevældig hersker rykker landet mod demokrati; på en demokrat intet.",
+    "horizon": "Næste store, forhåndsregistrerede gennemgang af attentatdatasættet",
+    "body": [
+      "Et datasæt af attentatforsøg 1875-2004 bruger tilfældigt held: individet vejer tungt under enevælde og forsvinder under stærke institutioner."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis et nyere, bredere datasæt over attentatforsøg finder samme institutionelle effekt uanset offerets magtform.",
+    "topics": [
+      "historie",
+      "politisk-teori"
+    ],
+    "claims": [
+      {
+        "text": "Et datasæt over attentatforsøg på statsledere 1875-2004 finder, at succesfulde attentater på enevældige herskere giver vedvarende skift mod demokrati, mens attentater på demokratiske ledere ikke påvirker institutionerne",
+        "sourceUrls": [
+          "https://www.nber.org/system/files/working_papers/w13102/w13102.pdf"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hit or Miss? The Effect of Assassinations on Institutions and War",
+        "publisher": "NBER",
+        "url": "https://www.nber.org/system/files/working_papers/w13102/w13102.pdf",
+        "publishedAt": "2009-06-01T00:00:00.000Z",
+        "kind": "primary"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-isaacson-cwt299",
+      "tier": "featured",
+      "mode": "listen",
+      "kind": "podcastinterview",
+      "status": "new",
+      "title": "Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI (Ep. 299)",
+      "creator": "Tyler Cowen, med Walter Isaacson",
+      "provider": "Conversations with Tyler",
+      "url": "https://conversationswithtyler.com/episodes/walter-isaacson/",
+      "availability": "Gratis som tekst, lyd og video på conversationswithtyler.com, udgivet 16. december 2026",
+      "description": "Tyler Cowen interviewer Walter Isaacson, biograf for Einstein, da Vinci, Franklin og Musk, om hvorfor eftertiden vil huske teknologer frem for politikere, og om sammenhængen mellem geni og selvdestruktion hos hans biograferede.",
+      "topics": [
+        "ai",
+        "teknologi",
+        "historie"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-22/r01-4862c264.jpg",
+        "credit": "Conversations with Tyler / Mercatus Center",
+        "alt": "Walter Isaacson i samtale med Tyler Cowen",
+        "sourceUrl": "https://conversationswithtyler.com/episodes/walter-isaacson/",
+        "originalUrl": "https://conversationswithtyler.com/wp-content/uploads/2026/11/CWT-314-WalterIsaacson-header-2000x874.png",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec-sep-intldistjustice",
+      "tier": "short",
+      "mode": "read",
+      "kind": "encyclopediaentry",
+      "status": "available",
+      "title": "International Distributive Justice",
+      "provider": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/international-justice/",
+      "topics": [
+        "filosofi",
+        "politisk-teori"
+      ],
+      "isFeatured": false,
+      "note": "Findes hos Stanford Encyclopedia of Philosophy."
+    },
+    {
+      "id": "rec-nber-w36164",
+      "tier": "short",
+      "mode": "read",
+      "kind": "workingpaper",
+      "status": "new",
+      "title": "Artificial Intelligence and the Brave New World in Finance",
+      "creator": "Markus K. Brunnermeier",
+      "provider": "NBER",
+      "url": "https://www.nber.org/papers/w36164",
+      "note": "Ny NBER-artikel om, hvorfor agentisk AI er kvalitativt anderledes end tidligere teknologiske spring i finanssektoren.",
+      "topics": [
+        "ai",
+        "finans"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-epoch-distillation",
+      "tier": "short",
+      "mode": "read",
+      "kind": "researchreport",
+      "status": "new",
+      "title": "Evidence of distillation in AI models' outputs",
+      "creator": "Epoch AI",
+      "provider": "Epoch AI",
+      "url": "https://epochai.substack.com/p/evidence-of-distillation-in-ai-models",
+      "note": "Sammenligner skrivemønstre i 131 modeller og finder, at Kimi K3 og GLM-5.3 ligner Claude Fable 5 mere, end tilfældigt ville tilsige.",
+      "topics": [
+        "ai",
+        "kina"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-willison-claude56",
+      "tier": "short",
+      "mode": "read",
+      "kind": "blogpost",
+      "status": "new",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "creator": "Simon Willison",
+      "provider": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "note": "Praktisk gennemgang af de nye Claude-modeller og af bagsiden: Anthropics nye forskningsrestriktion rammer uafhængige forskere.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-netflix-basquiat",
+      "tier": "short",
+      "mode": "watch",
+      "kind": "documentary",
+      "status": "available",
+      "title": "Jean-Michel Basquiat",
+      "creator": "Quinn Whitney Wilson, Viridiana Lieberman",
+      "provider": "Netflix",
+      "url": "https://www.netflix.com/tudum/articles/jean-michel-basquiat-release-date-news",
+      "availability": "Streamer globalt på Netflix siden 11. december 2026",
+      "note": "Første familie-autoriserede dokumentar om Basquiat, med ukendt arkivmateriale; vandt redigeringsprisen på Tribeca 2026.",
+      "topics": [
+        "kunst",
+        "film"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-20vc-startupawards",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "podcastepisode",
+      "status": "new",
+      "title": "20VC: The 2026 Startup Awards: Best Founder, Best Investor, Biggest Comeback, Biggest Surprise of the Year",
+      "creator": "Harry Stebbings",
+      "provider": "The Twenty Minute VC (20VC)",
+      "url": "https://thetwentyminutevc.libsyn.com/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year",
+      "availability": "Udgivet 22. december 2026, frit tilgængelig podcast",
+      "note": "Årets 20VC-prisshow: bedste grundlægger, bedste investor, comeback og overraskelse.",
+      "topics": [
+        "venturekapital",
+        "ai"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 85,
+    "freshness": 78,
+    "novelty": 72,
+    "perspectiveBalance": 75,
+    "render": 100
+  }
+}

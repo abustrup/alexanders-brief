@@ -1,0 +1,999 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2026-12-15-full",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T05:30:00.000Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief",
+  "dek": "Mandag den 15. december 2026",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-deepseek-v41-2026-12-15",
+      "eventKey": "deepseek-v4-1-flash-1214-huawei-nvidia-2026-12",
+      "materialFacts": [
+        "DeepSeek-V4.1-Flash-1214 udgivet 14. december 2026 under MIT-licens",
+        "Trænet på en blanding af Huaweis Ascend 950DT-chips og unavngivne Nvidia-GPU'er",
+        "Terminal-Bench 4.1-score steg fra 39,2 til 61,1"
+      ],
+      "section": "AI og chips",
+      "headline": "DeepSeek trains its newest model on Huawei Ascend and Nvidia chips",
+      "primarySourceUrl": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214",
+      "subheadline": "Første gang DeepSeek bekræfter, at selve træningen kørte delvist på kinesiske Huawei-chips.",
+      "body": [
+        "DeepSeek udgav mandag model V4.1-Flash-1214 gratis under MIT-licens og oplyste, at træningen kørte på en blanding af Huaweis Ascend 950DT-chips og unavngivne Nvidia-GPU'er. Scoren på Terminal-Bench 4.1 steg fra 39,2 til 61,1."
+      ],
+      "whyItMatters": "Kan kinesiske chips dele træningsbyrden med Nvidia, svækker det en antagelse bag amerikansk eksportkontrol.",
+      "analysis": "DeepSeek lovede før mere, end chippene holdt: et forsøg på ren Huawei-træning ramte dårlige chips og software.",
+      "counterpoint": "The Register: fordelingen oplyses ikke -- DeepSeek er nok fortsat mest afhængig af Nvidia.",
+      "topics": [
+        "ai",
+        "kina",
+        "teknologi",
+        "halvledere"
+      ],
+      "entities": [
+        "DeepSeek",
+        "Huawei",
+        "Nvidia",
+        "Kina"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 78,
+        "novelty": 80,
+        "sourceQuality": 75,
+        "contrast": 85
+      },
+      "claims": [
+        {
+          "text": "DeepSeek-V4.1-Flash-1214 blev udgivet 14. december 2026 og er trænet på en blanding af Huaweis Ascend 950DT-chips og unavngivne Nvidia-GPU'er.",
+          "sourceUrls": [
+            "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "DeepSeek oplyser ikke hvilke Nvidia-chips der er brugt, eller fordelingen mellem Nvidia og Huawei i træningen.",
+          "sourceUrls": [
+            "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "DeepSeek trains its newest model on Huawei Ascend and Nvidia chips",
+          "publisher": "The Next Web",
+          "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214",
+          "publishedAt": "2026-12-14T12:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/2026/12/14/deepseek_nvidia_huawei/",
+          "publishedAt": "2026-12-14T15:00:00.000Z",
+          "kind": "analysis"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/01-0547a49c.jpg",
+        "credit": "Kilde: The Next Web",
+        "alt": "DeepSeek trains its newest model on Huawei Ascend and Nvidia chips",
+        "sourceUrl": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214",
+        "origin": "article",
+        "fingerprint": "63e3232773534b7f610d2525f1d905fd65052525f1f105fd651e6566a9f18506059b6465a9b924a3221a65e76870a4a4",
+        "lookedAt": "63e3232773534b7f610d2525f1d905fd65052525f1f105fd651e6566a9f18506059b6465a9b924a3221a65e76870a4a4",
+        "originalUrl": "https://media.thenextweb.com/2026/11/deepseek-app-new-chat-screen-smartphone-1920.jpg",
+        "focus": {
+          "x": 0.476,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": "story-openai-skydive-2026-12-15",
+      "eventKey": "openai-skydive-launch-2026-12",
+      "materialFacts": [
+        "Lanceret 14. december 2026 i ChatGPT-appen til Mac",
+        "17-26 gange hurtigere reaktionstid end tidligere computerbrug",
+        "Kun til Pro/Business Premium på macOS; Pro ikke tilgængelig i EØS, UK, Schweiz endnu"
+      ],
+      "section": "AI og teknologi",
+      "headline": "Meet Skydive",
+      "primarySourceUrl": "https://openai.com/index/meet-skydive/",
+      "subheadline": "ChatGPT kan nu betjene din Mac i realtid via tale eller tekst.",
+      "body": [
+        "OpenAI lancerede mandag Skydive: ChatGPT ser skærmen som en videostrøm og styrer computeren via tale eller tekst, 17-26 gange hurtigere end tidligere computerbrug. Opgavetiden faldt fra 11 til 2 minutter i egne tests. Kun Pro/Business Premium på macOS; EU, UK og Schweiz mangler endnu Pro-adgang."
+      ],
+      "whyItMatters": "Hurtigere, stemmestyret computerbrug flytter ChatGPT fra svar til handlinger udført på brugerens vegne.",
+      "analysis": "Begrænsningen til de dyreste abonnementer viser, at beregningskraften stadig er den reelle flaskehals.",
+      "topics": [
+        "ai",
+        "teknologi",
+        "usa"
+      ],
+      "entities": [
+        "OpenAI",
+        "ChatGPT"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 60,
+        "novelty": 70,
+        "sourceQuality": 85,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Skydive er 17-26 gange hurtigere end OpenAIs tidligere computerbrugsfunktion og kun tilgængelig for Pro/Business Premium på macOS, med geografiske begrænsninger.",
+          "sourceUrls": [
+            "https://openai.com/index/meet-skydive/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Meet Skydive",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/",
+          "publishedAt": "2026-12-14T18:00:00.000Z",
+          "kind": "primary"
+        },
+        {
+          "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+          "publisher": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+          "publishedAt": "2026-12-14T20:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/02-a47699f1.jpg",
+        "credit": "Kilde: OpenAI",
+        "alt": "The ChatGPT sidebar showing the Skydive icon and its Open Skydive tooltip.",
+        "sourceUrl": "https://openai.com/index/meet-skydive/",
+        "origin": "article",
+        "fingerprint": "82c0126169b09818c0c01261e971181840401271c8f0321c403012c0c4d43318008003d0aca4733801800190aaaab031",
+        "lookedAt": "82c0126169b09818c0c01261e971181840401271c8f0321c403012c0c4d43318008003d0aca4733801800190aaaab031",
+        "originalUrl": "https://images.ctfassets.net/kftzwdyauwt9/2LaaQFnFdEFT1Zd8U65sKK/8fed9d66c4e8fb2bf42c392b73e89992/skydive-chatgpt-entry-point.png?w=2048&q=90&fm=webp",
+        "focus": {
+          "x": 0.491,
+          "y": 0.943
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+          "fingerprint": "00b04c9696ccf0e080704c96b6ccf0f050e8ceb6b2cce8f0b04c8eb2b296ecf0304e96333396ccf2489e333331338e69",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png",
+          "fingerprint": "8c494d96964d8d5e0ccd8f1e97cd0e0f0dcd963a97cf860e8c9c072b338786069c1623293bb78ea79e236b6d69330627",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "id": "story-g20-india-trade-2026-12-15",
+      "eventKey": "g20-india-us-trade-deal-2026-12",
+      "materialFacts": [
+        "Underskrevet 14. december 2026 ved G20-topmødet i Miami",
+        "Indien køber amerikanske varer for over 500 mia. dollar over fem år",
+        "Indiske varer får 17 pct. told; ingen fuld aftaletekst offentliggjort endnu"
+      ],
+      "section": "Handel og geopolitik",
+      "headline": "US and India announce trade deal at G20 summit",
+      "primarySourceUrl": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+      "subheadline": "Trump og Modi underskrev en foreløbig aftale om indiske indkøb for over 500 mia. dollar.",
+      "body": [
+        "Trump og Modi underskrev søndag i Miami en foreløbig aftale: Indien køber amerikanske varer, herunder Boeing-fly, for over 500 mia. dollar over fem år mod en toldsats på 17 pct. og lettere adgang for tekstiler og diamanter. Det Hvide Hus har ikke offentliggjort en fuld tekst endnu."
+      ],
+      "whyItMatters": "En aftale i den størrelse ville være blandt de største nogensinde og flytte indisk import væk fra andre leverandører.",
+      "analysis": "Den manglende tekst tyder på, at det reelt er en hensigtserklæring solgt som en afsluttet aftale.",
+      "topics": [
+        "usa",
+        "handel",
+        "industripolitik"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Narendra Modi",
+        "USA",
+        "Indien"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 70,
+        "novelty": 68,
+        "sourceQuality": 78,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Indien forpligter sig til at købe amerikanske varer for over 500 mia. dollar over fem år mod en toldsats på 17 pct.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "US and India announce trade deal at G20 summit",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+          "publishedAt": "2026-12-14T16:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/03-bdc852bb.jpg",
+        "credit": "Foto: AFP / Al Jazeera",
+        "alt": "US and India announce trade deal at G20 summit",
+        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+        "origin": "article",
+        "fingerprint": "39a5b599b9b99a4c34aab5b9a9a91ace222ab23929a9195a63613238296d381b4961312c2c6c6c38ca52716c6c6cec6c",
+        "lookedAt": "39a5b599b9b99a4c34aab5b9a9a91ace222ab23929a9195a63613238296d381b4961312c2c6c6c38ca52716c6c6cec6c",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b205bd6e750-1797282774.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.889,
+          "y": 0.85
+        }
+      }
+    },
+    {
+      "id": "story-denmark-drones-2026-12-15",
+      "eventKey": "denmark-drone-tank-investment-shift-2026-12",
+      "materialFacts": [
+        "Præsenteret 9. december 2026 af forsvarsminister Jeppe Bruus og forsvarschef Michael Hyldgaard",
+        "Flere midler til droner, ubemandede køretøjer og elektronisk krigsførelse",
+        "Færre midler til yderligere Leopard-kampvogne end tidligere planlagt"
+      ],
+      "section": "Forsvar",
+      "headline": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
+      "primarySourceUrl": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
+      "subheadline": "Danmark dropper flere kampvogne til fordel for angrebsdroner og elektronisk krigsførelse.",
+      "body": [
+        "Bruus og forsvarschef Hyldgaard præsenterede en justeret plan: flere midler til angrebsdroner, minerydningsrobotter, elektronisk krigsførelse og søbårne droner som Orca -- færre til yderligere Leopard-kampvogne, begrundet med erfaringerne fra Ukraine."
+      ],
+      "whyItMatters": "Det er en reel prioriteringsændring -- færre kampvogne betyder en anden kampmetode for hæren.",
+      "analysis": "Skiftet følger samme logik som flere NATO-lande efter Ukraine: billige, tabelige systemer frem for få dyre platforme.",
+      "topics": [
+        "danmark",
+        "forsvar",
+        "teknologi"
+      ],
+      "entities": [
+        "Danmark",
+        "Jeppe Bruus",
+        "Michael Hyldgaard",
+        "Forsvarsministeriet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 66,
+        "decisionValue": 62,
+        "novelty": 60,
+        "sourceQuality": 72,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Danmark omlægger investeringer mod droner, ubemandede køretøjer og elektronisk krigsførelse og nedprioriterer yderligere kampvogne, annonceret 9. december 2026.",
+          "sourceUrls": [
+            "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
+          "publisher": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
+          "publishedAt": "2026-12-09T10:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Denmark Prioritizes Drones Over Heavy Armor in Spending Shift",
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/09/denmark-prioritizes-drones-spending-shift/",
+          "publishedAt": "2026-12-09T12:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/04-4ea15b24.jpg",
+        "credit": "Kilde: Breaking Defense",
+        "alt": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
+        "sourceUrl": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/",
+        "origin": "article",
+        "fingerprint": "59b7307a269d7c584eb1b0db661bfc59ceb039db471b9cac67b0b9eb435b9ebe633038efd399b8be60309ce3859d28b6",
+        "lookedAt": "59b7307a269d7c584eb1b0db661bfc59ceb039db471b9cac67b0b9eb435b9ebe633038efd399b8be60309ce3859d28b6",
+        "originalUrl": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/07/2411_denmark-mod-mq-9b-seaguardian-2_a2-594x420mm_l16062-2025-artikel2-e1753280407520.jpg",
+        "focus": {
+          "x": 0.711,
+          "y": 0.268
+        }
+      }
+    },
+    {
+      "id": "story-denmark-visa-2026-12-15",
+      "eventKey": "denmark-eu-russia-visa-dispute-2026-12",
+      "materialFacts": [
+        "Striden blev offentlig 14. december 2026 ved et EU-udenrigsministermøde",
+        "Danmark fik ikke visumforslaget med i EU's 22. sanktionspakke, vedtaget 11. december",
+        "Finland, Sverige og de baltiske lande støtter Danmarks linje; Italien modsætter sig"
+      ],
+      "section": "Sikkerhed",
+      "headline": "Denmark and Italy butt heads over visa ban for Russian tourists",
+      "primarySourceUrl": "https://www.euronews.com/2026/12/14/denmark-and-italy-butt-heads-over-visa-ban-for-russian-tourists",
+      "subheadline": "Danmark vil stoppe turistvisum til russere i Schengen; Italien kalder det en fejlslutning.",
+      "body": [
+        "Udenrigsminister Lars Løkke Rasmussen vil forbyde turistvisum til russere i EU og kalder det et paradoks, at de rejser frit, mens Moskva saboterer. Italiens Antonio Tajani afviser forbuddet: 'Turister er ikke alle spioner.' Forslaget kom ikke med i sanktionspakken fra 11. december."
+      ],
+      "whyItMatters": "Uenigheden viser en splittelse i EU om, hvor langt Ruslands-sanktioner skal ramme civilbefolkningen.",
+      "analysis": "Sidste års 477.478 Schengen-visa til russere, mest til Italien og Spanien, forklarer noget af modstanden.",
+      "topics": [
+        "danmark",
+        "eu",
+        "sikkerhed"
+      ],
+      "entities": [
+        "Danmark",
+        "Italien",
+        "Lars Løkke Rasmussen",
+        "Antonio Tajani",
+        "EU"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 55,
+        "novelty": 62,
+        "sourceQuality": 70,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Danmark fik ikke et EU-dækkende turistvisumforbud mod russere med i den 22. sanktionspakke (vedtaget 11. december); Italien modsætter sig forslaget.",
+          "sourceUrls": [
+            "https://www.euronews.com/2026/12/14/denmark-and-italy-butt-heads-over-visa-ban-for-russian-tourists"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Denmark and Italy butt heads over visa ban for Russian tourists",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/denmark-and-italy-butt-heads-over-visa-ban-for-russian-tourists",
+          "publishedAt": "2026-12-14T11:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Denmark pushes for Russian visa restrictions in new EU sanctions package",
+          "publisher": "The Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-10/news/round-up/denmark-pushes-for-russian-visa-restrictions-in-new-eu-sanctions-package/",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/05-e0eb2a48.jpg",
+        "credit": "Kilde: Saudi Gazette",
+        "alt": "Italiens udenrigsminister Antonio Tajani gestikulerer under et interview",
+        "sourceUrl": "https://saudigazette.com.sa/article/666959/world/denmark-and-italy-clash-over-visa-curbs-for-russian-tourists",
+        "origin": "coverage",
+        "fingerprint": "99393931b6b6b39f183838343ae2b2bb38782c303b63923378786c323d6b8b7b5a6a66327de56b6bd9ce777174e4e169",
+        "lookedAt": "99393931b6b6b39f183838343ae2b2bb38782c303b63923378786c323d6b8b7b5a6a66327de56b6bd9ce777174e4e169",
+        "originalUrl": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/14/2809594.webp",
+        "focus": {
+          "x": 0.414,
+          "y": 0.571
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://images.euronews.com/articles/stories/10/03/38/96/1200x675_cmsv2_0a81c434-a64d-5f82-a769-7226e8434d63-10033896.jpg",
+          "fingerprint": "cc898c41c1636361cc0d86d4c141e161cc0c8ed0884ac1e54cae9a9288cac9e0ae8b139058c9cdc04ba91a10554d4448",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "story-lilly-foundayo-2026-12-15",
+      "eventKey": "fda-approves-lilly-foundayo-type2-diabetes-2026-12",
+      "materialFacts": [
+        "FDA-godkendelse 11. december 2026 til type 2-diabetes",
+        "52-ugers forsøg: HbA1c-fald på 1,9 procentpoint mod 1,5 for Ozempic-tabletten",
+        "Bygger på fem fase 3-forsøg"
+      ],
+      "section": "Sundhed",
+      "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "primarySourceUrl": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "subheadline": "Foundayo-tabletten slog Novo Nordisks Ozempic-pille i et direkte forsøg.",
+      "body": [
+        "FDA godkendte 11. december Eli Lillys GLP-1-tablet Foundayo (orforglipron) til type 2-diabetes, baseret på fem fase 3-forsøg. I et 52-ugers forsøg sænkede den HbA1c med 1,9 procentpoint mod 1,5 for Novo Nordisks Ozempic-tablet og kan tages uden faste."
+      ],
+      "whyItMatters": "Godkendelsen udvider GLP-1-markedet fra fedme til den langt større gruppe af type 2-diabetikere.",
+      "analysis": "At en amerikansk tablet slår den danske konkurrent direkte, er et datapunkt i et marked, hvor Novo Nordisk har haft forspring.",
+      "topics": [
+        "sundhed",
+        "medicin",
+        "usa"
+      ],
+      "entities": [
+        "Eli Lilly",
+        "FDA",
+        "Novo Nordisk"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 55,
+        "novelty": 58,
+        "sourceQuality": 75,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "FDA godkendte 11. december 2026 Foundayo til type 2-diabetes; i et head-to-head-forsøg sænkede det HbA1c med 1,9 procentpoint mod 1,5 for Ozempic-tabletten.",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+            "https://www.endocrinologyadvisor.com/news/fda-approves-foundayo-orforglipron-type-2-diabetes/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+          "publishedAt": "2026-12-11T14:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Oral GLP-1 Foundayo Gains FDA Approval for Type 2 Diabetes",
+          "publisher": "Endocrinology Advisor",
+          "url": "https://www.endocrinologyadvisor.com/news/fda-approves-foundayo-orforglipron-type-2-diabetes/",
+          "publishedAt": "2026-12-11T17:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/06-5cb75a30.jpg",
+        "credit": "Foto: Getty Images / CNBC",
+        "alt": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+        "sourceUrl": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+        "origin": "article",
+        "fingerprint": "0c30468e0e8b9b360c2006860f0b9bb3180187960f0b9b9b300187130f0f299b6007970b0f4d0d29c10713090d954c4c",
+        "lookedAt": "0c30468e0e8b9b360c2006860f0b9bb3180187960f0b9b9b300187130f0f299b6007970b0f4d0d29c10713090d954c4c",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&w=1920&h=1080",
+        "focus": {
+          "x": 0.729,
+          "y": 0.043
+        }
+      }
+    },
+    {
+      "id": "story-serbia-explosion-2026-12-15",
+      "eventKey": "serbia-prva-iskra-explosives-factory-blast-2026-12",
+      "materialFacts": [
+        "Eksplosioner 13. december 2026 på våbenfabrikken Prva Iskra i Barič",
+        "Mindst 14 dræbt, over 1.700 sårede",
+        "Separat brand samme dag på køretøjsfabrik i Kragujevac øger sabotagemistanke"
+      ],
+      "section": "Europa",
+      "headline": "At least 14 killed, more than 1,700 injured after huge blasts at explosives factory in Serbia, officials say",
+      "primarySourceUrl": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+      "subheadline": "Myndighederne undersøger sabotage efter eksplosioner på en serbisk våbenfabrik.",
+      "body": [
+        "Flere eksplosioner ramte lørdag fabrikken Prva Iskra i Barič ved Beograd. Mindst 14 døde, over 1.700 sårede, tusinder hjemløse. Minister Bratislav Gašić siger alle årsager undersøges, 'inklusive sabotage'. Samme dag brændte en køretøjsfabrik i Kragujevac."
+      ],
+      "whyItMatters": "Sabotagemistanke mod to anlæg samme dag rejser spørgsmål om forsvarsindustriens sårbarhed.",
+      "analysis": "Myndighederne peger på et sprængstoflager som udløser af en kædereaktion -- lagrene ligger tæt på beboede områder.",
+      "topics": [
+        "europa",
+        "sikkerhed",
+        "katastrofe"
+      ],
+      "entities": [
+        "Serbien",
+        "Prva Iskra",
+        "Bratislav Gašić"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 72,
+        "decisionValue": 40,
+        "novelty": 70,
+        "sourceQuality": 78,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Mindst 14 dræbt og over 1.700 sårede ved eksplosioner på våbenfabrikken Prva Iskra i Barič 13. december; myndighederne undersøger sabotage.",
+          "sourceUrls": [
+            "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+            "https://www.usnews.com/news/world/articles/2026-12-14/recovery-starts-and-questions-swirl-in-serbia-after-munitions-factory-blasts-kill-14"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "At least 14 killed, more than 1,700 injured after huge blasts at explosives factory in Serbia, officials say",
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "publishedAt": "2026-12-14T09:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Deliberate or Accidental? Serbian Officials Probe Devastating Munitions Factory Blast",
+          "publisher": "U.S. News & World Report",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-14/recovery-starts-and-questions-swirl-in-serbia-after-munitions-factory-blasts-kill-14",
+          "publishedAt": "2026-12-14T13:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/07-05cddf3e.jpg",
+        "credit": "Kilde: CBS News",
+        "alt": "At least 14 killed, more than 1,700 injured after huge blasts at explosives factory in Serbia, officials say",
+        "sourceUrl": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+        "origin": "article",
+        "fingerprint": "d6fcb3e5e9e1091ec6be23e4e9e5c91dde7c63e4c9f4cc19bf6463e6cc70e4187c6253c684b8e6ccd2c2f3ce8638e3c2",
+        "lookedAt": "d6fcb3e5e9e1091ec6be23e4e9e5c91dde7c63e4c9f4cc19bf6463e6cc70e4187c6253c684b8e6ccd2c2f3ce8638e3c2",
+        "originalUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/1e62ba61-5e13-40a5-a65e-a029bbbc4ba4/thumbnail/1200x630/eeca5d4ab0d5b5ba95c4742075383123/ap26347547929769.jpg",
+        "focus": {
+          "x": 0.125,
+          "y": 0.761
+        }
+      }
+    },
+    {
+      "id": "story-china-quake-2026-12-15",
+      "eventKey": "china-gansu-earthquake-2026-12",
+      "materialFacts": [
+        "Jordskælv 14. december 2026 kl. 5:13 lokal tid i Huining, Gansu",
+        "Mindst 61 dræbt, over 6.300 huse beskadiget eller ødelagt",
+        "USGS målte magnitude 5,4, kinesiske myndigheder 5,8"
+      ],
+      "section": "Naturkatastrofe",
+      "headline": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+      "subheadline": "Jordskælv i kun 10 kilometers dybde ramte Gansu-provinsen mandag morgen.",
+      "body": [
+        "Jordskælvet ramte Huining i Gansu kl. 5:13 lokal tid, 10 km nede. USGS målte magnitude 5,4, Kina 5,8. Mindst 61 bekræftet døde, over 6.300 huse skadet eller ødelagt, og mindst 41 menes fanget i murbrokker, mens frost ned til minus 3 grader hæmmer redningsarbejdet."
+      ],
+      "whyItMatters": "Gansus løssaltede jord og tætte bebyggelse gør regionen særligt udsat selv ved moderate jordskælv.",
+      "analysis": "Forskellen i magnitude-tal er normal ved forskellige målemetoder og ændrer intet ved skadens omfang.",
+      "topics": [
+        "kina",
+        "katastrofe"
+      ],
+      "entities": [
+        "Kina",
+        "Gansu",
+        "Ningxia"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 25,
+        "novelty": 65,
+        "sourceQuality": 78,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Jordskælv i Gansu 14. december dræbte mindst 61 og beskadigede over 6.300 huse; USGS målte magnitude 5,4, kinesiske myndigheder 5,8.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+            "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable",
+          "publishedAt": "2026-12-14T08:00:00.000Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Deadly earthquake kills at least 61 in northwest China",
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/",
+          "publishedAt": "2026-12-14T10:00:00.000Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/08-62e2db2b.jpg",
+        "credit": "Foto: Chinese Emergency Management Ministry / AFP / Getty Images",
+        "alt": "Reddere fra Baiyin brandvæsen bærer en person væk fra et sammenstyrtet hus efter jordskælvet i det nordvestlige Kina",
+        "sourceUrl": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/",
+        "origin": "coverage",
+        "fingerprint": "26364d66f6f270c726754ce6f6b270d77671cce6f2b3f5f1f9d68ce373317574f296c4d3f37171f4b607c6d1d3f250f6",
+        "lookedAt": "26364d66f6f270c726754ce6f6b270d77671cce6f2b3f5f1f9d68ce373317574f296c4d3f37171f4b607c6d1d3f250f6",
+        "originalUrl": "https://cloudfront-us-east-1.images.arcpublishing.com/wapo/36ALFU4MP3L6NJMSXUH64DQ34E.jpg",
+        "focus": {
+          "x": 0.866,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2023/12/2023-12-19T022237Z_1200666653_RC2YZ4ASIRWP_RTRMADP_3_CHINA-QUAKE-1702975119.jpg?w=770&resize=770%2C513&quality=80",
+          "fingerprint": "78c898b8aa22331b58c89cf82a2b3313bc881c6a6b2b31336c9a3e69496b5161cc1a3c694d495159181c7cc8caccc9d0",
+          "reason": "off-topic"
+        },
+        {
+          "url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jvRW7.img",
+          "fingerprint": "001002531b9fcc8d10000b5b9393cecd8200911959a18f8c42a0195999219f8f8a20181a9928011f4808381818094031",
+          "reason": "chart-or-text-card"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "text": "'Gemini agent' in the Gemini app is a new continuous chat that proactively messages you",
+      "headline": "'Gemini agent' in the Gemini app is a new continuous chat that proactively messages you",
+      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+      "publisher": "9to5Google",
+      "section": "AI",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "Google lancerede en gratis, proaktiv AI-agent i Gemini-appen, der kan bruge Gmail, Kalender, Fotos og Google Pay; foreløbig kun i USA, Canada, Australien og Sydkorea.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ]
+    },
+    {
+      "text": "Apple delays Siri Recap and Live Rewind after reports of Apple Watch overhearing a little too much",
+      "headline": "Apple delays Siri Recap and Live Rewind after reports of Apple Watch overhearing a little too much",
+      "url": "https://www.digitaltrends.com/wearables/apple-delays-siri-recap-and-live-rewind-after-reports-of-apple-wach-overhearing-a-little-too-much/",
+      "publisher": "Digital Trends",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "summary": "Apple udskyder de to Siri-funktioner efter privatlivsbekymringer og undersøgelser fra statsadvokater i New Hampshire og Illinois.",
+      "topics": [
+        "teknologi"
+      ]
+    },
+    {
+      "text": "US to review China early-warning monitoring: report",
+      "headline": "US to review China early-warning monitoring: report",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869417",
+      "publisher": "Taipei Times",
+      "section": "Geopolitik",
+      "publishedAt": "2026-12-14T06:00:00.000Z",
+      "summary": "Et lovforslag i den amerikanske forsvarslov for 2027 vil pålægge efterretningstjenesterne at oprette en samlet taskforce for tidlig varsling om Kina og Taiwan.",
+      "topics": [
+        "usa",
+        "kina",
+        "taiwan"
+      ]
+    },
+    {
+      "text": "Vice premier discusses US tariffs, chips",
+      "headline": "Vice premier discusses US tariffs, chips",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416",
+      "publisher": "Taipei Times",
+      "section": "Geopolitik",
+      "publishedAt": "2026-12-14T06:00:00.000Z",
+      "summary": "Taiwans vicepremierminister drøftede amerikanske toldsatser og chipspørgsmål forud for et ventet fjerde Trump-Xi-møde.",
+      "topics": [
+        "taiwan",
+        "usa",
+        "halvledere"
+      ]
+    },
+    {
+      "text": "Funding rules tightened amid KMT's China visit issue",
+      "headline": "Funding rules tightened amid KMT's China visit issue",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869418",
+      "publisher": "Taipei Times",
+      "section": "Geopolitik",
+      "publishedAt": "2026-12-14T06:00:00.000Z",
+      "summary": "Taiwan Democracy Foundation strammer støtteregler efter en sag om et KMT-formandsbesøg i Kina.",
+      "topics": [
+        "taiwan",
+        "kina"
+      ]
+    },
+    {
+      "text": "RLAY Zovegalisib Response Rate Hits 75%, Accelerated Approval Path Eyed",
+      "headline": "RLAY Zovegalisib Response Rate Hits 75%, Accelerated Approval Path Eyed",
+      "url": "https://gurufocus.com/news/9255688/rlay-zovegalisib-response-rate-hits-75-accelerated-approval-path-eyed",
+      "publisher": "GuruFocus",
+      "section": "Sundhed",
+      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "summary": "Relay Therapeutics' zovegalisib viste 75 pct. volumetrisk respons i et fase 2-forsøg mod sjældne vaskulære anomalier.",
+      "topics": [
+        "sundhed"
+      ]
+    },
+    {
+      "text": "New package of EU sanctions on Russia",
+      "headline": "New package of EU sanctions on Russia",
+      "url": "https://www.eeas.europa.eu/eeas/new-package-eu-sanctions-russia-0_en",
+      "publisher": "European External Action Service (EEAS)",
+      "section": "EU",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "summary": "EU's 22. sanktionspakke forbyder visum til russiske soldater, rammer 71 skyggeflådeskibe og forlænger sanktionerne med 36 måneder.",
+      "topics": [
+        "eu",
+        "sikkerhed"
+      ]
+    },
+    {
+      "text": "Denmark orders Belgian FN Evolys ultralight machine guns to replace its US M60E6 in two calibers",
+      "headline": "Denmark orders Belgian FN Evolys ultralight machine guns to replace its US M60E6 in two calibers",
+      "url": "https://www.armyrecognition.com/news/army-news/2026/denmark-orders-belgian-fn-evolys-ultralight-machine-guns-to-replace-its-us-m60e6-in-two-calibers",
+      "publisher": "Army Recognition",
+      "section": "Forsvar",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "summary": "Danmark erstatter sit amerikanske M60E6-maskingevær med det 31-34 pct. lettere belgiske FN Evolys.",
+      "topics": [
+        "danmark",
+        "forsvar"
+      ]
+    },
+    {
+      "text": "Denmark invests 524 million DKK in defense research and technology",
+      "headline": "Denmark invests 524 million DKK in defense research and technology",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/denmark-invests-524-million-dkk-in-defense-research-and-technology/",
+      "publisher": "The Copenhagen Post",
+      "section": "Forsvar",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "summary": "Folketingets Finansudvalg godkendte 3. december en bevilling på 524 mio. kr. til dansk og europæisk forsvarsforskning.",
+      "topics": [
+        "danmark",
+        "forsvar"
+      ]
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "thukydids-faelde",
+    "title": "Thukydids fælde",
+    "thesis": "Thukydids fælde er ikke en naturlov om krig mellem stormagter, men et gennemsnit af 16 historiske sager, hvoraf fire endte uden krig.",
+    "horizon": "ingen frist -- afprøves ved Belfer Centers næste opdatering af sagslisten",
+    "body": [
+      "12 af 16 bruges som en lov. Det er et gennemsnit med fire undtagelser; politik, ikke fysik, afgør gruppen."
+    ],
+    "uncertainty": "Tesen er forkert, hvis en bredere, opdateret sagsliste viser krigsandelen klart over cirka 75 procent, eller hvis de fire fredelige sager deler en mekanisme, de 12 krigsfyldte mangler.",
+    "topics": [
+      "geopolitik",
+      "historie"
+    ],
+    "claims": [
+      {
+        "text": "Graham Allison: i 12 af 16 historiske sager, hvor en stigende magt har udfordret en etableret magt, blev resultatet krig; fire sager endte uden.",
+        "sourceUrls": [
+          "https://www.belfercenter.org/publication/thucydides-trap-are-us-and-china-headed-war"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Thucydides Trap: Are the U.S. and China Headed for War?",
+        "publisher": "Belfer Center for Science and International Affairs, Harvard Kennedy School",
+        "url": "https://www.belfercenter.org/publication/thucydides-trap-are-us-and-china-headed-war",
+        "publishedAt": "2015-09-24T00:00:00.000Z",
+        "kind": "primary"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-henrot-paper-planes",
+      "tier": "featured",
+      "mode": "experience",
+      "kind": "Udstilling",
+      "status": "timely",
+      "title": "Camille Henrot, Paper Planes",
+      "creator": "Camille Henrot",
+      "provider": "Copenhagen Contemporary",
+      "url": "https://copenhagencontemporary.org/en/camille-henrot",
+      "availability": "Til og med 31. december 2026, København",
+      "commitment": "60-90 min",
+      "description": "Henrots største skandinaviske soloudstilling samler ti års værker i maleri, skulptur, installation og film, med skandinavisk premiere på hendes nye film 'In the Veins'. Omdrejningspunktet er 'counterfactual thinking' som måde at håndtere tid, omsorg og økologisk krise på.",
+      "topics": [
+        "kunst",
+        "filosofi"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-15/r01-4acad0b5.jpg",
+        "credit": "Foto: David Stjernholm / Copenhagen Contemporary",
+        "alt": "Installationsview fra Camille Henrots udstilling Paper Planes på Copenhagen Contemporary",
+        "sourceUrl": "https://copenhagencontemporary.org/en/camille-henrot",
+        "originalUrl": "https://pub-9197c3231b124e16ba861d7731d9ca6c.r2.dev/Paper-Planes_Camille-Henrot_CC_001_Photo-by-David-Stjernholm-1400x937.webp",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec-ted-rawls",
+      "tier": "short",
+      "mode": "watch",
+      "kind": "Video-essay",
+      "status": "classic",
+      "title": "Beyond the veil – what rules would govern John Rawls's 'realistic Utopia'?",
+      "creator": "TED-Ed (instruktør Eoin Duffy, manus Joseph Lacey)",
+      "provider": "Aeon / TED-Ed",
+      "url": "https://aeon.co/videos/beyond-the-veil-what-rules-would-govern-john-rawlss-realistic-utopia",
+      "commitment": "6 min",
+      "topics": [
+        "filosofi"
+      ],
+      "isFeatured": false,
+      "note": "Findes hos Aeon / TED-Ed."
+    },
+    {
+      "id": "rec-interconnects-deepseek",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Essay",
+      "status": "new",
+      "title": "On China's open source AI trajectory",
+      "creator": "Nathan Lambert",
+      "provider": "Interconnects",
+      "url": "https://www.interconnects.ai/p/on-chinas-open-source-ai-trajectory",
+      "commitment": "12 min",
+      "note": "Lambert tvivler direkte på dagens DeepSeek/Huawei-historie -- det skarpeste modstykke til dagens lead, fra en der selv har besøgt de kinesiske labs.",
+      "topics": [
+        "ai",
+        "kina"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-neurips-top100",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Forskningsindeks",
+      "status": "new",
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "creator": "Latent Space & alphaXiv",
+      "provider": "Latent Space",
+      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+      "commitment": "20 min",
+      "note": "Filtrerbart indeks over 100 AI-papers forud for NeurIPS i Sydney -- en genvej til at vide, hvad der er værd at læse.",
+      "topics": [
+        "ai"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-cowen-roose",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "Samtale",
+      "status": "new",
+      "title": "My excellent Conversation with Kevin Roose",
+      "creator": "Tyler Cowen med Kevin Roose",
+      "provider": "Marginal Revolution",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html",
+      "commitment": "60 min",
+      "note": "Samtale om OpenAI, AI-labs og AGI med lyd, video og transskript.",
+      "topics": [
+        "ai"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-amazon-ergo",
+      "tier": "short",
+      "mode": "try",
+      "kind": "Model (åbne vægte)",
+      "status": "new",
+      "title": "Amazon-FMR/Ergo",
+      "creator": "Amazon Frontier Model Research",
+      "provider": "Hugging Face",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "commitment": "15 min opsætning",
+      "note": "1,1 billion parametre, åbne vægte, kan køres og finjusteres kommercielt -- et konkret værktøj frem for endnu en launch-nyhed.",
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-20vc-jurvetson",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "new",
+      "title": "20VC: Why OpenAI May Not Survive, Why No Good Engineer Wants to Work at SpaceX & the Bull vs Bear Case for Data Centres in Space, with Steve Jurvetson",
+      "creator": "Harry Stebbings med Steve Jurvetson",
+      "provider": "The Twenty Minute VC (20VC)",
+      "url": "https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson",
+      "commitment": "70 min",
+      "note": "Investorblik på, om OpenAI overlever, og om data centre i rummet er mere end en investortanke.",
+      "topics": [
+        "investeringer",
+        "ai"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-danish-shipping",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Brancherapport",
+      "status": "available",
+      "title": "Shipping: A Strategic Industry in a More Competitive World",
+      "creator": "Macro Advisory Partners",
+      "provider": "Danmarks Rederiforening",
+      "url": "https://danishshipping.dk/media/b4boioya/shipping-a-strategic-industry-in-a-more-competitive-world.pdf",
+      "commitment": "25 min",
+      "topics": [
+        "maritim",
+        "industripolitik"
+      ],
+      "isFeatured": false,
+      "note": "Findes hos Danmarks Rederiforening."
+    },
+    {
+      "id": "rec-dixa-bootstrapping",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "Podcast",
+      "status": "new",
+      "title": "Dixa: Fra 350 til 90 ansatte med AI – og 3x omsætningen! m. Christian Lohmann",
+      "creator": "Christian Lohmann",
+      "provider": "Bootstrapping (Industriens Fond)",
+      "url": "https://bootstrapping.dk/dixa-fra-350-til-90-ansatte-med-ai-og-3x-omsaetningen-m-christian-lohmann/",
+      "commitment": "35 min",
+      "note": "Dansk SaaS-case: bemandingen skåret med trefjerdedele og omsætningen tredoblet ved at bygge om til AI-first.",
+      "topics": [
+        "ai",
+        "danmark"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 92,
+    "freshness": 80,
+    "novelty": 78,
+    "perspectiveBalance": 75,
+    "render": 100
+  }
+}

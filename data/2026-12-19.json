@@ -1,0 +1,1135 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "run-2026-12-19-0640",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T06:40:00Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief",
+  "dek": "Anthropic spænder ben for sin egen AI-forskning, Rusland rekrutterede via chatbots, og Zelenskyj tilbyder at gå af for fred.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "st01anthropicpretrain",
+      "eventKey": "anthropic-pretraining-research-block-opus-2026-12",
+      "materialFacts": [
+        "Anthropic blokerer fra næste Opus-model forskning i pretræning: data, arkitekturer, tokenizers, optimizers og skalering",
+        "Blokerede opgaver falder automatisk tilbage til en ældre Claude-model",
+        "Anthropics egne interne forskningsmodeller er undtaget fra begrænsningen"
+      ],
+      "section": "AI",
+      "headline": "Anthropic restricts Claude's research capabilities to slow advanced model development",
+      "primarySourceUrl": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
+      "subheadline": "Fra næste Opus-model blokerer Anthropic egen forskning i at bygge sprogmodeller.",
+      "body": [
+        "Blokeringen dækker pretræning: data, arkitektur, tokenizers og skalering – de mest risikable områder. Ramte opgaver falder tilbage til en ældre Claude-model. Selskabets egne interne forskningsmodeller er undtaget."
+      ],
+      "whyItMatters": "Anthropic vil bremse farten, hvormed AI selv forbedrer AI-forskning, før konkurrence tvinger det.",
+      "analysis": "Målet er at holde egne modeller foran i at bygge stærkere AI uden at sprede evnen for hurtigt til andre.",
+      "counterpoint": "David Sacks, Det Hvide Hus' AI-rådgiver, kalder retorikken selvmodsigende: samme AI sælges som fordel til investorer",
+      "topics": [
+        "ai",
+        "usa",
+        "teknologi"
+      ],
+      "entities": [
+        "Anthropic",
+        "Claude Opus",
+        "Sam McCandlish",
+        "David Sacks"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 78,
+        "decisionValue": 85,
+        "novelty": 80,
+        "sourceQuality": 90,
+        "contrast": 75
+      },
+      "claims": [
+        {
+          "text": "Anthropic vil blokere forskning i pretræning fra sin næste Opus-model, inklusive data, tokenizers, arkitekturer, optimizers og skalering.",
+          "sourceUrls": [
+            "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Anthropics egne interne forskningsmodeller er undtaget fra begrænsningen.",
+          "sourceUrls": [
+            "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "David Sacks har kaldt Anthropics sikkerhedsretorik selvmodsigende, fordi selskabet fremhæver selvforbedrende AI som en strukturel fordel over for investorer.",
+          "sourceUrls": [
+            "https://x.com/DavidSacks/status/2132598054641705316"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Anthropic restricts Claude's research capabilities to slow advanced model development",
+          "publisher": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
+          "publishedAt": "2026-12-18T22:49:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publishedAt": "2026-12-18T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "David Sacks on X",
+          "publisher": "X",
+          "url": "https://x.com/DavidSacks/status/2132598054641705316",
+          "publishedAt": "2026-12-14T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/01-0402c0a6.jpg",
+        "credit": "Foto: Getty Images / Stocktwits",
+        "alt": "David Sacks, tidligere AI- og kryptozar for præsident Trump, taler til pressen foran Det Hvide Hus",
+        "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/anthropic-dario-amodei-regulatory-capture-washington-trump-ai-czar-david-sacks/cN5qfR9R9zX",
+        "origin": "coverage",
+        "fingerprint": "860f4ead6c6a26068f0e466c6c6b43020e4e464c6ce9a7434ecb864ec4edad85dfaf5acec6ccaca5ad0bdbcfa7faec24",
+        "lookedAt": "860f4ead6c6a26068f0e466c6c6b43020e4e464c6ce9a7434ecb864ec4edad85dfaf5acec6ccaca5ad0bdbcfa7faec24",
+        "originalUrl": "https://news.stocktwits-cdn.com/large_david_sacks_OG_jpg_5fdb183327.webp",
+        "focus": {
+          "x": 0.549,
+          "y": 0.393
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/07/GettyImages-2271847875.jpg",
+          "fingerprint": "24b20009279ca18024801449251a0500700100496559010000000058655d024000800098e5df008400880198a2a70088",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://jf.x.com/images/post/2132598054641705316.png",
+          "fingerprint": "b2902a96b94992559480a597a82a12951400a2b2255c3711160022a6755893b5104a721664bdb12a804b6a0ad7e4bce2",
+          "reason": "sliced-text"
+        },
+        {
+          "url": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/16/17ff3174-dfcb-47e9-8e7d-e0a8edd44c47/thumbnail/1200x630/4dd1babb236423756162d265c44ee38a/gettyimages-2193072141.jpg",
+          "fingerprint": "4e4b0b1f3b1273324b4b1b1b1b3253334b4b1b1b59335373495b1b1b593bb3d35d591b1bd82979b1199d3919986879d9",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "id": "st02russiarecruit",
+      "eventKey": "anthropic-openai-meta-disrupt-russia-recruitment-2026-12",
+      "materialFacts": [
+        "Et Moskva-registreret selskab brugte Claude, ChatGPT og Meta-platforme til at rekruttere mænd under dække af civile jobtilbud",
+        "Anthropic har dokumenteret mindst 61 visumbehandlede mænd, 15 der rejste til Rusland og én indrulleret i de russiske væbnede styrker",
+        "Operationen målrettede blandt andet Zimbabwe, Eswatini, DR Congo, Botswana og Ecuador"
+      ],
+      "section": "AI",
+      "headline": "Tech firms say they busted recruitment campaign for Russia's war in Ukraine",
+      "primarySourceUrl": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+      "subheadline": "Anthropic, OpenAI og Meta stoppede et netværk, der narrede mænd til fronten.",
+      "body": [
+        "Et Moskva-selskab brugte Claude, ChatGPT og Meta til at tilbyde civile job i op mod 20 lande, heriblandt Zimbabwe og Ecuador. Anthropic har bekræftet mindst 61 visumbehandlede mænd, 15 der rejste til Rusland, og én indrulleret i russiske styrker. Løn op til 3.000 dollar var del af lokkemidlet."
+      ],
+      "whyItMatters": "Sagen viser konkret, hvordan AI-værktøjer bruges til at skalere statsstyret krigsrekruttering.",
+      "analysis": "Selskaberne har skærpet kontrollen, men sagen viser, hvor svært misbrug er at opdage, før folk er i krig.",
+      "topics": [
+        "ai",
+        "geopolitik",
+        "rusland"
+      ],
+      "entities": [
+        "Anthropic",
+        "OpenAI",
+        "Meta",
+        "SKALA Technologies",
+        "Rusland",
+        "Ukraine"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 82,
+        "decisionValue": 70,
+        "novelty": 85,
+        "sourceQuality": 86,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Anthropic har dokumenteret mindst 61 visumbehandlede mænd, 15 der rejste til Rusland, og én der blev indrulleret i de russiske væbnede styrker.",
+          "sourceUrls": [
+            "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tech firms say they busted recruitment campaign for Russia's war in Ukraine",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news",
+          "publishedAt": "2026-12-15T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/02-b922bca4.jpg",
+        "credit": "Kilde: Kyiv Independent via MSN",
+        "alt": "Moses Muyela and Josephine Ngoya look at photos of their son, Erastus Mundia, who reportedly died fighting in Ukraine.",
+        "sourceUrl": "https://kyivindependent.com/russian-firm-used-ai-to-lure-foreign-recruits-into-war-against-ukraine-tech-companies-say/",
+        "origin": "coverage",
+        "fingerprint": "4165cccc8d92c64761cdcccc8d938387c1ccce0e9e910b87cc464e0e979129074e46468e86b139094f470e070e3a304c",
+        "lookedAt": "4165cccc8d92c64761cdcccc8d938387c1ccce0e9e910b87cc464e0e979129074e46468e86b139094f470e070e3a304c",
+        "originalUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jDupn.img",
+        "focus": {
+          "x": 0.9,
+          "y": 0.85
+        }
+      }
+    },
+    {
+      "id": "st03neelnanda",
+      "eventKey": "neel-nanda-deepmind-resign-metr-2026-12",
+      "materialFacts": [
+        "Neel Nanda forlod Google DeepMind 17. december efter tre år som leder af interpretability-teamet",
+        "Han skifter til sikkerhedsorganisationen METR og advarer om et muligt 'AI Chernobyl'",
+        "Google har ikke kommenteret hans udmelding"
+      ],
+      "section": "AI",
+      "headline": "Top Google DeepMind Researcher Resigns With Warning of an 'AI Chernobyl'",
+      "primarySourceUrl": "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094",
+      "subheadline": "Interpretability-chef Neel Nanda forlader DeepMind for METR.",
+      "body": [
+        "Nanda ledede i tre år DeepMinds arbejde med at forstå, hvad der sker inde i AI-modeller, før han denne uge sagde op. Han skifter til sikkerhedsorganisationen METR og advarer om, at kaprace kan ende i det, han kalder et 'AI Chernobyl' – stort nok til at vende offentligheden mod teknologien."
+      ],
+      "whyItMatters": "En sikkerhedsforsker forlader et laboratorium for at advare udefra i stedet for indefra.",
+      "analysis": "Afgangen føjer sig til interne advarsler fra OpenAI- og Anthropic-ansatte om modeller, de selv fandt for farlige.",
+      "topics": [
+        "ai",
+        "usa"
+      ],
+      "entities": [
+        "Neel Nanda",
+        "Google DeepMind",
+        "METR"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 55,
+        "novelty": 70,
+        "sourceQuality": 72,
+        "contrast": 65
+      },
+      "claims": [
+        {
+          "text": "Neel Nanda forlod Google DeepMind 17. december og skifter til METR efter tre år som leder af interpretability-teamet.",
+          "sourceUrls": [
+            "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Top Google DeepMind Researcher Resigns With Warning of an 'AI Chernobyl'",
+          "publisher": "International Business Times",
+          "url": "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094",
+          "publishedAt": "2026-12-18T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/03-b676fcf5.jpg",
+        "credit": "Kilde: The Guardian",
+        "alt": "Top Google DeepMind Researcher Resigns With Warning of an 'AI Chernobyl'",
+        "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "origin": "coverage",
+        "fingerprint": "1e323232ccce4c4c16326370cc8a4ecc32636370cc8a0fcc33636170c48d4dc761616960c40c5a46c1c9e9e186168a9a",
+        "lookedAt": "1e323232ccce4c4c16326370cc8a4ecc32636370cc8a0fcc33636170c48d4dc761616960c40c5a46c1c9e9e186168a9a",
+        "originalUrl": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0d8378a19b1f61e3d5c450d04da3bfd",
+        "focus": {
+          "x": 0.1,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://d.ibtimes.com/en/full/4654141/google.jpg",
+          "fingerprint": "ad3cb86923b64b4a3c3cf9794332494b6c7c69dc4b33cdc97cfc489d496326c9ecfcc8b6c849279cfef6d932dac821e7",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "st04sparrowquantum",
+      "eventKey": "sparrow-quantum-optic-copenhagen-test-centre-2026-12",
+      "materialFacts": [
+        "Sparrow Quantum skal lede OPTIC Copenhagen, et testcenter for fotonisk kvanteteknologi til 79,75 mio. kr.",
+        "Innovationsfonden bidrager med 38,9 mio. kr.; konsortiet tæller Single Quantum, SiPhotonIC og Symbion",
+        "Byggeri starter i 2027, og centret skal åbne i 2029"
+      ],
+      "section": "Quantum",
+      "headline": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+      "primarySourceUrl": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+      "subheadline": "Et dansk konsortium bygger testcenter til kvantekomponenter.",
+      "body": [
+        "Sparrow Quantum skal lede OPTIC Copenhagen, et testcenter for fotonisk kvanteteknologi til 79,75 mio. kr., heraf 38,9 mio. fra Innovationsfonden. Konsortiet tæller hollandske Single Quantum samt danske SiPhotonIC og Symbion. Byggeri starter 2027, åbning 2029."
+      ],
+      "whyItMatters": "Dansk kvanteteknologi flytter fra enkeltlaboratorier til delt infrastruktur, som IonQ og Xanadu støtter.",
+      "analysis": "Centret løser ikke forskningsspørgsmål, men en flaskehals: komponenter, der virker hver for sig, virker sjældent sammen.",
+      "topics": [
+        "quantum",
+        "danmark",
+        "industripolitik"
+      ],
+      "entities": [
+        "Sparrow Quantum",
+        "Innovationsfonden",
+        "Single Quantum",
+        "SiPhotonIC",
+        "Symbion"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 55,
+        "novelty": 75,
+        "sourceQuality": 78,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "OPTIC Copenhagen har et samlet budget på 79,75 mio. kr., heraf 38,9 mio. kr. fra Innovationsfonden, og skal åbne i 2029.",
+          "sourceUrls": [
+            "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
+          "publisher": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Sparrow to lead shared Danish test centre for photonic quantum technologies",
+          "publisher": "Sparrow Quantum",
+          "url": "https://sparrowquantum.com/post/open-photonics-quantum-test-and-integration-centre",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/04-cca97009.jpg",
+        "credit": "Kilde: Sparrow Quantum",
+        "alt": "Arkivfoto af Sparrow Quantums ledelse i virksomhedens laboratorium i København",
+        "sourceUrl": "https://sparrowquantum.com/news",
+        "origin": "source",
+        "fingerprint": "4f0f0d1193f6e4ec4f8f0d91b3ebf6ec8f0d04b133abb3e4070e2632332babe60e86a63331716d750fa7617171704da5",
+        "lookedAt": "4f0f0d1193f6e4ec4f8f0d91b3ebf6ec8f0d04b133abb3e4070e2632332babe60e86a63331716d750fa7617171704da5",
+        "originalUrl": "https://cdn.prod.website-files.com/6721f6603ca1e674e1539dfb/6ad8d07fcdd0344955a02835_Leadership%20with%20Kurt%20Large.jpeg",
+        "focus": {
+          "x": 0.625,
+          "y": 0.168
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-16_14-22.png",
+          "fingerprint": "021878c09093aac82418d890909103c83438d098189101a93c59d0191911112d1cd991191190904458d8901cb0343032",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "st05faaatc",
+      "eventKey": "faa-ai-air-traffic-control-2026-12",
+      "materialFacts": [
+        "FAA's viceleder for lufttrafikdivisionen siger, agenturet vil lade AI dirigere fly i høje luftlag",
+        "Mennesker skal kun gribe ind ved nødsituationer – 'control by exception'",
+        "FAA afviser, at planen handler om at erstatte lufttrafikledere; ingen tidsplan er fastlagt"
+      ],
+      "section": "AI",
+      "headline": "FAA officials privately push for AI to take over some air traffic duties",
+      "primarySourceUrl": "https://www.seattletimes.com/nation-world/nation-politics/faa-officials-privately-push-for-ai-to-take-over-some-air-traffic-duties/",
+      "subheadline": "Et internt møde afslører planer om AI til styring af fly i høje luftlag.",
+      "body": [
+        "FAA's viceleder for lufttrafik, Chris Wilbanks, fortalte ansatte, at agenturet vil lade AI dirigere fly i høje luftlag, mens mennesker kun griber ind ved nødsituationer – 'control by exception'. Planen er i en tidlig fase uden tidsplan. En FAA-talsperson afviser, at AI skal erstatte lufttrafikledere."
+      ],
+      "whyItMatters": "Luftfart er et sted, hvor fejl i autonome systemer har direkte, fysiske konsekvenser.",
+      "analysis": "At planen blev kendt internt, før den var politik, viser et gab mellem ledelsens ambition og kontrollørernes tillid.",
+      "topics": [
+        "ai",
+        "usa",
+        "teknologi"
+      ],
+      "entities": [
+        "FAA",
+        "Chris Wilbanks",
+        "Bryan Bedford"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 48,
+        "novelty": 65,
+        "sourceQuality": 82,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "FAA's viceleder for lufttrafikdivisionen fortalte ansatte, at agenturet vil lade AI dirigere fly i høje luftlag med mennesker som backup.",
+          "sourceUrls": [
+            "https://www.seattletimes.com/nation-world/nation-politics/faa-officials-privately-push-for-ai-to-take-over-some-air-traffic-duties/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "FAA officials privately push for AI to take over some air traffic duties",
+          "publisher": "The Seattle Times",
+          "url": "https://www.seattletimes.com/nation-world/nation-politics/faa-officials-privately-push-for-ai-to-take-over-some-air-traffic-duties/",
+          "publishedAt": "2026-12-18T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/05-7e5dd0c3.jpg",
+        "credit": "Foto: AP / ABC News 4",
+        "alt": "FAA-administrator Bryan Bedford vidner for Kongressen om luftfartskontrolsystemet",
+        "sourceUrl": "https://abcnews4.com/news/nation-world/faa-chief-faces-lawmakers-after-ground-stop-gets-grilled-on-50-billion-ask-rick-larsen",
+        "origin": "coverage",
+        "fingerprint": "4fc65243534cc9c846d2d2c351cc49b842db93c1b1c4cca9cb9b9381b0c2cec99b198188b092968a19190299b9899397",
+        "lookedAt": "4fc65243534cc9c846d2d2c351cc49b842db93c1b1c4cca9cb9b9381b0c2cec99b198188b092968a19190299b9899397",
+        "originalUrl": "https://abcnews4.com/resources/media2/16x9/6000/1320/0x313/90/7d7187f8-4950-4b51-a4c2-956d3b6ba8fd-AP26335597025935.jpg",
+        "focus": {
+          "x": 0.857,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "st06geminihelium",
+      "eventKey": "google-gemini-helium-launch-2026-12",
+      "materialFacts": [
+        "Google lancerede 18. december Gemini Helium til kodeopgaver",
+        "Modellen koster 25% mindre end sammenlignelige modeller fra OpenAI og Anthropic",
+        "Løser kodningsopgaver op til dobbelt så hurtigt som forgængeren Gemini Hydrogen"
+      ],
+      "section": "AI",
+      "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+      "primarySourceUrl": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "subheadline": "Google underbyder Anthropic og OpenAI på pris for kodningsmodel.",
+      "body": [
+        "Gemini Helium koster ifølge Google 25 procent mindre end sammenlignelige modeller fra OpenAI og Anthropic og løser kodeopgaver dobbelt så hurtigt som forgængeren Hydrogen. Udviklere i test fortrød ændringer 40 procent sjældnere. Modellen rulles ud til udviklere, Gemini-app-abonnenter, Search og Workspace."
+      ],
+      "whyItMatters": "Prisfaldet lægger pres på konkurrenternes marginer i AI's mest brugte segment: kodningsassistenter.",
+      "analysis": "Google positionerer sig på pris og pålidelighed frem for rå intelligens – et andet våben end modelkapløbet.",
+      "topics": [
+        "ai",
+        "teknologi",
+        "usa"
+      ],
+      "entities": [
+        "Google",
+        "Alphabet",
+        "Gemini Hydrogen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 52,
+        "decisionValue": 58,
+        "novelty": 50,
+        "sourceQuality": 78,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Gemini Helium koster 25% mindre end sammenlignelige modeller fra OpenAI og Anthropic og er op til dobbelt så hurtig som Gemini Hydrogen.",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Google launches Gemini Helium AI model that can cut coding costs",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+          "publishedAt": "2026-12-18T19:20:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+          "fingerprint": "3cb28c71079ed14d32a10850278fb8c771212ad0210fbca740200490214f3cb340420490624f1f784001069842479fad",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://image.cnbcfm.com/api/v1/image/108574698-1797611321308-1797610116-50323073924-hd.jpg?v=1797611318",
+          "fingerprint": "76340589b03f5b5966660589b12b515962220d29316915d962a2252d316966906304642d71686db52146442460c8ce66",
+          "reason": "screen-text"
+        },
+        {
+          "url": "https://image.cnbcfm.com/api/v1/image/108570399-1797276065069-1797274198-50242396207-hd.jpg?v=1797276061&w=750&h=422&vtcrop=y",
+          "fingerprint": "a7e7c281c4267a59a3a3a38184a25a59a783a30486a36ad9a501410486a5a19981818004a525654900a0a4a6a4246645",
+          "reason": "screen-text"
+        }
+      ]
+    },
+    {
+      "id": "st07novonordisk",
+      "eventKey": "novo-nordisk-glemway-cagrisema-fda-approval-2026-12",
+      "materialFacts": [
+        "FDA godkendte 17. december Glemway (CagriSema), første kombinerede GLP-1/amylin-behandling mod fedme",
+        "REDEFINE 1-studiet viste 22,7% gennemsnitligt vægttab efter 68 uger",
+        "Novo venter amerikansk lancering tidligt i januar 2027"
+      ],
+      "section": "Sundhed",
+      "headline": "FDA approves Novo's Glemway® (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss",
+      "primarySourceUrl": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+      "subheadline": "Novo Nordisk får amerikansk godkendelse til næste generations vægttabsmedicin.",
+      "body": [
+        "FDA godkendte 17. december Glemway (CagriSema), første kombinerede GLP-1/amylin-behandling mod fedme. I REDEFINE 1-studiet tabte patienterne i snit 22,7 procent af vægten efter 68 uger. Glemway er første vægttabsmedicin med dokumenteret bedring af fysisk funktion. Lancering ventes januar 2027."
+      ],
+      "whyItMatters": "Godkendelsen kommer, mens Novo forsvarer førerpositionen mod Eli Lilly.",
+      "analysis": "Fysisk funktion i indholdet er nyt, et argument konkurrenter først skal indhente.",
+      "topics": [
+        "sundhed",
+        "danmark",
+        "industripolitik"
+      ],
+      "entities": [
+        "Novo Nordisk",
+        "FDA",
+        "Mike Doustdar"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 68,
+        "decisionValue": 55,
+        "novelty": 58,
+        "sourceQuality": 88,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "FDA godkendte 17. december Glemway (CagriSema); REDEFINE 1-studiet viste 22,7% gennemsnitligt vægttab efter 68 uger.",
+          "sourceUrls": [
+            "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA approves Novo's Glemway® (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss",
+          "publisher": "Novo Nordisk",
+          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+          "publishedAt": "2026-12-17T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "FDA approves Novo's Glemway® (CagriSema), the first dual GLP-1 and amylin peptide combination treatment for weight loss",
+          "publisher": "BioSpace",
+          "url": "https://www.biospace.com/press-releases/fda-approves-novos-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss",
+          "publishedAt": "2026-12-17T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/07-8b4ddac3.jpg",
+        "credit": "Kilde: Novo Nordisk",
+        "alt": "Novo Nordisks topchef Mike Doustdar på en scene",
+        "sourceUrl": "https://www.novonordisk.com/news-and-media/latest-news/meet-mike-doustdar.html",
+        "origin": "source",
+        "fingerprint": "a7b3a1f1c9cd7979a5b5a1d1cdcc6179202160d0cc8cc4d96262c0b084cce6d86262d8b0a68e468465d198b232064e63",
+        "lookedAt": "a7b3a1f1c9cd7979a5b5a1d1cdcc6179202160d0cc8cc4d96262c0b084cce6d86262d8b0a68e468465d198b232064e63",
+        "originalUrl": "https://images.novonordisk.com/is/image/nncorpprod/mazd-5?wid=768&fit=constrain&qlt=90&$$",
+        "focus": {
+          "x": 0.875,
+          "y": 0.043
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://static.biospace.com/dims4/default/d32393a/2147483647/strip/true/crop/1120x630+40+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk1-prod-biospace.s3.us-east-2.amazonaws.com%2Fbrightspot%2Fcc%2F88%2Fa9fddaf440db946b77e1d45d2e26%2Fbiospace-5.png",
+          "fingerprint": "00242cc95d0d440000322cc9d54c440488224cc8c5b4402088624d88a4b428a088628c996436261204510c1da6520221",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "id": "st08zelensky",
+      "eventKey": "zelensky-step-down-peace-offer-2026-12",
+      "materialFacts": [
+        "Zelenskyj siger til Reuters, han er klar til at gå af og ikke genopstille, hvis det ender krigen",
+        "Et valg kræver ifølge ham mindst 60-90 dages våbenhvile",
+        "Han anklager Putin for at rejse spørgsmål om Ukraines legitimitet for at undgå forhandlinger"
+      ],
+      "section": "Verden",
+      "headline": "Zelenskyy says he would be willing to step down if Russia ends the war",
+      "primarySourceUrl": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+      "subheadline": "Præsidenten tilbyder at gå af, hvis det bringer krigen til ophør.",
+      "body": [
+        "Zelenskyj siger til Reuters, han er parat til at træde tilbage og ikke genopstille, hvis det får Rusland til at stoppe krigen. Et valg kræver mindst 60-90 dages våbenhvile, siger han."
+      ],
+      "whyItMatters": "Udtalelsen flytter spørgsmålet fra, om krigen kan stoppes, til hvad Rusland reelt kræver.",
+      "analysis": "Ved at gøre egen afgang til en brik lægger Zelenskyj pres på Moskva, om krigen er om territorium.",
+      "counterpoint": "Kreml afviste tilbuddet: Peskov sagde 16. december, man 'ikke har set' udtalelsen og krævede klarhed.",
+      "topics": [
+        "geopolitik",
+        "rusland",
+        "ukraine"
+      ],
+      "entities": [
+        "Volodymyr Zelensky",
+        "Vladimir Putin",
+        "Ukraine",
+        "Rusland"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 45,
+        "novelty": 55,
+        "sourceQuality": 80,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Zelenskyj siger, han er klar til at gå af og ikke genopstille, hvis det bringer krigen til ophør, men kræver mindst 60-90 dages våbenhvile før et valg.",
+          "sourceUrls": [
+            "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Kremls talsmand Dmitrij Peskov sagde 16. december, at man endnu ikke havde set Zelenskyjs udtalelse og ville studere den.",
+          "sourceUrls": [
+            "https://www.intellinews.com/kremlin-says-it-has-yet-to-see-zelenskiy-offer-to-quit-as-ukraine-war-talks-move-to-belarus-border/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
+          "publisher": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Kremlin says it has yet to see Zelenskiy offer to quit as Ukraine war talks move to Belarus border",
+          "publisher": "IntelliNews",
+          "url": "https://www.intellinews.com/kremlin-says-it-has-yet-to-see-zelenskiy-offer-to-quit-as-ukraine-war-talks-move-to-belarus-border/",
+          "publishedAt": "2026-12-16T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/08-f0029ce9.jpg",
+        "credit": "Foto: Reuters / France 24",
+        "alt": "Zelenskyy says he would be willing to step down if Russia ends the war",
+        "sourceUrl": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+        "origin": "coverage",
+        "fingerprint": "ffe2cb9b9384c3d1fa8389998b86c2d16ac189390b0227927bc918390921a683818a3a3a28492325001979792d4c41a1",
+        "lookedAt": "ffe2cb9b9384c3d1fa8389998b86c2d16ac189390b0227927bc918390921a683818a3a3a28492325001979792d4c41a1",
+        "originalUrl": "https://s.france24.com/media/display/eaa95fce-f8c9-11f1-9b43-c96e65c7c051/w:1280/p:16x9/2026-12-15T191711Z-416147303-RC2G8PADOJCP-RTRMADP-3-UKRAINE-CRISIS-ZELENSKIY.jpg",
+        "focus": {
+          "x": 0.875,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "st09chinacarban",
+      "eventKey": "connected-vehicle-security-act-chinese-car-ban-2026-12",
+      "materialFacts": [
+        "Connected Vehicle Security Act forbyder biler fra Kina, Rusland, Iran og Nordkorea i mindst 15 år",
+        "Senatet vedtog loven enstemmigt, Repræsentanternes Hus 405-7",
+        "Loven går nu til Trumps underskrift"
+      ],
+      "section": "USA",
+      "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "primarySourceUrl": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "subheadline": "USA forbyder kinesiske, russiske, iranske og nordkoreanske biler i mindst 15 år.",
+      "body": [
+        "Connected Vehicle Security Act forbyder biler 'primært designet eller fremstillet' i Kina, Rusland, Iran og Nordkorea til mindst 2042. Loven sætter lofter for kinesisk ejerskab: højst 25 procent til 2029, derefter 20. Senatet vedtog den enstemmigt, Huset 405-7, og den går nu til Trumps underskrift."
+      ],
+      "whyItMatters": "Loven gør forbundne biler til en national sikkerhedsrisiko på linje med telekommunikation.",
+      "analysis": "Den brede opbakning viser, at teknologisk afkobling fra Kina er konsensus i Washington, uanset parti.",
+      "topics": [
+        "usa",
+        "kina",
+        "industripolitik"
+      ],
+      "entities": [
+        "Connected Vehicle Security Act",
+        "USA",
+        "Kina",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 50,
+        "novelty": 45,
+        "sourceQuality": 82,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Connected Vehicle Security Act of 2026 forbyder biler fra Kina, Rusland, Iran og Nordkorea i mindst 15 år; Senatet vedtog den enstemmigt, Huset 405-7.",
+          "sourceUrls": [
+            "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "publishedAt": "2026-12-17T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/09-843f20d6.jpg",
+        "credit": "Kilde: The New York Times",
+        "alt": "Lots filled with new cars at the Nansha Vehicle Import and Export zone in Guangzhou, China.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+        "origin": "coverage",
+        "fingerprint": "354c6c98c2a1fc7e34ce2c14c261ec6f96ee3c15c2616c6f8f6e3c148be124ecc76b3e1209c8649ccbad36330d84e076",
+        "lookedAt": "354c6c98c2a1fc7e34ce2c14c261ec6f96ee3c15c2616c6f8f6e3c148be124ecc76b3e1209c8649ccbad36330d84e076",
+        "originalUrl": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-china-car-ban-qgth/17biz-china-car-ban-qgth-facebookJumbo.jpg",
+        "focus": {
+          "x": 0.111,
+          "y": 1
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://image.cnbcfm.com/api/v1/image/107045449-1649747186186-gettyimages-1390021934-vcg111376739777.jpeg?v=1694591073&w=1920&h=1080",
+          "fingerprint": "9d1999342727010399119536234741011a4414327b4340415254367b3b4bc6c1d614336b3bc987d0ae33abe975c88593",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "id": "st10chalmersquant",
+      "eventKey": "chalmers-quantum-interconnect-cryo-2026-12",
+      "materialFacts": [
+        "Chalmers-forskere har udviklet en optomekanisk krystal, der tåler næsten 100 gange mere varmepåvirkning",
+        "Komponenten tåler over 3.000 gange højere lysenergi end tidligere design",
+        "Resultatet er publiceret i Nature Communications"
+      ],
+      "section": "Videnskab",
+      "headline": "Extreme cold advance paves the way for interconnected quantum computers",
+      "primarySourceUrl": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+      "subheadline": "Svenske forskere løser en flaskehals for at forbinde kvantecomputere via lys.",
+      "body": [
+        "Chalmers-forskere har udviklet en optomekanisk krystal med fuld kontakt til chipmaterialet, så varmen ledes bedre væk. Komponenten tåler næsten 100 gange mere varmepåvirkning og 3.000 gange højere lysenergi end tidligere design. Publiceret i Nature Communications."
+      ],
+      "whyItMatters": "Teknologien muliggør konvertering mellem mikrobølger og lys, nødvendig for at koble kvantecomputere sammen.",
+      "analysis": "Fremskridtet løser ikke beregningen selv, men en barriere, der forhindrer kvantecomputere i at tale sammen over afstand.",
+      "topics": [
+        "quantum",
+        "videnskab"
+      ],
+      "entities": [
+        "Chalmers University of Technology",
+        "Johan Kolvik"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 32,
+        "novelty": 68,
+        "sourceQuality": 82,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Komponenten tåler næsten 100 gange mere varmepåvirkning og over 3.000 gange højere lysenergi end tidligere design, publiceret i Nature Communications.",
+          "sourceUrls": [
+            "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Extreme cold advance paves the way for interconnected quantum computers",
+          "publisher": "Phys.org",
+          "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+          "publishedAt": "2026-12-18T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/10-e1c3561d.jpg",
+        "credit": "Chalmers University of Technology / Anna-Lena Lundquist",
+        "alt": "Johan Kolvik, fysiker ved Chalmers, foran en whiteboard med kvanteligninger",
+        "sourceUrl": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+        "origin": "article",
+        "fingerprint": "77373f9b472383cff6373f174563a1c9b4353d15c5472189b535253745c76120763425a74687c160772666238686a7c0",
+        "lookedAt": "77373f9b472383cff6373f174563a1c9b4353d15c5472189b535253745c76120763425a74687c160772666238686a7c0",
+        "originalUrl": "https://scx1.b-cdn.net/csz/news/800a/2026/breakthrough-in-extrem-1.jpg",
+        "focus": {
+          "x": 0.9,
+          "y": 0
+        }
+      },
+      "imageRejected": [
+        {
+          "url": "https://scx2.b-cdn.net/gfx/news/hires/2026/breakthrough-in-extrem.jpg",
+          "fingerprint": "992c6161816340243d6d61710d6381441d4651510c679188ccc6d0f098c68108eed288e098c60308b3b080e038862311",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "id": "st11finanslov",
+      "eventKey": "danmark-finanslov-2027-vedtaget-2026-12",
+      "materialFacts": [
+        "Folketinget vedtog finansloven for 2027 ved tredjebehandlingen 17. december",
+        "Gratis kollektiv transport til børn og unge, og 1.000 kr. ekstra om måneden til de laveststillede pensionister",
+        "Aftalen er indgået med Enhedslisten og Alternativet"
+      ],
+      "section": "Danmark",
+      "headline": "Regeringens første finanslov er nu stemt igennem i Folketinget",
+      "primarySourceUrl": "https://fm.dk/nyheder/nyhedsarkiv/2026/december/regeringens-foerste-finanslov-er-nu-stemt-igennem-i-folketinget",
+      "subheadline": "Gratis transport til børn og et løft til de laveststillede pensionister.",
+      "body": [
+        "Folketinget vedtog 17. december finansloven for 2027. Aftalen med Enhedslisten og Alternativet giver gratis transport til børn og unge og 1.000 kr. ekstra om måneden til de laveststillede pensionister, finansieret ved at fastholde chokoladeafgiften."
+      ],
+      "whyItMatters": "Det er regeringens første finanslov – første test af, hvad et flertal med Enhedslisten og Alternativet giver.",
+      "analysis": "At chokoladeafgiften overlever, mens transport bliver gratis, viser en regering med fokus på synlig velfærd.",
+      "topics": [
+        "danmark",
+        "politik"
+      ],
+      "entities": [
+        "Folketinget",
+        "Peter Hummelgaard",
+        "Enhedslisten",
+        "Alternativet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 45,
+        "novelty": 40,
+        "sourceQuality": 85,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "Folketinget vedtog finansloven for 2027 ved tredjebehandlingen 17. december med gratis kollektiv transport til børn/unge og 1.000 kr. ekstra om måneden til de laveststillede folkepensionister.",
+          "sourceUrls": [
+            "https://fm.dk/nyheder/nyhedsarkiv/2026/december/regeringens-foerste-finanslov-er-nu-stemt-igennem-i-folketinget"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Regeringens første finanslov er nu stemt igennem i Folketinget",
+          "publisher": "Finansministeriet",
+          "url": "https://fm.dk/nyheder/nyhedsarkiv/2026/december/regeringens-foerste-finanslov-er-nu-stemt-igennem-i-folketinget",
+          "publishedAt": "2026-12-17T00:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/11-bfa3a3bf.jpg",
+        "credit": "Kilde: Finansministeriet",
+        "alt": "Cyklister foran Christiansborg",
+        "sourceUrl": "https://fm.dk/nyheder/nyhedsarkiv/2026/december/regeringens-foerste-finanslov-er-nu-stemt-igennem-i-folketinget",
+        "origin": "article",
+        "fingerprint": "111392818119192311139201011919011132100101111909123210400000181832321080000218183232000000029858",
+        "lookedAt": "111392818119192311139201011919011132100101111909123210400000181832321080000218183232000000029858",
+        "originalUrl": "https://fm.dk/media/2f5dzgie/cyklister-foran-christiansborg.jpg?width=1200&height=630&v=1dbe0393bcb52a0",
+        "focus": {
+          "x": 0.388,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "headline": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "text": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "publisher": "Anthropic",
+      "section": "AI",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "topics": [
+        "ai",
+        "industripolitik"
+      ],
+      "summary": "Anthropic opstiller syv principper for love, der indlejrer uafhængige evaluatorer hos frontier-AI-selskaber, og opfordrer til lovgivning i 2027."
+    },
+    {
+      "headline": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+      "text": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+      "publisher": "Bloomberg",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "topics": [
+        "ai",
+        "usa",
+        "politik"
+      ],
+      "summary": "Nvidias bestyrelse fortæller senator Booker, at finansminister Bessent talte med bestyrelsen om sikkerhed, mens den genindsatte Jensen Huang som CEO."
+    },
+    {
+      "headline": "Introducing GPT‑Live‑1.2 with full-duplex video",
+      "text": "Introducing GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "publisher": "OpenAI",
+      "section": "AI",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "topics": [
+        "ai"
+      ],
+      "summary": "OpenAI lancerer en talemodel, der samtidig kan se, tale og lytte via video og skærmdeling i ChatGPT."
+    },
+    {
+      "headline": "Meta releases Muse Glimmer 1.5, a 30B open model that runs in 32GB of RAM",
+      "text": "Meta releases Muse Glimmer 1.5, a 30B open model that runs in 32GB of RAM",
+      "url": "https://mlq.ai/news/meta-releases-muse-glimmer-15-a-30b-open-model-that-runs-in-32gb-of-ram/",
+      "publisher": "MLQ.ai",
+      "section": "AI",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "topics": [
+        "ai"
+      ],
+      "summary": "Meta udgiver en 30 mia.-parameter åben model under Apache 2.0, der kan køre på en enkelt forbruger-GPU."
+    },
+    {
+      "headline": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+      "text": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+      "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+      "publisher": "MacRumors",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "topics": [
+        "ai",
+        "teknologi"
+      ],
+      "summary": "Meta lader AI-chatbotten Muse dele brugeres interesser og shoppingpræferencer med Facebook og Instagram, slået til som standard."
+    },
+    {
+      "headline": "Forsvaret køber flere droner og antidronevåben i stedet for flere kampvogne",
+      "text": "Forsvaret køber flere droner og antidronevåben i stedet for flere kampvogne",
+      "url": "https://www.lovguiden.dk/det-offentlige/forsvarsministeriet/2026-12-08-forsvaret-koeber-flere-droner-og-antidronevaaben-i-stedet-for-flere-kampvogne",
+      "publisher": "Lovguiden",
+      "section": "Forsvar",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "topics": [
+        "danmark",
+        "forsvar"
+      ],
+      "summary": "Regeringen og forligspartierne dropper planen om flere kampvogne og bruger pengene på droner og antidronevåben til Hærens tunge brigade."
+    },
+    {
+      "headline": "Ørsted wins 840 MW Taiwan offshore wind award for Dadu 1",
+      "text": "Ørsted wins 840 MW Taiwan offshore wind award for Dadu 1",
+      "url": "https://www.investing.com/news/stock-market-news/rsted-wins-840-mw-taiwan-offshore-wind-award-for-dadu-1-93CH-5086638",
+      "publisher": "Investing.com",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-15T02:54:00Z",
+      "topics": [
+        "danmark",
+        "industripolitik"
+      ],
+      "summary": "Taiwan har tildelt Ørsted 840 MW kapacitet til havvindprojektet Dadu 1, der ventes i drift i 2031."
+    },
+    {
+      "headline": "House votes overwhelmingly to override Trump's Epstein transparency bill veto",
+      "text": "House votes overwhelmingly to override Trump's Epstein transparency bill veto",
+      "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next",
+      "publisher": "PBS NewsHour",
+      "section": "Politik",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "topics": [
+        "usa",
+        "politik"
+      ],
+      "summary": "Trump nedlagde veto mod Epstein Files Transparency Act II; Huset omstødte det 415-5."
+    },
+    {
+      "headline": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+      "text": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+      "url": "https://abcnews.com/International/wireStory/andy-burnham-10-year-plan-fix-britain-decade-138996179",
+      "publisher": "ABC News",
+      "section": "Verden",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "topics": [
+        "politik"
+      ],
+      "summary": "Den britiske premierminister vil erstatte det 700 år gamle House of Lords med et valgt kammer senest ved næste valg."
+    },
+    {
+      "headline": "Stone tools reveal pioneer humans left Africa for Oman 100,000 years ago",
+      "text": "Stone tools reveal pioneer humans left Africa for Oman 100,000 years ago",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/stone-tools-reveal-pioneer-humans-left-africa-for-oman-100000-years-ago/",
+      "publisher": "The National",
+      "section": "Videnskab",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "topics": [
+        "videnskab"
+      ],
+      "summary": "Arkæologer har fundet et 14.000 år langt vindue af stenredskaber i Oman, der peger på en menneskelig udvandring fra Afrika for 100.000 år siden."
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "det-aabne-spor",
+    "title": "Det åbne spor",
+    "thesis": "Mest sikkerhedsindsigt i sprogmodeller vil med tiden komme fra åbne vægte, ikke lukkede labs.",
+    "horizon": "inden udgangen af 2028",
+    "body": [
+      "Lukkede labs undersøger egne modeller grundigt, men fund kan sjældent efterprøves, da vægtene bliver inde. Et åbent fund kan downloades og modbevises af alle."
+    ],
+    "uncertainty": "Tesen er forkert, hvis flertallet af de mest citerede interpretability- og sikkerhedsartikler på NeurIPS og ICML ved horisontens udløb stadig er forfattet af ansatte i lukkede laboratorier som Anthropic, OpenAI og Google DeepMind snarere end af forskere, der arbejder på åbne modelvægte.",
+    "topics": [
+      "ai",
+      "videnskab"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec01hassabismit",
+      "tier": "featured",
+      "mode": "watch",
+      "kind": "Samtale",
+      "status": "new",
+      "title": "Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)",
+      "creator": "Demis Hassabis, Sally Kornbluth",
+      "provider": "MIT McGovern Institute for Brain Research",
+      "url": "https://www.youtube.com/watch?v=G7MF3xXwti8",
+      "availability": "Frit tilgængelig på YouTube",
+      "commitment": "48 min",
+      "description": "Optaget 3. december i MIT's Kresge Auditorium taler Nobelprismodtager Demis Hassabis med MIT-rektor Sally Kornbluth om, hvad AI gør ved forskerrollen, og om hvorvidt verden står foran en ny gylden videnskabsalder.",
+      "topics": [
+        "ai",
+        "videnskab"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-19/r01-1d3784d4.jpg",
+        "credit": "Steph Stevens / MIT McGovern Institute",
+        "alt": "Demis Hassabis i samtale med MIT-rektor Sally Kornbluth på scenen i Kresge Auditorium",
+        "sourceUrl": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+        "originalUrl": "https://news.mit.edu/sites/default/files/download/202612/MIT-Hassabis-Kornbluth-01-press.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "rec02nbervc",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Working paper",
+      "status": "new",
+      "title": "How Do Venture Capitalists Make Decisions? Ten Years Later",
+      "provider": "NBER",
+      "url": "https://www.nber.org/papers/w36114",
+      "commitment": "25 min",
+      "note": "Ny NBER-opfølgning på det klassiske VC-survey: teamet vejer tungere end AI-brug, og deal selection er stadig den vigtigste værdikilde.",
+      "topics": [
+        "investeringer"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec03kerntax",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Encyklopædi-artikel",
+      "status": "new",
+      "title": "Taxation",
+      "creator": "Adam Kern",
+      "provider": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/taxation/",
+      "commitment": "30 min",
+      "topics": [
+        "politik"
+      ],
+      "isFeatured": false,
+      "note": "Findes hos Stanford Encyclopedia of Philosophy."
+    },
+    {
+      "id": "rec04cowenfounder",
+      "tier": "short",
+      "mode": "read",
+      "kind": "Blogindlæg",
+      "status": "new",
+      "title": "Who becomes a founder?",
+      "creator": "Tyler Cowen",
+      "provider": "Marginal Revolution",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html",
+      "commitment": "10 min",
+      "note": "Om et nyt studie af 10 millioner grundlæggere: tidlig karriereerfaring i iværksættersektorer forklarer mest om, hvem der starter virksomhed.",
+      "topics": [
+        "investeringer"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "informationGain": 75,
+    "verification": 80,
+    "diversity": 72
+  }
+}
