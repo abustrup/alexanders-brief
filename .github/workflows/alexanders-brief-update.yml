@@ -646,6 +646,34 @@ jobs:
       # byte-identical and the script is not made conditional: an update simply does not record a
       # memory it never formed.
 
+      # Week, month, year, the archive, a file per day and the theme pages, all made from the editions
+      # already published: no model, a few seconds of work, one commit of its own. Last on purpose, after
+      # the reader has been served, and continue-on-error with its own short clock, so nothing in
+      # it can cost a morning. When it fails the old pages stay, the Summary says so, and the next run
+      # makes up for it, because it always builds from every published edition.
+      - name: Week, month, year, archive and themes
+        id: periods
+        if: ${{ !inputs.dry_run && (always() && steps.publish.outcome == 'success') }}
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          BRIEF_FEEDBACK_URL: ${{ secrets.BRIEF_API_URL }}
+          GH_PUSH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+          PAGES_REPO_DIR: ${{ github.workspace }}/pages
+        run: |
+          if [ ! -f scripts/ci-periods-publish.sh ]; then
+            echo "::warning::periods: this engine ref has no scripts/ci-periods-publish.sh, so the period pages were not built"
+            exit 1
+          fi
+          code=0
+          bash scripts/ci-periods-publish.sh || code=$?
+          # A push made with the job's own token starts no Pages build by itself.
+          if grep -q '^sha=' "$GITHUB_OUTPUT"; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo "::warning::periods: pushed, but GitHub Pages did not take the request to build"
+          fi
+          exit "$code"
+
       # From the workspace, not engine/, so a failed engine checkout still gets a summary.
       - name: Summary
         if: always()
@@ -657,6 +685,7 @@ jobs:
           SLOT: ${{ steps.guard.outputs.slot }}
           PUBLISHED_SHA: ${{ steps.publish.outputs.sha }}
           SERVED: ${{ steps.served.outcome }}
+          PERIODS: ${{ steps.periods.outcome }}
           # The picture pass runs on exactly this condition, so the summary reports on exactly
           # this condition. Not on `mode`: a dry run dispatched against a slot that has already
           # run has mode=done and still looks at pictures.
@@ -665,6 +694,9 @@ jobs:
           printf '### %s – %s %s\n\n- guard `%s` · mode `%s` · engine `%s` · expires %s\n- pushed `%s` · served `%s`\n' \
             "$BRIEF_LABEL" "${DATE:-unresolved}" "${SLOT:-no slot}" "${VERDICT:-none}" "${MODE:-none}" \
             "$ENGINE_REF" "$UPDATE_EXPIRES" "${PUBLISHED_SHA:-none}" "${SERVED:-skipped}" >> "$GITHUB_STEP_SUMMARY"
+          # The step's own line above says what it built or why it stopped; this one is there even when
+          # the step was cut off by its clock and wrote nothing.
+          printf -- '- period pages (week, month, year, archive, themes): `%s`\n' "${PERIODS:-skipped}" >> "$GITHUB_STEP_SUMMARY"
           EDITION="engine/data/${DATE}/draft.json"
           if [ -n "${DATE:-}" ] && [ -f "$EDITION" ]; then
             node -e '
