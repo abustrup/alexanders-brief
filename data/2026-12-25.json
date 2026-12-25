@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "daily",
-  "runId": "brief-2026-12-25-full",
+  "runId": "run-2026-12-25-p860",
   "date": "2026-12-25",
   "generatedAt": "2026-12-25T06:00:00.000Z",
   "readingMinutes": 8,
@@ -658,18 +658,31 @@
         }
       ],
       "image": {
-        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/08-4268117a.jpg",
-        "credit": "Kilde: TechCrunch",
-        "alt": "Smarte briller fra Meta med indbygget kamera, her på en bruger",
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/08-a80ce2ce.jpg",
+        "credit": "David Paul Morris/Bloomberg",
+        "alt": "Mark Zuckerberg, topchef for Meta, bærer virksomhedens smarte briller med indbygget kamera",
         "sourceUrl": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
         "origin": "article",
-        "fingerprint": "c77c16a3c71c3c3addbc5223c51c3e3afc765223c59c7e5d7c925321859c7e47aa9bd121840c7e4b2b99f000c4073e7b",
-        "lookedAt": "c77c16a3c71c3c3addbc5223c51c3e3afc765223c59c7e5d7c925321859c7e47aa9bd121840c7e4b2b99f000c4073e7b",
-        "originalUrl": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
+        "fingerprint": "c81e6678b4e6493d0c1e477835a6cb1c1e0bc7f85426c35c1f87c7f85436e3cd3d87a77896522385cd83a7f8b293f125",
+        "lookedAt": "c81e6678b4e6493d0c1e477835a6cb1c1e0bc7f85426c35c1f87c7f85436e3cd3d87a77896522385cd83a7f8b293f125",
+        "originalUrl": "https://techcrunch.com/wp-content/uploads/2026/09/zuck-glasses-2173579471-e1788354102893.jpg",
         "focus": {
-          "x": 0.827,
-          "y": 0.75
-        }
+          "x": 0.545,
+          "y": 0.635
+        },
+        "width": 1027,
+        "height": 685,
+        "face": 0.94,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/08-a80ce2ce-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/08-a80ce2ce-1027.webp",
+            "width": 1027
+          }
+        ]
       }
     },
     {
@@ -843,7 +856,7 @@
       "image": {
         "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/s01-65c006b3.jpg",
         "credit": "Kilde: Sarah Silbiger/Getty Images via BioPharma Dive",
-        "alt": "FDA's skilt ved agenturets hovedkvarter uden for Washington D.C.",
+        "alt": "Arkivfoto af FDAs skilt ved agenturets hovedkvarter i Maryland.",
         "sourceUrl": "https://www.biopharmadive.com/news/viatris-kladglo-fda-approval-pain/",
         "origin": "coverage",
         "fingerprint": "530b2c2a696d6e47110b2c2a696d6bcf17492ca9696c6bcb194c2cad68ecebcbda4c6d6dececedc9d84c6d6cecececcd",
@@ -967,7 +980,7 @@
       "image": {
         "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/s05-02387237.jpg",
         "credit": "Kilde: The Hill",
-        "alt": "Trump says US will 'figure out' potential military action in Cuba in next few weeks",
+        "alt": "Arkivfoto af Donald Trump.",
         "sourceUrl": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
         "origin": "article",
         "fingerprint": "989e16160ecd96969c0e3616168c96961e0e3636978eaf961f2f3637b78e4d321f27373723af1e4f67672723232f2f96",
@@ -1206,7 +1219,32 @@
         "ai"
       ],
       "isFeatured": false,
-      "note": "Gabet mellem bærbar-størrelse åbne modeller og frontmodeller er vokset fra 6,3 til 16,2 måneder siden januar 2024."
+      "note": "Gabet mellem bærbar-størrelse åbne modeller og frontmodeller er vokset fra 6,3 til 16,2 måneder siden januar 2024.",
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/r03-580b737a.jpg",
+        "credit": "Kilde: Epoch AI",
+        "alt": "Billede til \"Laptop-sized open models match frontier 11 months later\"",
+        "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "originalUrl": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/r03-580b737a-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-25/r03-580b737a-1200.webp",
+            "width": 1200
+          }
+        ],
+        "kind": "figure"
+      }
     },
     {
       "id": "rec-quantinuum-roadmap-2030",

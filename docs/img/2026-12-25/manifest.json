@@ -1,6 +1,6 @@
 {
   "base": "https://abustrup.github.io/alexanders-brief/img/2026-12-25",
-  "generatedAt": "2026-12-25T05:33:18.565Z",
+  "generatedAt": "2026-12-25T06:55:18.655Z",
   "pictures": [
     {
       "slot": "01",
@@ -148,21 +148,33 @@
       "slot": "08",
       "id": "story-meta-glasses-2026-12-25",
       "headline": "Dutch court bans sale of Meta 'pervert glasses,' citing public privacy risks",
-      "source": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
+      "source": "https://techcrunch.com/wp-content/uploads/2026/09/zuck-glasses-2173579471-e1788354102893.jpg",
       "article": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "hosted": "08-4268117a.jpg",
-      "srcSize": "1200x704",
-      "srcFormat": "webp",
-      "srcBytes": 92358,
-      "out": "1056x704",
-      "bytes": 86989,
-      "crop": "centre",
+      "hosted": "08-a80ce2ce.jpg",
+      "srcSize": "1080x685",
+      "srcFormat": "jpeg",
+      "srcBytes": 127777,
+      "out": "1027x685",
+      "bytes": 98465,
+      "crop": "faces",
       "frame": "card",
       "focus": {
-        "x": 0.827,
-        "y": 0.75
+        "x": 0.545,
+        "y": 0.635
       },
-      "fetchedAt": "2026-12-25T05:33:21.894Z"
+      "variants": [
+        {
+          "hosted": "08-a80ce2ce-640.webp",
+          "width": 640,
+          "bytes": 35726
+        },
+        {
+          "hosted": "08-a80ce2ce-1027.webp",
+          "width": 1027,
+          "bytes": 71128
+        }
+      ],
+      "fetchedAt": "2026-12-25T06:55:19.489Z"
     },
     {
       "slot": "09",
@@ -404,6 +416,38 @@
         "y": 1
       },
       "fetchedAt": "2026-12-25T05:33:27.173Z"
+    },
+    {
+      "slot": "r03",
+      "id": "rec-epoch-laptop-models-gap",
+      "headline": "Laptop-sized open models match frontier 11 months later",
+      "source": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "article": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hosted": "r03-580b737a.jpg",
+      "srcSize": "1230x692",
+      "srcFormat": "png",
+      "srcBytes": 98531,
+      "out": "1200x800",
+      "bytes": 37099,
+      "crop": "whole",
+      "frame": "card",
+      "focus": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "variants": [
+        {
+          "hosted": "r03-580b737a-640.webp",
+          "width": 640,
+          "bytes": 10562
+        },
+        {
+          "hosted": "r03-580b737a-1200.webp",
+          "width": 1200,
+          "bytes": 21190
+        }
+      ],
+      "fetchedAt": "2026-12-25T06:55:20.217Z"
     }
   ]
 }
