@@ -1,0 +1,1447 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2026-12-29-01",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:00:00Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief",
+  "dek": "USA bomber Cuba, en chip-lov bliver til virkelighed uden Trumps underskrift, og Anthropics boykot kan ikke rokke aktien.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "quality": {
+    "sourceCoverage": 95,
+    "freshness": 85,
+    "novelty": 80,
+    "perspectiveBalance": 85,
+    "render": 100
+  },
+  "stories": [
+    {
+      "id": "story-cuba-strike-2026-12-29",
+      "eventKey": "us-strikes-cuba-havana-shipyard-2026-12",
+      "materialFacts": [
+        "F-35-fly angreb Granma-skibsværftet i Havanna mandag morgen",
+        "Cuba kappede diplomatiske forbindelser og udviste amerikanske diplomater",
+        "Rusland og Kina indkaldte FN's Sikkerhedsråd til akut møde tirsdag"
+      ],
+      "section": "Udland",
+      "headline": "U.S. launches military strike on Cuba",
+      "primarySourceUrl": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+      "subheadline": "USA bombede en flådeværft i Havanna, og Cuba kappede diplomatiske bånd til Washington.",
+      "body": [
+        "Amerikanske F-35-fly angreb mandag Granma-skibsværftet i Havanna på Trumps ordre. Han kalder stedet et center for Cubas droneprogram og hævder, Cuba har droner, der kan nå USA 'på få minutter' - uden beviser. Cuba taler om én sårede. Díaz-Canel afviste anklagen, kappede de sidste bånd til USA og udviste diplomater."
+      ],
+      "whyItMatters": "Det er Trumps tredje militæroperation i år - Det Hvide Hus advarer selv om krig om Taiwan.",
+      "counterpoint": "Cuba nægter ethvert angrebsprogram. Guterres kalder angrebet folkeretsstridigt, og Rusland og Kina har indkaldt Sikkerhedsrådet til akut møde tirsdag.",
+      "topics": [
+        "geopolitik",
+        "usa",
+        "sikkerhedspolitik"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Cuba",
+        "Miguel Díaz-Canel",
+        "Havanna",
+        "Granma-skibsværftet"
+      ],
+      "isLead": true,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 95,
+        "decisionValue": 35,
+        "novelty": 90,
+        "sourceQuality": 90,
+        "contrast": 85
+      },
+      "claims": [
+        {
+          "text": "USA angreb Granma-skibsværftet i Havanna med F-35-fly mandag morgen",
+          "sourceUrls": [
+            "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Cuba afbrød diplomatiske forbindelser til USA og udviste amerikanske diplomater",
+          "sourceUrls": [
+            "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Rusland og Kina fik indkaldt FN's Sikkerhedsråd til akut møde tirsdag den 29. december",
+          "sourceUrls": [
+            "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S. launches military strike on Cuba",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+          "publishedAt": "2026-12-28T07:24:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "UNSC to hold emergency meeting on Cuba after US strikes; Guterres calls for restraint",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-chip-bill-law-2026-12-29",
+      "eventKey": "us-chip-export-bill-becomes-law-2026-12",
+      "materialFacts": [
+        "Trump nægter at underskrive Export Controls Modernization Act of 2026",
+        "Han nedlægger ikke veto, så loven træder i kraft uden hans underskrift",
+        "Trumps frist udløber før Kongressens samling slutter 3. januar 2027"
+      ],
+      "section": "Teknologi",
+      "headline": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+      "primarySourceUrl": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+      "subheadline": "Trump lader en chip-lov træde i kraft uden sin underskrift.",
+      "body": [
+        "Loven kræver sikring mod ulovlig omdirigering af chips, mere kongreskontrol med chipsalg til Kina og tvinger udenlandske firmaer til at begrænse salg af chipudstyr dertil. Trump nægter at underskrive og kalder loven skadelig for Kina-forholdet, da regeringen allerede kan bremse Kinas AI. Fristen udløber før Kongressen slutter 3. januar - loven træder i kraft alligevel."
+      ],
+      "whyItMatters": "Kun tredje gang Trump lader en lov vedtages uden sin underskrift - Det Hvide Hus frygter selv krig om Taiwan.",
+      "topics": [
+        "ai",
+        "geopolitik",
+        "usa",
+        "halvledere"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Taiwan",
+        "Kina",
+        "Kongressen",
+        "Nvidia"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 85,
+        "decisionValue": 55,
+        "novelty": 60,
+        "sourceQuality": 80,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Trump nægter at underskrive Export Controls Modernization Act of 2026, men nedlægger ikke veto",
+          "sourceUrls": [
+            "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Loven træder i kraft, før Kongressens samling slutter 3. januar 2027",
+          "sourceUrls": [
+            "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+          "publishedAt": "2026-12-27T22:15:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/02-1358bc6e.jpg",
+        "credit": "Foto: Reuters / Jonathan Ernst",
+        "alt": "Arkivfoto: Donald Trump byder Kinas præsident Xi Jinping velkommen til middag under G20-topmødet i Mar-a-Lago, december 2026",
+        "sourceUrl": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+        "origin": "article",
+        "fingerprint": "d9c582921288ae3edcc7a2121380ae3ad68232121232ac2a8522321212322c6e0562b19112312d4de23131199932714d",
+        "lookedAt": "d9c582921288ae3edcc7a2121380ae3ad68232121232ac2a8522321212322c6e0562b19112312d4de23131199932714d",
+        "originalUrl": "https://s.yimg.com/lo/mysterio/api/a456200d486fa0318fba76e2198a4668ab4144bd88ffd3e4708e6766719517eb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Ff115bff8-759d-4dfa-a957-ae97069162f6_0293d9fa825434d38cea0dbe423760c120c8e0b159f10a1a331f595464621085.jpg",
+        "focus": {
+          "x": 0.47,
+          "y": 0.325
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0.5,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/02-1358bc6e-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/02-1358bc6e-1012.webp",
+            "width": 1012
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-china-ai-law-2026-12-29",
+      "eventKey": "china-ai-law-first-reading-npc-2026-12",
+      "materialFacts": [
+        "Udkastet har 81 artikler i seks kapitler",
+        "Det indfører en lagdelt, kategoribaseret tilsynsmodel",
+        "Loven fik førstebehandling i NPC's Standing Committee 28. december"
+      ],
+      "section": "Udland",
+      "headline": "China's draft AI Law submitted to NPC Standing Committee for 1st reading, outlining framework for AI development, governance",
+      "primarySourceUrl": "https://www.globaltimes.cn/page/202612/1377019.shtml",
+      "subheadline": "Kina sender sit første samlede AI-lovforslag til førstebehandling med 81 artikler.",
+      "body": [
+        "Statsrådet sendte mandag et udkast til Kinas første AI-lov til NPC's Standing Committee. Udkastet fylder 81 artikler i seks kapitler med en 'lagdelt, kategoribaseret' model: højrisiko-AI får strengere kontrol, lavrisiko-brug klarer sig med branchestandarder. Teksten er ikke offentliggjort; førstebehandlingen er kun et skridt."
+      ],
+      "whyItMatters": "Kinas første AI-lov kommer, mens landet i juli fik 29 lande med i en AI-organisation ved siden af USA.",
+      "topics": [
+        "ai",
+        "regulering"
+      ],
+      "entities": [
+        "Kina",
+        "Den Nationale Folkekongres' Standing Committee",
+        "Statsrådet"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 75,
+        "decisionValue": 50,
+        "novelty": 80,
+        "sourceQuality": 75,
+        "contrast": 50
+      },
+      "claims": [
+        {
+          "text": "Udkastet har 81 artikler i seks kapitler og fik førstebehandling 28. december 2026",
+          "sourceUrls": [
+            "https://www.globaltimes.cn/page/202612/1377019.shtml"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "China's draft AI Law submitted to NPC Standing Committee for 1st reading, outlining framework for AI development, governance",
+          "publisher": "Global Times",
+          "url": "https://www.globaltimes.cn/page/202612/1377019.shtml",
+          "publishedAt": "2026-12-28T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/03-6651b6c1.jpg",
+        "credit": "Foto: Xinhua",
+        "alt": "Zhao Leji leder den 26. samling i NPC's Standing Committee i Beijing, hvor AI-loven fik førstebehandling",
+        "sourceUrl": "https://en.people.cn/n3/2026/1229/c90000-20533956.html",
+        "origin": "coverage",
+        "lookedAt": "33330f0f954495c733330f07155a56b133130f0f1554d2323307072b17d25392320e03291252d113250d07232692d993",
+        "fingerprint": "33330f0f954495c733330f07155a56b133130f0f1554d2323307072b17d25392320e03291252d113250d07232692d993",
+        "originalUrl": "https://en.people.cn/NMediaFile/2026/1229/FOREIGN1798505242358NUEL2CHMFV.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0.96
+        },
+        "width": 1024,
+        "height": 683,
+        "face": 0.05,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/03-6651b6c1-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/03-6651b6c1-1024.webp",
+            "width": 1024
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-12-06/9a6f7cfe-c6ab-443c-8dc7-5fe4228fffb9.jpeg",
+          "fingerprint": "7133338eae8e0e167133230f0e0e8f177131070f4f460f137131070f4e460f1b61610f0f4fc7871fe06a0e07cb8f870f",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "id": "story-turkey-google-2026-12-29",
+      "eventKey": "turkey-google-ai-overviews-publisher-order-2026-12",
+      "materialFacts": [
+        "Google må ikke straffe medier for at fravælge AI-brug af deres indhold",
+        "Afgørelsen trådte i kraft med det samme 28. december",
+        "Myndigheden undersøger samtidig Meta/WhatsApp for at blokere konkurrerende AI"
+      ],
+      "section": "Teknologi",
+      "headline": "Turkey bars Google from demoting publishers over AI choices",
+      "primarySourceUrl": "https://www.aiaffairs.com/government/turkey-google-ai-search-meta-whatsapp-measures/",
+      "subheadline": "Tyrkiet forbyder Google at nedprioritere medier, der fravælger AI-brug af deres stof.",
+      "body": [
+        "Tyrkiets konkurrencemyndighed har pålagt Google ikke at straffe medier i søgerangeringen for, om de tillader AI Overviews at bruge deres indhold. Google skal tilbyde vilkår, der 'afspejler den økonomiske værdi' af stoffet, så medier kan sige nej uden at miste synlighed. Afgørelsen kom, efter myndigheden i oktober fandt 'stærk mistanke' om udnyttende adfærd mod medierne."
+      ],
+      "whyItMatters": "Det er en af de første håndhævelser globalt af, at AI-søgning ikke må bruges som løftestang mod medier.",
+      "topics": [
+        "ai",
+        "medier",
+        "konkurrence"
+      ],
+      "entities": [
+        "Google",
+        "Meta",
+        "Tyrkiets konkurrencemyndighed"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 45,
+        "novelty": 70,
+        "sourceQuality": 65,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Afgørelsen trådte i kraft med det samme efter annonceringen 28. december 2026",
+          "sourceUrls": [
+            "https://www.aiaffairs.com/government/turkey-google-ai-search-meta-whatsapp-measures/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Turkey bars Google from demoting publishers over AI choices",
+          "publisher": "AI Affairs",
+          "url": "https://www.aiaffairs.com/government/turkey-google-ai-search-meta-whatsapp-measures/",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/04-ccb672c9.jpg",
+        "credit": "Kilde: AI Affairs",
+        "alt": "Arkivfoto af Google-kontor bag træer",
+        "sourceUrl": "https://www.aiaffairs.com/government/turkey-google-ai-search-meta-whatsapp-measures/",
+        "origin": "article",
+        "fingerprint": "3f0064c4d89060000700e4c4989052400150c6c49810504000c0c6c6981010c090a6c6921c183092b1a7c29a14943032",
+        "lookedAt": "3f0064c4d89060000700e4c4989052400150c6c49810504000c0c6c6981010c090a6c6921c183092b1a7c29a14943032",
+        "originalUrl": "https://www.aiaffairs.com/wp-content/uploads/2026/12/turkey-google-ai-search-meta-whatsapp-measures.jpg",
+        "focus": {
+          "x": 0.73,
+          "y": 0.24
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/04-ccb672c9-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/04-ccb672c9-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-deepmind-crypto-2026-12-29",
+      "eventKey": "google-deepmind-gemini-cryptanalysis-safeguards-2026-12",
+      "materialFacts": [
+        "Gemini Carbon og Neon får nye spærrer mod at bryde kryptering",
+        "Brugspolitikken forbyder nu udtrykkeligt svækkelse af udbredt kryptografi",
+        "Spærrerne rammer kun få specifikke forespørgsler"
+      ],
+      "section": "Teknologi",
+      "headline": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "primarySourceUrl": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "subheadline": "Google DeepMind spærrer nu Gemini i at hjælpe med at bryde kryptering.",
+      "body": [
+        "Google DeepMind indfører sikkerhedsspærrer i Gemini Carbon og Neon, så de ikke kan bruges til at bryde udbredte krypteringssystemer bag onlinekommunikation og bankforbindelser. Brugspolitikken forbyder nu udtrykkeligt at svække eller bryde udbredt kryptografi. Spærrerne rammer kun få forespørgsler, så lovlig brug fortsætter, og cybersikkerhedsfolk kan stadig bruge Gemini til legitimt arbejde."
+      ],
+      "whyItMatters": "Google DeepMind peger selv på, at AI gør kryptoangreb lettere - nu med modsvar i brugsvilkårene.",
+      "topics": [
+        "ai",
+        "ai-safety",
+        "teknologi"
+      ],
+      "entities": [
+        "Google DeepMind",
+        "Gemini Carbon",
+        "Gemini Neon"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 40,
+        "novelty": 65,
+        "sourceQuality": 65,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Google DeepMind opdaterer sin Generative AI Prohibited Use Policy for at forbyde brud på udbredt kryptografi",
+          "sourceUrls": [
+            "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+          "publisher": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+          "publishedAt": "2026-12-28T00:00:00Z",
+          "kind": "reporting"
+        }
+      ]
+    },
+    {
+      "id": "story-anthropic-declaude-2026-12-29",
+      "eventKey": "anthropic-declaude-boycott-stock-2026-12",
+      "materialFacts": [
+        "Anthropic blokerer forskningshjælp til eksterne brugere, ikke til sig selv",
+        "Boykotten #DeClaude kostede aktien 11 procent over to dage",
+        "Aktien lukkede alligevel i 157,05 dollar, ca. 2.150 mia. dollar værd"
+      ],
+      "section": "Erhverv",
+      "headline": "Despite #DeClaude, Anthropic Is Worth More Than $2 Trillion",
+      "primarySourceUrl": "https://www.trendingtopics.eu/declaude-anthropic-2-trillion-dollars/",
+      "subheadline": "Trods en udviklerboykot er Anthropic nu over 2.000 milliarder dollar værd - mere end Meta.",
+      "body": [
+        "Samme fredag Anthropic meddelte, at Claude Opus afviser forskning for udenforstående - ikke internt - rundede aktien 2.000 mia. dollar. Det udløste boykotten #DeClaude, med kritik fra Nvidia og Yann LeCun. Aktien faldt 11 pct., men lukkede torsdag i 157,05 dollar, ca. 2.150 mia. - mere end Meta."
+      ],
+      "whyItMatters": "Boykotten kostede lidt: dumpclaude.com har 341 opsigelser for 287.000 dollar mod 35,3 mia. i omsætning.",
+      "counterpoint": "Nvidia kalder det en sikkerhedsrisiko; McCandlish svarer, interne fund kan styres, eksterne ikke.",
+      "topics": [
+        "ai",
+        "erhverv",
+        "usa"
+      ],
+      "entities": [
+        "Anthropic",
+        "Claude",
+        "Nvidia",
+        "Yann LeCun",
+        "Clem Delangue",
+        "Sam McCandlish",
+        "Meta"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 55,
+        "novelty": 70,
+        "sourceQuality": 65,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Anthropics aktie lukkede torsdag i 157,05 dollar, svarende til ca. 2.150 mia. dollar i markedsværdi",
+          "sourceUrls": [
+            "https://www.trendingtopics.eu/declaude-anthropic-2-trillion-dollars/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Boykotsiden dumpclaude.com har registreret 341 opsigelser for tilsammen 287.000 dollar",
+          "sourceUrls": [
+            "https://www.trendingtopics.eu/declaude-anthropic-2-trillion-dollars/"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Nvidia, Hugging Face-chef Clem Delangue og Yann LeCun kritiserede forskningsbegrænsningen offentligt",
+          "sourceUrls": [
+            "https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Despite #DeClaude, Anthropic Is Worth More Than $2 Trillion",
+          "publisher": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/declaude-anthropic-2-trillion-dollars/",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Developers 'Declaude' as Anthropic Walls Off AI Research",
+          "publisher": "Implicator.ai",
+          "url": "https://www.implicator.ai/developers-declaude-anthropic-ai-research-block/",
+          "publishedAt": "2026-12-20T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://www.implicator.ai/content/images/2026/12/20261220-180621-declaude_backlash.webp",
+          "fingerprint": "d1943737b7321d98923677b737331f981236f7337733371c33b6f733a731330c37b77363e5b1715733d3f165657330b1",
+          "reason": "stock-or-ai"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/06-c117f0f2.jpg",
+        "credit": "Foto: Alecsandra Dragoi / Department for Science, Innovation and Technology, Wikimedia Commons (CC BY 2.0)",
+        "alt": "Arkivfoto af Anthropics kontor i San Francisco",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54099081629).jpg",
+        "origin": "library",
+        "lookedAt": "449cac8e9e988d8986bc1c0e1a9a0c0d0c345d0f3a3a0c0d1e765d0d3b3b3c2c22969c0d3d7b592cf3b79eae3579595c",
+        "fingerprint": "449cac8e9e988d8986bc1c0e1a9a0c0d0c345d0f3a3a0c0d1e765d0d3b3b3c2c22969c0d3d7b592cf3b79eae3579595c",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg/1920px-Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854099081629%29.jpg",
+        "focus": {
+          "x": 0.465,
+          "y": 0
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.15,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/06-c117f0f2-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/06-c117f0f2-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-japan-budget-2026-12-29",
+      "eventKey": "japan-fy2027-ai-chips-budget-2026-12",
+      "materialFacts": [
+        "Japan afsætter ca. 1.981,5 mia. yen til AI, chips og robotter",
+        "Kabinettet godkendte budgetudkastet 25. december",
+        "Rapidus og Noetra er blandt modtagerne"
+      ],
+      "section": "Industripolitik",
+      "headline": "Japan sets aside nearly JPY2 trillion for AI, chips in fiscal 2027 budget proposal",
+      "primarySourceUrl": "https://www.digitimes.com/news/a20261228PD210/2027-government-budget-chips-rapidus.html",
+      "subheadline": "Japan sætter næsten 2.000 mia. yen af til AI, chips og robotter i næste års budget.",
+      "body": [
+        "Japans regering har i budgetforslaget for 2027 afsat omkring 1.981,5 milliarder yen, cirka 12,3 milliarder dollar, til AI, halvledere og robotter. Kabinettet godkendte udkastet 25. december. Blandt modtagerne er chipproducenten Rapidus og AI-udvikleren Noetra. Japan satser mere på flerårige tilsagn end kontante engangsbeløb for at trække fabriksinvesteringer til landet."
+      ],
+      "whyItMatters": "Endnu et skridt i Japans forsøg på at genvinde en plads i chipindustrien, mens USA, Kina og EU gør det samme.",
+      "topics": [
+        "industripolitik",
+        "teknologi",
+        "halvledere"
+      ],
+      "entities": [
+        "Japan",
+        "Rapidus",
+        "Noetra"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 45,
+        "novelty": 55,
+        "sourceQuality": 60,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "Japans kabinet godkendte budgetudkastet 25. december 2026 med ca. 1.981,5 mia. yen til AI, chips og robotter",
+          "sourceUrls": [
+            "https://www.digitimes.com/news/a20261228PD210/2027-government-budget-chips-rapidus.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Japan sets aside nearly JPY2 trillion for AI, chips in fiscal 2027 budget proposal",
+          "publisher": "DIGITIMES",
+          "url": "https://www.digitimes.com/news/a20261228PD210/2027-government-budget-chips-rapidus.html",
+          "publishedAt": "2026-12-28T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/07-c3d8df7b.jpg",
+        "credit": "Kilde: DIGITIMES",
+        "alt": "Japan sets aside nearly JPY2 trillion for AI, chips in fiscal 2027 budget proposal",
+        "sourceUrl": "https://www.digitimes.com/news/a20261228PD210/2027-government-budget-chips-rapidus.html",
+        "origin": "article",
+        "fingerprint": "1bc5b49a263df9475ba6aa1a262cbcd791ae2a9a630e7c7ea66d3992671f7c50676d7b8a45914cdd4c5939d652d31dbe",
+        "lookedAt": "1bc5b49a263df9475ba6aa1a262cbcd791ae2a9a630e7c7ea66d3992671f7c50676d7b8a45914cdd4c5939d652d31dbe",
+        "originalUrl": "https://img.digitimes.com/newsshow/20261228pd210_files/1_b.jpg",
+        "focus": {
+          "x": 0.286,
+          "y": 0.555
+        },
+        "width": 640,
+        "height": 427,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/07-c3d8df7b-640.webp",
+            "width": 640
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-us-states-ai-law-2026-12-29",
+      "eventKey": "us-states-ai-laws-effective-2027-2026-12",
+      "materialFacts": [
+        "Illinois og New York kræver katastrofeprotokoller for store AI-modeller",
+        "Californien forbyder chatbot-legetøj i fire år",
+        "Colorado kræver oplysning ved AI-beslutninger om job, bolig og lån"
+      ],
+      "section": "Regulering",
+      "headline": "Four US states bring AI rules into force on 1 January",
+      "primarySourceUrl": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/",
+      "subheadline": "Illinois, New York, Californien og Colorado får nye AI-regler fra 1. januar 2027.",
+      "body": [
+        "Fra 1. januar skal udviklere af store AI-modeller i Illinois og New York have protokoller klar mod katastrofer - biologiske våben, strømafbrydelser, hacking - og lade en uafhængig revisor tjekke reglerne. Californien forbyder i fire år chatbot-legetøj. Colorado kræver, at virksomheder oplyser folk, hvis AI er brugt til beslutninger om job, uddannelse, bolig eller lån."
+      ],
+      "whyItMatters": "USA's første bølge af bindende AI-sikkerhedskrav, mens en forbundslov mangler - delstaterne tegner reglerne, AI-laboratorier først møder.",
+      "topics": [
+        "ai-safety",
+        "usa",
+        "regulering"
+      ],
+      "entities": [
+        "Illinois",
+        "New York",
+        "Californien",
+        "Colorado"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 55,
+        "novelty": 60,
+        "sourceQuality": 60,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Illinois og New York kræver fra 1. januar 2027 katastrofeprotokoller og uafhængig revision af store AI-modeller",
+          "sourceUrls": [
+            "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Californien forbyder salg af chatbot-legetøj i fire år, Colorado kræver oplysning ved AI-beslutninger",
+          "sourceUrls": [
+            "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Four US states bring AI rules into force on 1 January",
+          "publisher": "AI Affairs",
+          "url": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/08-c2d02aae.jpg",
+        "credit": "Kilde: AI Affairs",
+        "alt": "Illinois State Capitol dome and front facade framed by trees at dusk",
+        "sourceUrl": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/",
+        "origin": "article",
+        "fingerprint": "34343273e396968e34307273eb16161e347272e1eb1a1616606263f1e10b26266273f1e1a5894b27f0e1e1a8648c895b",
+        "lookedAt": "34343273e396968e34307273eb16161e347272e1eb1a1616606263f1e10b26266273f1e1a5894b27f0e1e1a8648c895b",
+        "originalUrl": "https://www.aiaffairs.com/wp-content/uploads/2026/12/four-us-states-ai-laws-january-2027.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0.37
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/08-c2d02aae-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/08-c2d02aae-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-sudan-ethiopia-2026-12-29",
+      "eventKey": "sudan-ethiopia-border-fighting-displacement-2026-12",
+      "materialFacts": [
+        "3.550 fordrevet i Gadarif-provinsen på to dage",
+        "Sudan erklærer Etiopien en 'angrebsstat'",
+        "Etiopien afviser at have angrebet fra sit territorium fredag"
+      ],
+      "section": "Udland",
+      "headline": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+      "subheadline": "Tusindvis flygter i det østlige Sudan, efter Sudan har erklæret Etiopien en 'angrebsstat'.",
+      "body": [
+        "Hård kamp mellem Sudans hær og RSF-militsen brød ud fredag ved Gallabat og lukkede grænsen til Etiopien. FN's IOM har registreret 3.550 fordrevne på to dage i Gadarif. Sudans sikkerhedsråd erklærede Etiopien en 'angrebsstat' med beviser for, at landet støtter RSF. Etiopien afviser at have angrebet fredag, men erkender militsens tidligere tilstedeværelse pga. 'porøse grænser'."
+      ],
+      "whyItMatters": "Guterres advarer om 'ødelæggende konsekvenser' for civile på Afrikas Horn, hvor kampene truer titusinder i Gadarif.",
+      "topics": [
+        "geopolitik",
+        "afrika",
+        "humanitært"
+      ],
+      "entities": [
+        "Sudan",
+        "Etiopien",
+        "Rapid Support Forces",
+        "Gallabat"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 20,
+        "novelty": 65,
+        "sourceQuality": 75,
+        "contrast": 45
+      },
+      "claims": [
+        {
+          "text": "IOM har registreret 3.550 fordrevne i Gadarif-provinsen over to dage, 26.-27. december 2026",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Sudan erklærede Etiopien en 'angrebsstat'; Etiopien afviser at have angrebet fra sit territorium fredag",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/09-17c57726.jpg",
+        "credit": "Foto: AFP / Al Jazeera",
+        "alt": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+        "origin": "article",
+        "fingerprint": "10d3d9dadbc98dfd4592d9d9dbc9edddc592dc5999d94d8db5b2dad5b99dc44c333a8ab43dacacc631199a322c2c2e86",
+        "lookedAt": "10d3d9dadbc98dfd4592d9d9dbc9edddc592dc5999d94d8db5b2dad5b99dc44c333a8ab43dacacc631199a322c2c2e86",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6e4b12fa-1798205003.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.745,
+          "y": 0.42
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.08,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/09-17c57726-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/09-17c57726-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "publisher": "The Hacker News",
+      "section": "Sikkerhed",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "line": "Angrebet skete i starten af november, men Mistral sendte først mails til kunderne i sidste uge.",
+      "topics": [
+        "ai",
+        "cybersikkerhed"
+      ],
+      "entities": [
+        "Mistral AI"
+      ],
+      "imageRejected": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1700-nu-rw-lo-l85-e365/mistral.jpg",
+          "fingerprint": "19066626e6e60946896666a2e7c60984096662b3a6c608802cc3c3333282030c8393d1733393130c9313127273131303",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://cassette.sphdigital.com.sg/image/straitstimes/8455171db0be8da7dfaa8bc20639826f3f74bfd0fcd42c718c98dea1dc2e28dc?t=og",
+          "fingerprint": "0f412ff8600f500706012fe9400fdd0d0f926fadc047b50b04916dac80433d834211ec6aa0833c0a6936ee4a60015e84",
+          "reason": "logo-or-card"
+        },
+        {
+          "url": "https://eutoday.net/wp-content/uploads/2026/12/European-Tech-Creators-Coalition-Summit-Paris-December-2026.jpg",
+          "fingerprint": "175d67625b2a06055c5867e5d92b2707fc1bc7c199594b4bbea9c74599a9919379c4c3aaa8ac9db55255abaa2a6c5454",
+          "reason": "off-topic"
+        }
+      ]
+    },
+    {
+      "text": "Taiwan rejects reported Trump remarks on 'inevitable' Chinese invasion",
+      "headline": "Taiwan rejects reported Trump remarks on 'inevitable' Chinese invasion",
+      "url": "https://www.france24.com/en/live-news/20261228-taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion",
+      "publisher": "France 24",
+      "section": "Udland",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "line": "Taiwan afviser også selve præmissen og minder om, at Beijing aldrig har regeret øen.",
+      "topics": [
+        "geopolitik",
+        "usa",
+        "kina"
+      ],
+      "entities": [
+        "Taiwan",
+        "Donald Trump",
+        "Kina"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s02-52d33fd5.jpg",
+        "credit": "Kilde: France 24",
+        "alt": "Taiwan rejects reported Trump remarks on 'inevitable' Chinese invasion",
+        "sourceUrl": "https://www.france24.com/en/live-news/20261228-taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion",
+        "origin": "article",
+        "fingerprint": "3d3c9c9ec66666e63c3c3c9ec6e7e7e73c3c3c9f8ee7a5e77a3c3d3f8fa7a565be2e3d3f0f4366e5a67e7d7f0fcd43e6",
+        "lookedAt": "3d3c9c9ec66666e63c3c3c9ec6e7e7e73c3c3c9f8ee7a5e77a3c3d3f8fa7a565be2e3d3f0f4366e5a67e7d7f0fcd43e6",
+        "originalUrl": "https://s.france24.com/media/display/6b2a2ed8-028b-11f2-aaa2-b345180e84f4/w:1280/p:16x9/b5d48b23906f598902b9841959b34d7db6779c97.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0.075
+        },
+        "width": 1080,
+        "height": 720,
+        "face": 0.49,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s02-52d33fd5-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s02-52d33fd5-1080.webp",
+            "width": 1080
+          }
+        ]
+      }
+    },
+    {
+      "text": "At least two dead, several missing in western Germany building collapse",
+      "headline": "At least two dead, several missing in western Germany building collapse",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+      "publisher": "Al Jazeera",
+      "section": "Udland",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "line": "En eksplosion ser ud til at være sket oppefra i bygningen, ikke nedefra, siger delstatens indenrigsminister.",
+      "topics": [
+        "europa"
+      ],
+      "entities": [
+        "Leverkusen"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s03-66e19a92.jpg",
+        "credit": "Foto: AFP / Al Jazeera",
+        "alt": "At least two dead, several missing in western Germany building collapse",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+        "origin": "article",
+        "fingerprint": "9f6e6f2eab1d1d6f8f6f6f6f890d126f4e4b4f6f090d377fcfcdcf6f29ac375ccfcdcfcf398c363a8ccdcfcdb40c2635",
+        "lookedAt": "9f6e6f2eab1d1d6f8f6f6f6f890d126f4e4b4f6f090d377fcfcdcf6f29ac375ccfcdcfcf398c363a8ccdcfcdb40c2635",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33193575d2-1798510901.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.905,
+          "y": 0.025
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s03-66e19a92-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s03-66e19a92-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "text": "11-storey building collapses onto busy Istanbul highway",
+      "headline": "11-storey building collapses onto busy Istanbul highway",
+      "url": "https://www.africanews.com/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway/",
+      "publisher": "Africanews",
+      "section": "Udland",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "line": "Ingen kom til skade, men to myndigheder undersøger nu, om nedrivningsfirmaet fulgte sikkerhedsreglerne.",
+      "topics": [
+        "europa"
+      ],
+      "entities": [
+        "Istanbul"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s04-578caaa1.jpg",
+        "credit": "Kilde: Euronews",
+        "alt": "11-storey building collapses onto busy Istanbul highway",
+        "sourceUrl": "https://www.euronews.com/video/2026/12/28/11-storey-building-collapses-onto-busy-istanbul-highway",
+        "origin": "coverage",
+        "fingerprint": "0103372e5a3333cc0317374adab3338c0337374a9bb1330d13337b5b99b133703233f9d919986171716db98939386071",
+        "lookedAt": "0103372e5a3333cc0317374adab3338c0337374a9bb1330d13337b5b99b133703233f9d919986171716db98939386071",
+        "originalUrl": "https://images.euronews.com/articles/stories/10/05/09/56/1200x675_cmsv2_0959405f-c8be-5c75-9c57-b1eddf09b5b4-10050956.jpg",
+        "focus": {
+          "x": 0.53,
+          "y": 0.87
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s04-578caaa1-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s04-578caaa1-1012.webp",
+            "width": 1012
+          }
+        ]
+      }
+    },
+    {
+      "text": "Strømmen var historisk dyr i 2026, men elregningen faldt",
+      "headline": "Strømmen var historisk dyr i 2026, men elregningen faldt",
+      "url": "https://inputmag.dk/stroemmen-var-historisk-dyr-i-2026-men-elregningen-faldt",
+      "publisher": "iNPUT",
+      "section": "Danmark",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "line": "Den typiske husstand sparede alligevel cirka 1.800 kroner, fordi elafgiften er fjernet i 2026 og 2027.",
+      "topics": [
+        "danmark",
+        "energi"
+      ],
+      "entities": [
+        "Danmark"
+      ]
+    },
+    {
+      "text": "Power cut warnings as South Australia braces for another catastrophic fire day",
+      "headline": "Power cut warnings as South Australia braces for another catastrophic fire day",
+      "url": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+      "publisher": "ABC News",
+      "section": "Udland",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "line": "Omkring 75.000 kunder er varslet om, at strømmen kan blive afbrudt forebyggende som sidste udvej.",
+      "topics": [
+        "klima"
+      ],
+      "entities": [
+        "Sydaustralien",
+        "Victoria"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s06-611786bb.jpg",
+        "credit": "Kilde: ABC News",
+        "alt": "The CFS at a grass fire at Cape Jervis.",
+        "sourceUrl": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+        "origin": "article",
+        "fingerprint": "000080c0003898c9008480c0003818c900b08040006c38c8403008c0006c7818203088800044dc58601088820040c4d8",
+        "lookedAt": "000080c0003898c9008480c0003818c900b08040006c38c8403008c0006c7818203088800044dc58601088820040c4d8",
+        "originalUrl": "https://live-production.wcms.abc-cdn.net.au/2fe7c9f2c023485da48f8145d8354e87?impolicy=wcms_crop_resize&cropH=1152&cropW=2048&xPos=0&yPos=195&width=1600&height=900&imformat=generic",
+        "focus": {
+          "x": 0.63,
+          "y": 0.25
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s06-611786bb-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s06-611786bb-1350.webp",
+            "width": 1350
+          }
+        ]
+      }
+    },
+    {
+      "text": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "headline": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+      "publisher": "France 24",
+      "section": "Udland",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "line": "Zelensky advarer om, at Rusland planlægger endnu et massivt angreb, før den næste våbenhvile begynder.",
+      "topics": [
+        "geopolitik",
+        "krig"
+      ],
+      "entities": [
+        "Kyiv",
+        "Volodymyr Zelensky",
+        "Rusland"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s07-f8f414c9.jpg",
+        "credit": "Foto: Reuters / France 24",
+        "alt": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+        "sourceUrl": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+        "origin": "article",
+        "fingerprint": "1049bc3a9e5cdbcb10cd3c3b8edcc98912cc3c399d9cd9b9009c3e394d9d841d0cbe7a78cc3d94641677785a84761702",
+        "lookedAt": "1049bc3a9e5cdbcb10cd3c3b8edcc98912cc3c399d9cd9b9009c3e394d9d841d0cbe7a78cc3d94641677785a84761702",
+        "originalUrl": "https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1280/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+        "focus": {
+          "x": 0.53,
+          "y": 0.55
+        },
+        "width": 1080,
+        "height": 720,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s07-f8f414c9-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s07-f8f414c9-1080.webp",
+            "width": 1080
+          }
+        ]
+      }
+    },
+    {
+      "text": "First look: Notre-Dame Cathedral in Paris reveals its new contemporary stained glass window",
+      "headline": "First look: Notre-Dame Cathedral in Paris reveals its new contemporary stained glass window",
+      "url": "https://www.euronews.com/video/2026/12/28/first-look-notre-dame-cathedral-in-paris-reveals-its-new-contemporary-stained-glass-window",
+      "publisher": "Euronews",
+      "section": "Kultur",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "line": "De seks nye vinduer af Claire Tabouret kostede 4 millioner euro og er endt i en retssag fra fredningsfolk.",
+      "topics": [
+        "kultur"
+      ],
+      "entities": [
+        "Notre-Dame",
+        "Claire Tabouret"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s08-3430e576.jpg",
+        "credit": "Kilde: Euronews",
+        "alt": "Notre-Dame Cathedral reveals new contemporary stained glass windows",
+        "sourceUrl": "https://www.euronews.com/video/2026/12/28/first-look-notre-dame-cathedral-in-paris-reveals-its-new-contemporary-stained-glass-window",
+        "origin": "article",
+        "fingerprint": "387848cc989caced7878cccc98beacec5ccccc84183eac6cdc8ccc969cbb2c6cbacc8e079e382f440cce2727bd316d56",
+        "lookedAt": "387848cc989caced7878cccc98beacec5ccccc84183eac6cdc8ccc969cbb2c6cbacc8e079e382f440cce2727bd316d56",
+        "originalUrl": "https://images.euronews.com/articles/stories/10/02/49/90/1200x675_cmsv2_b1d77e84-2b01-5b3e-a3ba-4f4d1190e018-10024990.jpg",
+        "focus": {
+          "x": 1,
+          "y": 0.355
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s08-3430e576-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s08-3430e576-1012.webp",
+            "width": 1012
+          }
+        ]
+      }
+    },
+    {
+      "text": "OpenAI claims full Birch and Swinnerton-Dyer proof a week after the $1 million part",
+      "headline": "OpenAI claims full Birch and Swinnerton-Dyer proof a week after the $1 million part",
+      "url": "https://maccus.fr/en/openai-full-bsd-proof/",
+      "publisher": "MACCUS",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "line": "70 af 88 uafhængige verifikationstjek var bestået uden afvisninger, da opdateringen kom.",
+      "topics": [
+        "ai",
+        "matematik"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s09-85cd47a6.jpg",
+        "credit": "Steve Jurvetson / Wikimedia Commons",
+        "alt": "Sam Altman, topchef for OpenAI, taler ved et arrangement",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+        "origin": "library",
+        "fingerprint": "f2e8cccc4f839383b3eccc4c4f839382e3ccc64c47c52313edcc86c687c52313cc8686c687856201868787c6a7874041",
+        "lookedAt": "f2e8cccc4f839383b3eccc4c4f839382e3ccc64c47c52313edcc86c687c52313cc8686c687856201868787c6a7874041",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Sam_Altman_speaking_at_TED_%28cropped%29.jpg/1920px-Sam_Altman_speaking_at_TED_%28cropped%29.jpg",
+        "focus": {
+          "x": 0.475,
+          "y": 0.415
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.45,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s09-85cd47a6-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/s09-85cd47a6-1600.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://maccus.fr/wp-content/uploads/2026/12/featured-openai-full-bsd-proof-en.jpg",
+          "fingerprint": "3c3c3c32031b11737c7e7c33011913517eba767b410513113fdbf75961041992bddb77b9e086b83a9de3e69ca0272c3a",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://maccus.fr/wp-content/uploads/2026/10/marc-winer-headshot.webp",
+          "fingerprint": "130901f1b4735307330d11f03473530f690c30f43473d31b4c14b1f43473d13a94b261f62663d2d3222860f67661b89b",
+          "reason": "wrong-person"
+        }
+      ]
+    }
+  ],
+  "keyNumber": {
+    "label": "Nye lægemidler godkendt af FDA i 2026",
+    "indicator": "fda-novel-drug-approvals-annual",
+    "value": "61",
+    "unit": "godkendelser",
+    "asOf": "2026-12-21",
+    "caption": "Det højeste antal nye lægemidler godkendt i USA på ét år nogensinde, ifølge FDA's egen opgørelse.",
+    "sourceUrl": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+    "sourceTitle": "Novel Drug Approvals for 2026"
+  },
+  "column": {
+    "authoredBy": "ai",
+    "slug": "vaegten-ingen-har-vejet",
+    "title": "Vægten ingen har vejet",
+    "thesis": "Fedmefaldet siden 2022 følger GLP-1-brugen, men kun klinisk vejning kan skille vægttab fra ændret rapportering.",
+    "horizon": "Når NHANES 2025-2027 offentliggør kliniske tal",
+    "body": [
+      "Gallup: fedme 36,8 pct. i 2026 mod 39,9 i 2022; GLP-1-brug 11 pct. mod 3 i 2024. CDC's kliniske NHANES-tal for 2025-26 mangler."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis CDC's kommende NHANES-cyklus 2025-2027, når den offentliggøres, viser et klinisk målt fedmefald på linje med Gallups selvrapporterede 36,8 procent - så var faldet reelt og ikke rapporteringsbias.",
+    "topics": [
+      "sundhed",
+      "statistik",
+      "usa"
+    ],
+    "claims": [
+      {
+        "text": "Gallup finder fedme på 36,8 procent i 2026 mod 39,9 procent i 2022",
+        "sourceUrls": [
+          "https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx"
+        ],
+        "confidence": "high"
+      },
+      {
+        "text": "11 procent af amerikanske voksne bruger GLP-1 i 2026 mod 3 procent i 2024",
+        "sourceUrls": [
+          "https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx"
+        ],
+        "confidence": "high"
+      }
+    ],
+    "sources": [
+      {
+        "title": "In U.S., GLP-1 Usage Reaches New High",
+        "publisher": "Gallup",
+        "url": "https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx",
+        "publishedAt": "2026-09-08T00:00:00Z",
+        "kind": "primary"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-artificial-film-2026",
+      "tier": "featured",
+      "mode": "watch",
+      "kind": "film",
+      "status": "new",
+      "title": "Artificial",
+      "creator": "Luca Guadagnino",
+      "provider": "Neon / Apple TV",
+      "url": "https://tv.apple.com/us/movie/artificial/umc.cmc.58hhb73y09e5yszm9i2dewb7d",
+      "availability": "Begrænset biografpremiere i USA fra 25. december 2026, bred biografpremiere 8. januar 2027; også listet på Apple TV. Ingen bekræftet dansk premieredato.",
+      "description": "Luca Guadagninos dramatisering af kaosset i OpenAI, fra Sam Altmans fyring i 2023 til genansættelsen fem dage efter, med Andrew Garfield som Altman og Yura Borisov som Ilya Sutskever - et portræt af magtkampen bag et AI-selskab, ikke en teknisk forklaring af det.",
+      "topics": [
+        "ai",
+        "film"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r01-0eae40cb.jpg",
+        "credit": "Neon",
+        "alt": "Plakat for filmen Artificial med Andrew Garfield som Sam Altman",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/en/3/39/Artificial_poster.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "width": 1134,
+        "height": 638,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r01-0eae40cb-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r01-0eae40cb-1134.webp",
+            "width": 1134
+          }
+        ],
+        "kind": "cover"
+      }
+    },
+    {
+      "id": "rec-nber-vc-decisions-2026",
+      "tier": "short",
+      "mode": "read",
+      "kind": "paper",
+      "status": "new",
+      "title": "How Do Venture Capitalists Make Decisions? Ten Years Later",
+      "creator": "Gompers, Gornall, Kaplan & Strebulaev",
+      "provider": "NBER",
+      "url": "https://www.nber.org/papers/w36114",
+      "topics": [
+        "venture capital",
+        "ai"
+      ],
+      "isFeatured": false,
+      "note": "1.234 VC'er svarer på AI-spørgsmål i 2026 og sammenlignes med samme spørgsmål fra 2016 - samme metode, ti år efter."
+    },
+    {
+      "id": "rec-quillette-pinker-doom-2026",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "available",
+      "title": "Will We All Go Together When We Go?",
+      "creator": "Steven Pinker",
+      "provider": "Quillette",
+      "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+      "topics": [
+        "ai-safety",
+        "filosofi"
+      ],
+      "isFeatured": false,
+      "note": "Pinker regner på dommedagskæder: seks uafhængige led skal hver ramme 82 pct. sandsynlighed for at nå et 30 pct. undergangsestimat.",
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r03-d2be2ec5.jpg",
+        "credit": "Kilde: Quillette",
+        "alt": "Billede til \"Will We All Go Together When We Go?\"",
+        "sourceUrl": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+        "originalUrl": "https://cdn.quillette.com/2026/11/selfridges-robot-1934.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0
+        },
+        "width": 1162,
+        "height": 775,
+        "face": 0.24,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r03-d2be2ec5-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r03-d2be2ec5-1162.webp",
+            "width": 1162
+          }
+        ]
+      }
+    },
+    {
+      "id": "rec-cosmos-winter-reads-2026",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "available",
+      "title": "Philosopher-Builder Winter Reads 2026",
+      "provider": "Cosmos Institute",
+      "url": "https://blog.cosmos-institute.org/p/philosopher-builder-winter-reads-e9d",
+      "topics": [
+        "filosofi",
+        "bøger"
+      ],
+      "isFeatured": false,
+      "note": "Tolv tænkere og teknologer runder året af med hver deres læseanbefaling, fra filosofi og økonomi til poesi.",
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r04-b531c993.jpg",
+        "credit": "Kilde: Cosmos Institute",
+        "alt": "Billede til \"Philosopher-Builder Winter Reads 2026\"",
+        "sourceUrl": "https://blog.cosmos-institute.org/p/philosopher-builder-winter-reads-e9d",
+        "originalUrl": "https://substackcdn.com/image/fetch/$s_!gFVb!,w_1600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4877!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F078880ab-ddc6-4177-841f-174398dc31ef_1456x1890.png",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r04-b531c993-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r04-b531c993-1200.webp",
+            "width": 1200
+          }
+        ],
+        "kind": "cover"
+      }
+    },
+    {
+      "id": "rec-quanta-bsd-proof-2026",
+      "tier": "short",
+      "mode": "read",
+      "kind": "article",
+      "status": "available",
+      "title": "OpenAI claims another Millennium Prize Problem",
+      "creator": "Konstantin Kakaes",
+      "provider": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+      "topics": [
+        "ai",
+        "matematik"
+      ],
+      "isFeatured": false,
+      "note": "896 sider og 2,1 mio. linjer Lean-kode bag et gennembrud, talteoretiker Samit Dasgupta siger AI fortjener hovedæren for."
+    },
+    {
+      "id": "rec-matsya6000-deepsea-2026",
+      "tier": "short",
+      "mode": "read",
+      "kind": "article",
+      "status": "available",
+      "title": "Matsya6000 Reaches 503 Metres in Bay of Bengal Sea Trials",
+      "provider": "Adda247 Current Affairs",
+      "url": "https://currentaffairs.adda247.com/matsya6000-reaches-503-metres-in-bay-of-bengal-sea-trials/",
+      "topics": [
+        "maritim",
+        "videnskab"
+      ],
+      "isFeatured": false,
+      "note": "Indiens ubemandede dyk til 503 meter er et mellemtrin mod målet: tre aquanauter til 6.000 meters dybde.",
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r06-57d44862.jpg",
+        "credit": "Kilde: Adda247 Current Affairs",
+        "alt": "Billede til \"Matsya6000 Reaches 503 Metres in Bay of Bengal Sea Trials\"",
+        "sourceUrl": "https://currentaffairs.adda247.com/matsya6000-reaches-503-metres-in-bay-of-bengal-sea-trials/",
+        "originalUrl": "https://currentaffairs.adda247.com/wp-content/uploads/multisite/sites/5/2026/12/12103225/Matsya-6000-Reaches-503-Metres-in-Bay-of-Bengal-Trials-Indias-Deep-Sea-Exploration-Milestone.webp",
+        "focus": {
+          "x": 0.28,
+          "y": 0.5
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r06-57d44862-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r06-57d44862-1012.webp",
+            "width": 1012
+          }
+        ]
+      }
+    },
+    {
+      "id": "rec-dwarkesh-internal-2026",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "creator": "Dwarkesh Patel",
+      "provider": "Dwarkesh Patel",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "topics": [
+        "ai",
+        "ai-safety"
+      ],
+      "isFeatured": false,
+      "note": "Patels krav: intet lab bør bruge en model til at bygge sin efterfølger, før modellen har været offentligt tilgængelig i mindst 90 dage.",
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r07-5642de7a.jpg",
+        "credit": "Kilde: Dwarkesh Patel",
+        "alt": "Billede til \"Anthropic & OpenAI should release their secret internal models\"",
+        "sourceUrl": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "originalUrl": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+        "focus": {
+          "x": 0.03,
+          "y": 0.035
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.03,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r07-5642de7a-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-29/r07-5642de7a-1567.webp",
+            "width": 1567
+          }
+        ]
+      }
+    }
+  ]
+}
