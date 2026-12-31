@@ -1,0 +1,1471 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "2026-12-31-daily-001",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T05:30:00Z",
+  "readingMinutes": 9,
+  "title": "Alexanders Brief, 31. december 2026",
+  "dek": "To AI-labs hver sin Millennium-pris-løsning, et spionagekapløb mod AI-selskaberne, og den hidtil største fangeudveksling i Ukraine-krigen.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-ai-millennium-prize-2026-12-31",
+      "eventKey": "ai-millennium-prize-proofs-clay-statement-2026-12",
+      "materialFacts": [
+        "Alpøge/Claude GRH-bevis annonceret 20/11, verificeret af Lean FRO/Mathlib 21/11, 17,4 mio. linjer Lean",
+        "OpenAI's interne model: bevis for fulde BSD-formodning postet 19.-27/12, ~2,1 mio. linjer Lean, tjekket af Andrew Sutherland (MIT)",
+        "Clay Mathematics Institute, udtalelse 23/12: begge 'historisk betydningsfulde', prisen afventer menneskelig forståelse"
+      ],
+      "section": "Teknologi",
+      "headline": "Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math",
+      "primarySourceUrl": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+      "subheadline": "To AI-selskaber har hver sit bevis for et Millennium-problem, som ingen endnu forstår.",
+      "body": [
+        "Anthropic-forskeren Levent Alpøge offentliggjorde 20. november et Claude-assisteret bevis for Riemann-hypotesen. Fem uger senere lagde OpenAI et bevis for Birch-Swinnerton-Dyer-formodningen op. Begge gåder er ubeviste siden 1859 og 1965, og tjekket uafhængigt af MIT-matematikeren Andrew Sutherland."
+      ],
+      "whyItMatters": "Clay-instituttet kaldte begge bevis historisk betydningsfulde 23. december, men vil vente år, før prisen udbetales.",
+      "counterpoint": "Ingen matematiker har læst Alpøges bevis til ende, og Claude fulgte ifølge Wall Street Journal hans retning.",
+      "topics": [
+        "ai",
+        "teknologi",
+        "videnskab"
+      ],
+      "entities": [
+        "Levent Alpøge",
+        "Anthropic",
+        "Claude",
+        "OpenAI",
+        "Clay Mathematics Institute",
+        "Andrew Sutherland",
+        "MIT"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 90,
+        "decisionValue": 70,
+        "novelty": 95,
+        "sourceQuality": 85,
+        "contrast": 80
+      },
+      "claims": [
+        {
+          "text": "Alpøge annoncerede 20. november et Claude-assisteret, formelt (Lean) bevis for den generaliserede Riemann-hypotese, verificeret af Lean FRO og Mathlib-projektet 21. november.",
+          "sourceUrls": [
+            "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "OpenAI postede 19.-27. december en intern models bevis for den fulde Birch og Swinnerton-Dyer-formodning, ca. 2,1 mio. linjer Lean, uafhængigt tjekket af MIT's Andrew Sutherland.",
+          "sourceUrls": [
+            "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Clay Mathematics Institute kaldte 23. december begge bevisforsøg 'events of comparable importance', men siger evalueringen kræver år med menneskelig forståelse, og at prisens regler er fra før AI'en.",
+          "sourceUrls": [
+            "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Anthropic mathematician proves Riemann hypothesis, most famous problem in all of math",
+          "publisher": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+          "publishedAt": "2026-11-20T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Millennium Prize Problems Update",
+          "publisher": "Clay Mathematics Institute",
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+          "publishedAt": "2026-12-23T00:00:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "OpenAI claims another Millennium Prize Problem",
+          "publisher": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+          "publishedAt": "2026-12-21T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/01-f9e37b39.jpg",
+        "credit": "Getty Images",
+        "alt": "Levent Alpöge, matematikeren hos Anthropic der sammen med Claude hævder at have bevist Riemann-hypotesen",
+        "sourceUrl": "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/",
+        "origin": "coverage",
+        "fingerprint": "5e32223a3a1e6c7e72322a3b3b3b6e6e3b6b6b3b3b3bbd466b696b3b393bbda769e9e97a79793d25cccdedfcf8787d64",
+        "lookedAt": "5e32223a3a1e6c7e72322a3b3b3b6e6e3b6b6b3b3b3bbd466b696b3b393bbda769e9e97a79793d25cccdedfcf8787d64",
+        "originalUrl": "https://static.scientificamerican.com/dam/asset/9a0a2906-b3ce-478b-9d57-5f196073806b/web-GettyImages-2302316713.jpg?m=1795540552.46&w=2000",
+        "focus": {
+          "x": 0.51,
+          "y": 0
+        },
+        "width": 1600,
+        "height": 1200,
+        "face": 0.2,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/01-f9e37b39-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/01-f9e37b39-1600.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://static.scientificamerican.com/dam/asset/cee10388-a264-4ba7-b944-7f0a8daf537d/riemann.jpg?m=1795217260.215&crop=16%3A9%2Csmart&w=1920",
+          "fingerprint": "49022c496fecac29c38b2c886fbdac28c309e488ebbc6c0c812cc608ebad6c4c2f6ec72cc94f7ccf4ee5872cc8c77eed",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "id": "story-spacex-anthropic-grok-2026-12-31",
+      "eventKey": "spacex-anthropic-grok-training-dispute-2026-12",
+      "materialFacts": [
+        "NYT: SpaceX brugte Claude-output via model-destillation til at træne Grok i over et år",
+        "Musk: han selv, ikke Anthropic, stoppede adgangen i november; adgang genåbnet inden for dage",
+        "Tesla har indgået langsigtet aftale om brug af Anthropics teknologi; Grok-trænere stadig uden adgang"
+      ],
+      "section": "Teknologi",
+      "headline": "Musk says he, not Anthropic, cut off AI access amid Grok 'tainted data' dispute",
+      "primarySourceUrl": "https://ceoeconomy.com/article/musk-says-he-not-anthropic-cut-off-ai-access-amid-grok-tainted-data-di",
+      "subheadline": "Musk afviser, Anthropic lukkede SpaceX ude - han siger, han selv stoppede adgangen.",
+      "body": [
+        "New York Times skrev, at SpaceX-ingeniører brugte Claude-svar til at træne Grok via model-destillation i over et år. Adgangen til Claude blev lukket i november og genåbnet igen dage efter; Tesla indgik samtidig en langsigtet aftale om fortsat brug af Anthropics teknologi."
+      ],
+      "whyItMatters": "Ansatte, der direkte træner Grok, har ifølge rapporteringen stadig ikke adgang til Claude.",
+      "counterpoint": "Musk afviser forløbet: 'De lukkede os ikke ude, jeg lukkede dem ude', og kalder dataene 'forurenede' snarere end stjålne.",
+      "topics": [
+        "ai",
+        "usa"
+      ],
+      "entities": [
+        "Elon Musk",
+        "SpaceX",
+        "Tesla",
+        "Anthropic",
+        "xAI",
+        "Grok",
+        "Claude"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 65,
+        "decisionValue": 55,
+        "novelty": 70,
+        "sourceQuality": 55,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "NYT rapporterede, at SpaceX-ingeniører brugte Claude-output til at træne Grok via model-destillation i over et år.",
+          "sourceUrls": [
+            "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Musk siger, han selv - ikke Anthropic - stoppede adgangen i november over 'forurenede data'; adgangen blev genåbnet inden for dage, og Tesla indgik en langsigtet aftale.",
+          "sourceUrls": [
+            "https://ceoeconomy.com/article/musk-says-he-not-anthropic-cut-off-ai-access-amid-grok-tainted-data-di"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Musk says he, not Anthropic, cut off AI access amid Grok 'tainted data' dispute",
+          "publisher": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/musk-says-he-not-anthropic-cut-off-ai-access-amid-grok-tainted-data-di",
+          "publishedAt": "2026-12-30T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Did SpaceX steal Anthropic's code to train Grok? Elon Musk pushes back on claims",
+          "publisher": "Interesting Engineering",
+          "url": "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft",
+          "publishedAt": "2026-12-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/02-23e85b1e.jpg",
+        "credit": "Kilde: Interesting Engineering",
+        "alt": "Elon Musk and Grok. Getty Images",
+        "sourceUrl": "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft",
+        "origin": "source",
+        "fingerprint": "5c1c1c1c0c0ca4d91e1c1c1c0d0c24b116361e1c0c0c2620263636160e8e4662261636965e0e86421b1776975e0e2743",
+        "lookedAt": "5c1c1c1c0c0ca4d91e1c1c1c0d0c24b116361e1c0c0c2620263636160e8e4662261636965e0e86421b1776975e0e2743",
+        "originalUrl": "https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F01%2FUntitled-design-2026-01-03T001110.516.jpg&w=2048&q=75",
+        "focus": {
+          "x": 0.5,
+          "y": 0.315
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.51,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/02-23e85b1e-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/02-23e85b1e-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-ai-lab-hacking-2026-12-31",
+      "eventKey": "ai-lab-hacking-campaign-google-anthropic-mistral-2026-12",
+      "materialFacts": [
+        "Google bekræfter kildekodetyveri fra to Gemini-modeller 24.-25/12",
+        "Anthropic opdagede lignende, mislykkede forsøg i samme periode - intet stjålet ifølge selskabet",
+        "Mistral melder separat sikkerhedshændelse; ukendt om samme aktør står bag"
+      ],
+      "section": "Sikkerhed",
+      "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "primarySourceUrl": "https://www.jpost.com/business-and-innovation/article-919888",
+      "subheadline": "Tre AI-selskaber ramt af indbrudsforsøg samtidig, mens Google mistede kildekode fra to Gemini-modeller.",
+      "body": [
+        "Google bekræfter, at en angriber 24.-25. december kopierede kildekode fra to Gemini-modeller - første kendte tyveri af AI-teknologi fra et stort Silicon Valley-selskab. Anthropic opdagede lignende, mislykkede forsøg samtidig, men siger intet blev stjålet. Mistral meldte separat en sikkerhedshændelse; ukendt om samme aktør står bag."
+      ],
+      "whyItMatters": "Anthropics topchef Dario Amodei gør sikkerhed til årets vigtigste prioritet, selv hvis det bremser udviklingen.",
+      "topics": [
+        "ai",
+        "ai-safety"
+      ],
+      "entities": [
+        "Anthropic",
+        "Google",
+        "Gemini",
+        "Mistral",
+        "Dario Amodei"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 55,
+        "novelty": 65,
+        "sourceQuality": 60,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "Google bekræftede, at angribere mellem 24. og 25. december kopierede kildekode fra to Gemini-modeller.",
+          "sourceUrls": [
+            "https://www.jpost.com/business-and-innovation/article-919888"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Anthropic opdagede lignende, mislykkede indbrudsforsøg i samme periode og siger intet blev stjålet; Mistral meldte separat en sikkerhedshændelse i testmiljøer.",
+          "sourceUrls": [
+            "https://www.jpost.com/business-and-innovation/article-919888",
+            "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/business-and-innovation/article-919888",
+          "publishedAt": "2026-12-31T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Anthropic reportedly fends off intrusion attempts after Google model theft",
+          "publisher": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft",
+          "publishedAt": "2026-12-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/03-3cb51b4c.jpg",
+        "credit": "TechCrunch, Wikimedia Commons (CC BY 2.0)",
+        "alt": "Anthropics topchef Dario Amodei, der siger virksomheden afværgede hackingforsøg omkring samme tid som Googles AI-brud",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
+        "origin": "library",
+        "fingerprint": "240d8c8c0c6c04240c8d8c8c0c6c8c360c9c8c8c0c6c8cb69e8e0e0e0cee2c2e1e0f262e0dce6c4f0f0f26060ccfcd4c",
+        "lookedAt": "240d8c8c0c6c04240c8d8c8c0c6c8c360c9c8c8c0c6c8cb69e8e0e0e0cee2c2e1e0f262e0dce6c4f0f0f26060ccfcd4c",
+        "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
+        "focus": {
+          "x": 0.425,
+          "y": 0.255
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.34,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/03-3cb51b4c-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/03-3cb51b4c-1279.webp",
+            "width": 1279
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/attemptedanthropichack.png",
+          "fingerprint": "c1ce1cb1f6e6c69dc3ce3cb1f6e6c68ec7de38f4e6e3c38e87df38f463e3c3838f7c30fa63e3c3c35d3a7468f3e1c181",
+          "reason": "stock-or-ai"
+        },
+        {
+          "url": "https://img.huffingtonpost.com/asset/6b35ceb21500005855b7fa18.jpeg?cache=83dxkOEqGj&ops=1200_630",
+          "fingerprint": "962e33332b2ba7c0a62f3333695925a0ae5d717149514d80ef33b169ccb54d00cf31b1694ab58d6232b1616cca3abc43",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "id": "story-pentagon-china-ai-2026-12-31",
+      "eventKey": "pentagon-china-military-ai-deepseek-alibaba-2026-12",
+      "materialFacts": [
+        "Pentagon-rapport 29/12: PLA søgte i 2025 AI-modeller fra DeepSeek og Alibaba",
+        "Rapporten kobler det til Kinas mål om at omsætte civil AI til militær kapacitet, med Taiwan som sigte"
+      ],
+      "section": "Forsvar",
+      "headline": "US Says China's Military Sought DeepSeek, Alibaba AI Models in 2025",
+      "primarySourceUrl": "https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/",
+      "subheadline": "Pentagon: Kinas hær søgte i 2025 adgang til avancerede civile AI-modeller fra DeepSeek og Alibaba.",
+      "body": [
+        "Det amerikanske forsvarsministeriums årsrapport om Kinas militærmagt, offentliggjort 29. december, konkluderer, at Folkets Befrielseshær i 2025 aktivt søgte AI-modeller fra DeepSeek og Alibaba. Rapporten ser det som bevis på, at Kina vil omsætte civil AI til militær kapacitet, rettet mod en mulig konflikt om Taiwan."
+      ],
+      "whyItMatters": "Det underbygger USA's linje om, at civile kinesiske AI-fremskridt ikke kan skilles fra militær oprustning.",
+      "topics": [
+        "forsvar",
+        "ai",
+        "kina"
+      ],
+      "entities": [
+        "Pentagon",
+        "Kina",
+        "DeepSeek",
+        "Alibaba",
+        "PLA"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 70,
+        "decisionValue": 50,
+        "novelty": 55,
+        "sourceQuality": 65,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Pentagons 2026-rapport om Kinas militærmagt (29. december) siger, at PLA i 2025 søgte avancerede AI-modeller fra DeepSeek og Alibaba.",
+          "sourceUrls": [
+            "https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "US Says China's Military Sought DeepSeek, Alibaba AI Models in 2025",
+          "publisher": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/",
+          "publishedAt": "2026-12-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/04-66d22443.jpg",
+        "credit": "Kilde: The Defense Post",
+        "alt": "US Says China's Military Sought DeepSeek, Alibaba AI Models in 2025",
+        "sourceUrl": "https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/",
+        "origin": "article",
+        "fingerprint": "9b3cb64eeea733c21e3c2fc7ce6733833e6f3fcfc76773b37e7d3bcecfc76161fe5b6b8b9bc7c2e9fe45bf0f1bc24348",
+        "lookedAt": "9b3cb64eeea733c21e3c2fc7ce6733833e6f3fcfc76773b37e7d3bcecfc76161fe5b6b8b9bc7c2e9fe45bf0f1bc24348",
+        "originalUrl": "https://thedefensepost.com/wp-content/uploads/2026/12/teaser-china-military-deepseek-alibaba.jpg",
+        "focus": {
+          "x": 0.61,
+          "y": 0.59
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/04-66d22443-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/04-66d22443-1200.webp",
+            "width": 1200
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-ukraine-ceasefire-2026-12-31",
+      "eventKey": "russia-ukraine-largest-prisoner-exchange-newyear-ceasefire-2026-12",
+      "materialFacts": [
+        "350 fanger pr. side udvekslet 30/12 ved Nova Huta, del af 3.400-udveksling - størst i næsten fem år",
+        "Ny Trump-mæglet våbenhvile fra natten til 31/12 til 2/1",
+        "8 dræbt, 56 såret i russiske angreb timer før våbenhvilen, inkl. et spædbarn i Kherson"
+      ],
+      "section": "Verden",
+      "headline": "Russia, Ukraine to release 1,400 prisoners of war in exchange",
+      "primarySourceUrl": "https://www.upi.com/Top_News/World-News/2026/12/29/ukraine-russia-prisoner-swap-POW/9991798570384/",
+      "subheadline": "Ukraine og Rusland byttede 350 krigsfanger pr. side 30. december - del af krigens største udveksling.",
+      "body": [
+        "Ved Nova Huta i Hviderusland byttede Ukraine og Rusland 350 fanger pr. side 30. december, del af en samlet udveksling på 3.400 - den største på næsten fem år. En ny, Trump-mæglet våbenhvile trådte i kraft natten til 31. december og løber til 2. januar. Timer forinden dræbte russiske angreb otte og sårede 56 i Ukraine, heriblandt et spædbarn i Kherson."
+      ],
+      "whyItMatters": "Parterne står ifølge rapporteringen stadig langt fra hinanden om territorium, selv mens USA presser på for en løsning.",
+      "topics": [
+        "geopolitik",
+        "forsvar"
+      ],
+      "entities": [
+        "Ukraine",
+        "Rusland",
+        "Vladimir Putin",
+        "Donald Trump"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 80,
+        "decisionValue": 40,
+        "novelty": 45,
+        "sourceQuality": 70,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "350 fanger pr. side udvekslet 30. december ved Nova Huta i Hviderusland, del af en samlet 3.400-persons udveksling, den største i næsten fem års krig.",
+          "sourceUrls": [
+            "https://www.upi.com/Top_News/World-News/2026/12/29/ukraine-russia-prisoner-swap-POW/9991798570384/",
+            "https://www.usnews.com/news/world/articles/2026-12-29/russia-ukraine-to-exchange-1-400-prisoners-of-war-on-december-30-to-31"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "En ny våbenhvile trådte i kraft 31. december og løber til 2. januar; russiske angreb dræbte 8 og sårede 56 i Ukraine timer forinden.",
+          "sourceUrls": [
+            "https://www.usnews.com/news/world/articles/2026-12-29/russia-ukraine-to-exchange-1-400-prisoners-of-war-on-december-30-to-31"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Russia, Ukraine to release 1,400 prisoners of war in exchange",
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/29/ukraine-russia-prisoner-swap-POW/9991798570384/",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Russia, Ukraine to Exchange 1,400 Prisoners of War on December 30 to 31",
+          "publisher": "US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-29/russia-ukraine-to-exchange-1-400-prisoners-of-war-on-december-30-to-31",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/05-563b7e19.jpg",
+        "credit": "Foto: Getty Images / Kyiv Independent via MSN",
+        "alt": "Ukrainian servicemen released from Russian captivity arrive wrapped in Ukrainian flags after an exchange between Ukraine and Russia on December 16, 2026 in Unspecified, Ukraine. (BrightBird/Global Images Ukraine via Gett",
+        "sourceUrl": "https://kyivindependent.com/ukraine-russia-to-exchange-1-400-pows-on-last-december-days-trump-says/",
+        "origin": "coverage",
+        "fingerprint": "79181cfc393c7f7e78180cbe305c6f7b18180cb2727caefb981c4d3172ba0ebfb99c4c31f5fa1e6f1c0e4e30f5793d2e",
+        "lookedAt": "79181cfc393c7f7e78180cbe305c6f7b18180cb2727caefb981c4d3172ba0ebfb99c4c31f5fa1e6f1c0e4e30f5793d2e",
+        "originalUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kytlq.img",
+        "focus": {
+          "x": 0.5,
+          "y": 0.085
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.2,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/05-563b7e19-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/05-563b7e19-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-dk-elpriser-2026-12-31",
+      "eventKey": "denmark-electricity-prices-second-highest-record-2026",
+      "materialFacts": [
+        "2026-gennemsnit: 96,06 øre/kWh (vest), 98,18 øre/kWh (øst), ca. 60% over 2025",
+        "Kun overgået af energikrisen i 2022",
+        "Nul-/negative-pris-timer faldt fra 521 (2025) til 225 (2026) i Vestdanmark"
+      ],
+      "section": "Økonomi",
+      "headline": "Denmark is ending 2026 with its second-highest average electricity prices on record",
+      "primarySourceUrl": "https://cphpost.dk/2026-12-29/news/round-up/denmark-is-ending-2026-with-its-second-highest-average-electricity-prices-on-record/",
+      "subheadline": "Danske elpriser endte 2026 næsten 60 procent højere end i 2025 - kun overgået af 2022.",
+      "body": [
+        "Gennemsnitsprisen i 2026 endte på 96,06 øre/kWh i Vestdanmark og 98,18 øre/kWh i Østdanmark - næsten 60 procent over 2025, kun overgået af energikrisen i 2022, ifølge OK. Timer med nul- eller negative priser faldt til 225 i Vestdanmark, mod 521 i 2025. OK peger på få billige timer og novembers lavvinds-lavsol-periode."
+      ],
+      "whyItMatters": "Den ujævne fordeling af vedvarende energi betyder, at danskerne betaler mest netop, når vind og sol svigter.",
+      "topics": [
+        "danmark",
+        "energi",
+        "industripolitik"
+      ],
+      "entities": [
+        "Danmark",
+        "OK",
+        "Troels Skipper"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 60,
+        "novelty": 45,
+        "sourceQuality": 55,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "2026-gennemsnitsprisen var 96,06 øre/kWh i Vestdanmark og 98,18 øre/kWh i Østdanmark, næsten 60% over 2025 og kun overgået af 2022.",
+          "sourceUrls": [
+            "https://cphpost.dk/2026-12-29/news/round-up/denmark-is-ending-2026-with-its-second-highest-average-electricity-prices-on-record/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Denmark is ending 2026 with its second-highest average electricity prices on record",
+          "publisher": "The Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-29/news/round-up/denmark-is-ending-2026-with-its-second-highest-average-electricity-prices-on-record/",
+          "publishedAt": "2026-12-29T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/06-98ac9577.jpg",
+        "credit": "Kilde: DR",
+        "alt": "En elkundes mobiltelefon viser timeprisen på 8,87 kr. per kWh, da elprisen eksploderede 3. december 2026",
+        "sourceUrl": "https://www.dr.dk/nyheder/indland/2026-ender-som-det-naestdyreste-stroemaar",
+        "origin": "coverage",
+        "fingerprint": "976365c9cbc39686b76164cdc9cb93866164a4ccc99d8393e4a46c4c8c9d8533a4a64ecc9c9c8c21254ace96949d2504",
+        "lookedAt": "976365c9cbc39686b76164cdc9cb93866164a4ccc99d8393e4a46c4c8c9d8533a4a64ecc9c9c8c21254ace96949d2504",
+        "originalUrl": "https://asset.dr.dk/drdk/umbraco-images/qvdhauzk/stroempris_roedtop.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
+        "focus": {
+          "x": 0.65,
+          "y": 0.5
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/06-98ac9577-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/06-98ac9577-1012.webp",
+            "width": 1012
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-india-indiaai-2026-12-31",
+      "eventKey": "india-government-indiaai-open-weight-models-official-use-2026-12",
+      "materialFacts": [
+        "MeitY til Lok Sabha 30/12: myndigheder må køre IndiaAI-modeller på egne servere til dokumentarbejde",
+        "Godkendte modeller fra Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ, Gnani AI, via platformen AIKosh",
+        "Samtidig forbud mod at uploade følsomme data til ikke-godkendte AI-platforme"
+      ],
+      "section": "Teknologi",
+      "headline": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
+      "primarySourceUrl": "https://www.aninews.in/news/business/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity20261230150918/",
+      "subheadline": "Indiens regering tillader embedsværket at bruge indenlandske AI-modeller til officielle dokumenter.",
+      "body": [
+        "MeitY oplyste 30. december til Lok Sabha, at myndigheder må installere IndiaAI-modeller på egne servere til at udkaste og oversætte officielle dokumenter. Godkendte modeller kommer fra Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ og Gnani AI. Samtidig forbydes upload af følsomme data til ikke-godkendte AI-platforme."
+      ],
+      "whyItMatters": "Indien bygger et alternativ til at sende myndighedsdata gennem udenlandske AI-tjenester.",
+      "topics": [
+        "ai",
+        "industripolitik",
+        "indien"
+      ],
+      "entities": [
+        "MeitY",
+        "IndiaAI Mission",
+        "Sarvam AI",
+        "BharatGen",
+        "Soket AI"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 55,
+        "novelty": 55,
+        "sourceQuality": 55,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "MeitY fortalte Lok Sabha 30. december, at myndigheder må køre godkendte IndiaAI-modeller (Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ, Gnani AI) på egen infrastruktur til dokumentarbejde, og at følsomme data ikke må uploades til ikke-godkendte platforme.",
+          "sourceUrls": [
+            "https://www.aninews.in/news/business/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity20261230150918/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
+          "publisher": "ANI News",
+          "url": "https://www.aninews.in/news/business/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity20261230150918/",
+          "publishedAt": "2026-12-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/07-87a34888.jpg",
+        "credit": "Ministry of Petroleum and Natural Gas, Wikimedia Commons (GODL-India)",
+        "alt": "Arkivfoto af Jitin Prasada, i dag Indiens minister of state for elektronik og it, der har meldt ud om MeitY's AI-regler",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Minister_of_State_for_Petroleum_%26_Natural_Gas,_Shri_Jitin_Prasada_addressing_the_Valedictory_Session_of_Petrotech_2010,_in_New_Delhi_on_November_03,_2010.jpg",
+        "origin": "library",
+        "fingerprint": "8d85368a8b1f898d8525278b8b1d494d04216f19091d494c66656719091d4d4c62e65b1d0d0ccdcdf7cbb9140c0fcc8c",
+        "lookedAt": "8d85368a8b1f898d8525278b8b1d494d04216f19091d494c66656719091d4d4c62e65b1d0d0ccdcdf7cbb9140c0fcc8c",
+        "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/The_Minister_of_State_for_Petroleum_%26_Natural_Gas%2C_Shri_Jitin_Prasada_addressing_the_Valedictory_Session_of_Petrotech_2010%2C_in_New_Delhi_on_November_03%2C_2010.jpg/1280px-thumbnail.jpg",
+        "focus": {
+          "x": 0.185,
+          "y": 0
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.26,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/07-87a34888-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/07-87a34888-1280.webp",
+            "width": 1280
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-denisovan-bianfu-2026-12-31",
+      "eventKey": "denisovan-forearm-bone-bianfu-cave-yunnan-2026-12",
+      "materialFacts": [
+        "Nature-studie: fem Denisova-fossiler i Bianfu-hulen, Yunnan, dateret 134.000-167.000 år",
+        "Første bekræftede Denisova-underarmsknogle (radius) nogensinde",
+        "Fundet via proteinscreening (ZooMS) af over 60.000 knoglefragmenter"
+      ],
+      "section": "Videnskab",
+      "headline": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "primarySourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "subheadline": "Forskere har fundet den første bekræftede underarmsknogle fra et Denisova-menneske.",
+      "body": [
+        "Et Nature-studie identificerer fem Denisova-fossiler fra Bianfu-hulen i Yunnan, dateret 134.000-167.000 år. Blandt dem er den første bekræftede underarmsknogle fra arten. Dens øverste led minder om Neandertalernes, mens formen ligner moderne menneskers. Fundet via proteinscreening af over 60.000 knoglefragmenter."
+      ],
+      "whyItMatters": "Fundet styrker billedet af Denisova-mennesket som en art, der blandede træk fra begge grupper.",
+      "topics": [
+        "videnskab",
+        "arkæologi"
+      ],
+      "entities": [
+        "Bianfu-hulen",
+        "Yunnan",
+        "Denisovamennesket"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 20,
+        "novelty": 80,
+        "sourceQuality": 75,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Nature-studiet identificerer fem Denisova-fossiler, inklusive den første bekræftede underarmsknogle, fra Bianfu-hulen i Yunnan, dateret 134.000-167.000 år.",
+          "sourceUrls": [
+            "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+          "publisher": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+          "publishedAt": "2026-12-20T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/08-a4e04cf2.jpg",
+        "credit": "Kilde: National Geographic",
+        "alt": "Et forstenet menneskefossil fra fundet af Denisova-knogler, som National Geographic bruger til at illustrere historien om Bianfu-hulen",
+        "sourceUrl": "https://www.nationalgeographic.com/history/article/denisovans-forearm-bone-china",
+        "origin": "coverage",
+        "fingerprint": "2c3f73376b171f983e7773654f573f1a7ff3b765cd53373f73f3b364c595372fb373f2eec494b177b333ebeec6963261",
+        "lookedAt": "2c3f73376b171f983e7773654f573f1a7ff3b765cd53373f73f3b364c595372fb373f2eec494b177b333ebeec6963261",
+        "originalUrl": "https://i.natgeofe.com/n/84f9ec7d-8bc8-412a-bf94-170e658ceae2/20260907114855_375_164_UnisonCrop.jpg?w=1200",
+        "focus": {
+          "x": 0.27,
+          "y": 0.5
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/08-a4e04cf2-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/08-a4e04cf2-1200.webp",
+            "width": 1200
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-snap-settlement-2026-12-31",
+      "eventKey": "snap-child-safety-settlement-state-ags-2026-12",
+      "materialFacts": [
+        "Snap betaler ca. 350 mio. dollar, op til 500 mio., til over tre dusin delstater",
+        "Appen vil automatisk sløre nøgenbilleder til teenagekonti; aftale fra 1/2 2027",
+        "Følger lignende Meta-forlig fra tidligere i 2026"
+      ],
+      "section": "Teknologi",
+      "headline": "Snap to Pay up to $500 Million to Settle State Attorneys General Claims Regarding Children's Use of Snapchat",
+      "primarySourceUrl": "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/",
+      "subheadline": "Snap betaler op til 500 millioner dollar for delstaters anklager om børns brug af Snapchat.",
+      "body": [
+        "Snap har indgået forlig med anklagemyndigheder i over tre dusin amerikanske delstater over påstande om, at Snapchats funktioner har virket vanedannende for børn. Selskabet betaler ca. 350 millioner dollar, stigende til 500 millioner. Appen vil automatisk sløre nøgenbilleder til teenagekonti fra 1. februar 2027."
+      ],
+      "whyItMatters": "Pengene øremærkes til unges mentale sundhed, men ændrer ikke ved appens kernefunktioner.",
+      "topics": [
+        "usa",
+        "techpolitik"
+      ],
+      "entities": [
+        "Snap",
+        "Snapchat"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 35,
+        "novelty": 40,
+        "sourceQuality": 55,
+        "contrast": 15
+      },
+      "claims": [
+        {
+          "text": "Snap betaler ca. 350 mio. dollar, stigende til 500 mio., til over tre dusin delstater i et forlig om børns brug af Snapchat, med automatisk sløring af nøgenbilleder for teenagekonti fra 1. februar 2027.",
+          "sourceUrls": [
+            "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/",
+            "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Snap to Pay up to $500 Million to Settle State Attorneys General Claims Regarding Children's Use of Snapchat",
+          "publisher": "Variety",
+          "url": "https://variety.com/2026/digital/news/snapchat-settlement-500-million-states-claims-child-safety-1236986003/",
+          "publishedAt": "2026-12-30T00:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+          "publishedAt": "2026-12-30T00:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/09-d2e45ab3.jpg",
+        "credit": "Foto: Michael Nagle/Bloomberg via Getty Images",
+        "alt": "Snaps medstifter og topchef Evan Spiegel taler ved Axios' Media Trends Live-event",
+        "sourceUrl": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+        "origin": "source",
+        "fingerprint": "19737363672727333973636b616767337963636961676763e1c1e14942634743c9c9c9c4cad2c7c6c9c88484c9938386",
+        "lookedAt": "19737363672727333973636b616767337963636961676763e1c1e14942634743c9c9c9c4cad2c7c6c9c88484c9938386",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108302255-1777989618743-gettyimages-2235601629-AXIOS_MEDIA_TRENDS.jpeg?v=1778105147&w=1920&h=1080",
+        "focus": {
+          "x": 0.695,
+          "y": 0.025
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.37,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/09-d2e45ab3-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/09-d2e45ab3-1600.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://variety.com/wp-content/uploads/2023/10/Snapchat-app.jpg",
+          "fingerprint": "16334b494d2d231f0b6359cd464c29272371d9dcc64c492365db8c94db46d449d399ac9497d39689992c26a62b959b24",
+          "reason": "logo-or-card"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "headline": "Denmark records lowest number of homicide victims in at least 35 years",
+      "text": "Denmark records lowest number of homicide victims in at least 35 years",
+      "url": "https://cphpost.dk/2026-12-30/news/round-up/denmark-records-lowest-number-of-homicide-victims-in-at-least-35-years/",
+      "publisher": "The Copenhagen Post",
+      "section": "Danmark",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "line": "28 dræbt i 27 sager i 2026, ned fra 35-38 i de tre foregående år - men en kriminolog advarer mod at tolke det som mindre bandeaktivitet.",
+      "topics": [
+        "danmark",
+        "kriminalitet"
+      ],
+      "entities": [
+        "Danmark"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s01-4ca136f6.jpg",
+        "credit": "Kilde: TV 2",
+        "alt": "Dansk politi afspærrer et gerningssted på Amager 25. maj 2026, en af årets 27 drabssager i Danmarks rekordlave drabsstatistik",
+        "sourceUrl": "https://nyheder.tv2.dk/krimi/2026-12-30-laveste-drabstal-i-mere-end-35-aar-i-danmark",
+        "origin": "coverage",
+        "fingerprint": "8082829226c35f0784839b932681dd0f014b933146a1d91f41c911314f27b8dbc98930b5db23649a0c1170c4fb2b6454",
+        "lookedAt": "8082829226c35f0784839b932681dd0f014b933146a1d91f41c911314f27b8dbc98930b5db23649a0c1170c4fb2b6454",
+        "originalUrl": "https://cdn-free.tv2i.dk/e/d/i/editorial/a/1/d/a1d7288e-e924-4b4d-a890-a7c2a6222043?ixlib=js-3.8.0&w=1280&h=720&q=45&auto=format&fit=crop&rect64=MCwxMDMsMTAwMCw1NjQ&s=3ac34992454de1079d83a257a8f621cf",
+        "focus": {
+          "x": 0.15,
+          "y": 0.5
+        },
+        "width": 1080,
+        "height": 720,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s01-4ca136f6-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s01-4ca136f6-1080.webp",
+            "width": 1080
+          }
+        ]
+      }
+    },
+    {
+      "headline": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "text": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "publisher": "CoinDesk",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "line": "Angriberen udnyttede en kreditering-fejl ved Solana-indsætninger 25. december og tog 87,5 mio. dollar af Coinbases egne penge.",
+      "topics": [
+        "kryptovaluta",
+        "sikkerhed"
+      ],
+      "entities": [
+        "Coinbase",
+        "Solana"
+      ]
+    },
+    {
+      "headline": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
+      "text": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
+      "url": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
+      "publisher": "PetaPixel",
+      "section": "Kultur",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "line": "Netflix fjernede to kuskeskikkelser, der sad omvendt på en vogn i Finchers nye film, efter seere kaldte scenen AI-genereret.",
+      "topics": [
+        "kultur",
+        "ai"
+      ],
+      "entities": [
+        "Netflix",
+        "David Fincher"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s03-0b0ca5fc.jpg",
+        "credit": "Kilde: Netflix",
+        "alt": "Brad Pitt i rollen som Cliff Booth i Netflix-filmen The Further Mis-Adventures of Cliff Booth",
+        "sourceUrl": "https://www.yahoo.com/entertainment/movies/articles/netflix-alters-apparent-ai-shot-235730241.html",
+        "origin": "coverage",
+        "fingerprint": "c8c9d958dcd81f7fc8c8d958dc9c9d3fc8899958de8c9c3fc889b858d65c1c161c9d78d8d3de5c3c8c1c78999197de3e",
+        "lookedAt": "c8c9d958dcd81f7fc8c8d958dc9c9d3fc8899958de8c9c3fc889b858d65c1c161c9d78d8d3de5c3c8c1c78999197de3e",
+        "originalUrl": "https://media.zenfs.com/en/entertainment_weekly_785/7d63d792dde9079285743cab7a690575.jpg",
+        "focus": {
+          "x": 0.475,
+          "y": 0
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.28,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s03-0b0ca5fc-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s03-0b0ca5fc-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "headline": "Danish pharmacies and Matas withdraw eye drops containing PFAS",
+      "text": "Danish pharmacies and Matas withdraw eye drops containing PFAS",
+      "url": "https://information.dk/indland/2026/12/oejendraaber-bestaar-pfas-fjernet-hylderne",
+      "publisher": "Information",
+      "section": "Danmark",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "line": "Apotekerkæder og Matas fjernede øjendråberne, efter Information fandt PFAS-stoffet perfluorhexyloctan i dem som eneste indholdsstof.",
+      "topics": [
+        "danmark",
+        "sundhed"
+      ],
+      "entities": [
+        "Matas",
+        "HYLO EvoTears"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s04-9688af1f.jpg",
+        "credit": "Kilde: Information",
+        "alt": "Danish pharmacies and Matas withdraw eye drops containing PFAS",
+        "sourceUrl": "https://information.dk/indland/2026/12/oejendraaber-bestaar-pfas-fjernet-hylderne",
+        "origin": "article",
+        "fingerprint": "12250c341c18303010250e343c1810b002240636b418183005260e36b40c583024a70332362c9818264d4373262c0c98",
+        "lookedAt": "12250c341c18303010250e343c1810b002240636b418183005260e36b40c583024a70332362c9818264d4373262c0c98",
+        "originalUrl": "https://medie.information.dk/s--Lg2ZtEpf--/c_scale,w_1200/c_crop,g_auto,h_630,w_1200/f_auto/q_auto/v1/main/redaktion/d656c2b9e7d4c039e2a4d3e195fcb48b",
+        "focus": {
+          "x": 0.5,
+          "y": 0.64
+        },
+        "width": 945,
+        "height": 630,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s04-9688af1f-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s04-9688af1f-945.webp",
+            "width": 945
+          }
+        ]
+      }
+    },
+    {
+      "headline": "Venstre proposes 10 new rights to strengthen legal protection for taxpayers",
+      "text": "Venstre proposes 10 new rights to strengthen legal protection for taxpayers",
+      "url": "https://cphpost.dk/2026-12-30/news/round-up/venstre-proposes-10-new-rights-to-strengthen-legal-protection-for-taxpayers/",
+      "publisher": "The Copenhagen Post",
+      "section": "Danmark",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "line": "Formand Troels Lund Poulsen begrunder forslaget med, at Skatteministeriet vinder ni ud af ti sager mod borgerne.",
+      "topics": [
+        "danmark",
+        "politik"
+      ],
+      "entities": [
+        "Venstre",
+        "Troels Lund Poulsen"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s05-b5330f60.jpg",
+        "credit": "Kilde: Nordjyske",
+        "alt": "Venstres formand Troels Lund Poulsen, der har lanceret partiets udspil om ti nye rettigheder for skatteydere",
+        "sourceUrl": "https://nordjyske.dk/nyheder/politik/venstre-vil-stille-skattebetalere-bedre-med-ti-rettigheder/6299138",
+        "origin": "coverage",
+        "fingerprint": "10341293a323230b34349293236321213632133121e56531323211316125e5653591b0305262e464b0b832f2d2424262",
+        "lookedAt": "10341293a323230b34349293236321213632133121e56531323211316125e5653591b0305262e464b0b832f2d2424262",
+        "originalUrl": "https://image.nordjyske.dk/users/nordjyske/images/170771100.jpg?t[strip]=true&t[quality]=85&t[crop][width]=4000&t[crop][height]=2248&t[crop][x]=0&t[crop][y]=0&t[resize][width]=984&t[resize][height]=553&accessToken=47430d8575d6deadcbc10646b49df4de4d377ea134f4ed7bddecc1cc41bf7f8c",
+        "focus": {
+          "x": 0.5,
+          "y": 0
+        },
+        "width": 829,
+        "height": 553,
+        "face": 0.3,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s05-b5330f60-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s05-b5330f60-829.webp",
+            "width": 829
+          }
+        ]
+      }
+    },
+    {
+      "headline": "Seven charged following October demonstrations in Copenhagen",
+      "text": "Seven charged following October demonstrations in Copenhagen",
+      "url": "https://cphpost.dk/2026-12-30/news/round-up/seven-charged-following-october-demonstrations-in-copenhagen/",
+      "publisher": "The Copenhagen Post",
+      "section": "Danmark",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "line": "En 17-årig er blandt de syv sigtede, anklaget for at kaste en stol, der ramte to betjente under demonstrationen 17. oktober.",
+      "topics": [
+        "danmark",
+        "retssager"
+      ],
+      "entities": [
+        "Det Danske Folk",
+        "Københavns Politi"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s06-64f5b697.jpg",
+        "credit": "Kilde: Presse-fotos.dk",
+        "alt": "Politi og deltagere ved Det Danske Folks demonstration i København den 17. oktober",
+        "sourceUrl": "https://presse-fotos.dk/satte-ild-til-dannebrog-under-det-danske-folk-demonstration-i-koebenhavn-nu-er-22-aarig-kvinde-sigtet/",
+        "origin": "coverage",
+        "fingerprint": "bc89b97b793133331c88b979593531315c197d7df5b171b1587575fcb4b570745c7474fcb4347264b4b4f4f42666626b",
+        "lookedAt": "bc89b97b793133331c88b979593531315c197d7df5b171b1587575fcb4b570745c7474fcb4347264b4b4f4f42666626b",
+        "originalUrl": "https://presse-fotos.dk/wp-content/uploads/2026/10/image-1784.png",
+        "focus": {
+          "x": 0.905,
+          "y": 0.025
+        },
+        "width": 1024,
+        "height": 683,
+        "face": 0.1,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s06-64f5b697-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s06-64f5b697-1024.webp",
+            "width": 1024
+          }
+        ]
+      }
+    },
+    {
+      "headline": "US measles cases near 10,000 for 2026, CDC says",
+      "text": "US measles cases near 10,000 for 2026, CDC says",
+      "url": "https://www.upi.com/Top_News/US/2026/12/30/measles-cases-approach-10000-in-2026/7421798669350",
+      "publisher": "UPI",
+      "section": "Sundhed",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "line": "23 er døde af mæslinger i USA i 2026, mod tre i 2025, og landet mistede sin eliminationsstatus efter 12 måneders smittespredning.",
+      "topics": [
+        "sundhed",
+        "usa"
+      ],
+      "entities": [
+        "CDC"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s07-51169061.jpg",
+        "credit": "Kilde: NBC News",
+        "alt": "US measles cases near 10,000 for 2026, CDC says",
+        "sourceUrl": "https://www.nbcnews.com/health/health-news/measles-cases-surging-10000-cdc-deaths-mmr-vaccine-rcna617052",
+        "origin": "coverage",
+        "fingerprint": "6fe3d3b1f1839395ef5393b1e1ab9395a75b923161a931b549db327161654931d9993378e1644931993979f4e0c644d4",
+        "lookedAt": "6fe3d3b1f1839395ef5393b1e1ab9395a75b923161a931b549db327161654931d9993378e1644931993979f4e0c644d4",
+        "originalUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-10/261015-vaccine-rs-4c96db.jpg",
+        "focus": {
+          "x": 0.4,
+          "y": 0.32
+        },
+        "width": 945,
+        "height": 630,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s07-51169061-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s07-51169061-945.webp",
+            "width": 945
+          }
+        ]
+      }
+    },
+    {
+      "headline": "Alibaba launches Qwen-Image-3.5 with support for 500 image edits, multilingual text generation",
+      "text": "Alibaba launches Qwen-Image-3.5 with support for 500 image edits, multilingual text generation",
+      "url": "https://www.aninews.in/news/business/alibaba-launches-qwen-image-35-with-support-for-500-image-edits-multilingual-text-generation20261230211247/",
+      "publisher": "ANI News",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "line": "Modellen holder pixel-niveau-konsistens gennem over 100 redigeringsrunder, mod tre til fem hos tidligere modeller.",
+      "topics": [
+        "ai",
+        "produkt"
+      ],
+      "entities": [
+        "Alibaba",
+        "Qwen"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s08-b2b12f3a.jpg",
+        "credit": "Kilde: Thomas Lombard, Wikimedia Commons (CC BY-SA 3.0)",
+        "alt": "Arkivfoto af Alibabas hovedkvarter i Hangzhou, Kina",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alibaba_group_Headquarters_(cropped).jpg",
+        "origin": "library",
+        "fingerprint": "7e358863d39e6c09fd3d8ca19196662de73d8ea1b1b5f66c7618462131345bc4740d636830262bc31d8c614830226ab7",
+        "lookedAt": "7e358863d39e6c09fd3d8ca19196662de73d8ea1b1b5f66c7618462131345bc4740d636830262bc31d8c614830226ab7",
+        "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Alibaba_group_Headquarters_%28cropped%29.jpg/1280px-Alibaba_group_Headquarters_%28cropped%29.jpg",
+        "focus": {
+          "x": 0.56,
+          "y": 0
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s08-b2b12f3a-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s08-b2b12f3a-1280.webp",
+            "width": 1280
+          }
+        ]
+      }
+    },
+    {
+      "headline": "Mongolia Enthrones an 11-Year-Old Boy as Its New Spiritual Leader, Drawing China's Criticism",
+      "text": "Mongolia Enthrones an 11-Year-Old Boy as Its New Spiritual Leader, Drawing China's Criticism",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-29/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader",
+      "publisher": "US News",
+      "section": "Verden",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "line": "Drengen blev præsenteret af Dalai Lama i marts 2023, og udnævnelsen sker midt i en magtkamp mellem Beijing og den tibetanske eksilledelse.",
+      "topics": [
+        "religion",
+        "geopolitik"
+      ],
+      "entities": [
+        "Mongoliet",
+        "Dalai Lama"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s09-3a01fc0e.jpg",
+        "credit": "Kilde: NPR/AP",
+        "alt": "Den 11-årige dreng A. Altannar, udråbt som 10. Jebtsundamba Khutuktu (Bogd Gegeen), ankommer til indsættelsesceremonien i Mongoliet",
+        "sourceUrl": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+        "origin": "coverage",
+        "fingerprint": "a3c333616d65898989f1b161e56ccc48c9b2a164cceccc4c8031e0e4ceecee4e3161a4e6c6cece4a6064a6c7c3c7cbca",
+        "lookedAt": "a3c333616d65898989f1b161e56ccc48c9b2a164cceccc4c8031e0e4ceecee4e3161a4e6c6cece4a6064a6c7c3c7cbca",
+        "originalUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3963x2229+0+206/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2F86%2Fc6783e154caca4b45241a57e3833%2Fap26363283977470.jpg",
+        "focus": {
+          "x": 0.1,
+          "y": 0
+        },
+        "width": 1180,
+        "height": 787,
+        "face": 0.18,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s09-3a01fc0e-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/s09-3a01fc0e-1180.webp",
+            "width": 1180
+          }
+        ]
+      }
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "opdagelsens-foraeldre",
+    "title": "Opdagelsens forældre",
+    "thesis": "Gennembrud kommer oftere fra flere uafhængige hold end fra ét geni, så opdagerens navn forklarer mindre end vi tror.",
+    "horizon": "inden for to år",
+    "body": [
+      "Calculus kom fra Newton og Leibniz samtidig. Spørgsmålet er sjældent, om et lab er dygtigt, men om resultatet var kommet uden det."
+    ],
+    "uncertainty": "Tesen er forkert, hvis et fremtidigt, bredt anerkendt AI-gennembrud - fx det næste niveau af matematisk eller videnskabelig bevisførelse - IKKE får et uafhængigt, nogenlunde samtidigt modstykke fra et konkurrerende hold inden for cirka et år; så var opdagelsen reelt bundet til netop det ene hold.",
+    "topics": [
+      "videnskab",
+      "ai",
+      "idehistorie"
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-riemann-naked-sci-20261231",
+      "tier": "featured",
+      "mode": "listen",
+      "kind": "podcastinterview",
+      "status": "timely",
+      "title": "Solving the Riemann Hypothesis: the proof",
+      "creator": "Andrew Sutherland, interviewet af The Naked Scientists",
+      "provider": "The Naked Scientists",
+      "url": "https://www.thenakedscientists.com/articles/interviews/solving-riemann-hypothesis-proof",
+      "availability": "Gratis, ingen login",
+      "commitment": "ca. 20 min",
+      "description": "MIT-matematikeren Andrew Sutherland, som selv kørte Alpøges Lean-bevis gennem flere uafhængige tjekkere, forklarer, hvad der faktisk skete: hvor meget var Claudes arbejde, hvor meget var Alpøges, og hvorfor 17 millioner linjer verificeret kode stadig ikke er det samme som menneskelig forståelse.",
+      "topics": [
+        "ai",
+        "matematik",
+        "videnskab"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r01-1192ff55.jpg",
+        "credit": "CC0 via Unsplash",
+        "alt": "Computerkode vist på en skærm",
+        "sourceUrl": "https://www.thenakedscientists.com/articles/interviews/solving-riemann-hypothesis-proof",
+        "originalUrl": "https://www.thenakedscientists.com/sites/default/files/styles/social-media-large/public/media/media/photo-1542903660-eedba2cda473.jpg?itok=4CyfVsk1",
+        "focus": {
+          "x": 0.5,
+          "y": 0.115
+        },
+        "width": 1200,
+        "height": 675,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r01-1192ff55-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r01-1192ff55-1200.webp",
+            "width": 1200
+          }
+        ]
+      }
+    },
+    {
+      "id": "rec-lucky-good-ulrich-20261231",
+      "tier": "short",
+      "mode": "read",
+      "kind": "arbejdspapir",
+      "status": "available",
+      "title": "Lucky or Good? Outcome Noise, Effective Sample Size, and the Attribution of Skill",
+      "creator": "Karl T. Ulrich",
+      "provider": "arXiv",
+      "url": "https://arxiv.org/abs/2607.27544",
+      "note": "Ulrich viser, at ægte dygtighed statistisk set ikke kan skilles fra held ved de stikprøvestørrelser, en investor eller venturefond normalt har at vise frem.",
+      "topics": [
+        "økonomi",
+        "venturekapital"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-sparrow-quantum-20261231",
+      "tier": "short",
+      "mode": "read",
+      "kind": "forskningsopslag",
+      "status": "available",
+      "title": "Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand",
+      "creator": "Sparrow Quantum",
+      "provider": "Sparrow Quantum",
+      "url": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+      "note": "Dansk kvantestartup viser, at én elektrons spin kan sende sammenfiltrede fotoner på bestilling med over 90% præcision - en brik, der manglede i skalerbare kvantecomputere.",
+      "topics": [
+        "quantum",
+        "danmark"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r03-9c7d85c2.jpg",
+        "credit": "Kilde: Sparrow Quantum",
+        "alt": "Billede til \"Sparrow Quantum Demonstrates High-Fidelity Spin-Photon Entanglement on Demand\"",
+        "sourceUrl": "https://sparrowquantum.com/post/sparrow-quantum-demonstrates-high-fidelity-spin-photon-entanglement-on-demand-tackling-a-key-bottleneck-in-scaling-quantum-computers",
+        "originalUrl": "https://cdn.prod.website-files.com/6721f6603ca1e674e1539dfb/6b0fd4892efd8a4ab860f68e_sparrow-entanglement-web-hero.jpg",
+        "focus": {
+          "x": 0.3,
+          "y": 0.55
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r03-9c7d85c2-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r03-9c7d85c2-1300.webp",
+            "width": 1300
+          }
+        ]
+      }
+    },
+    {
+      "id": "rec-iqm-school-20261231",
+      "tier": "short",
+      "mode": "watch",
+      "kind": "forelæsningsrække",
+      "status": "available",
+      "title": "Quantum Error Correction School 2026",
+      "creator": "IQM Academy",
+      "provider": "IQM Academy",
+      "url": "https://schools.iqmacademy.com/",
+      "availability": "Optagelser fra 15.-17. december, gratis",
+      "note": "Tre dages forelæsninger om fejlkorrektion i kvantecomputere, holdt af undervisere fra IQM.",
+      "topics": [
+        "quantum"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r04-587f03a1.jpg",
+        "credit": "Billede fra videoen: IQM Quantum Computers, YouTube",
+        "alt": "Billede fra videoen \"Quantum Error Correction School 2026\"",
+        "sourceUrl": "https://schools.iqmacademy.com/",
+        "kind": "still",
+        "originalUrl": "https://i.ytimg.com/vi/LI0FLk_xoNs/maxresdefault.jpg",
+        "focus": {
+          "x": 1,
+          "y": 0.11
+        },
+        "width": 1080,
+        "height": 720,
+        "face": 0.17,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r04-587f03a1-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2026-12-31/r04-587f03a1-1080.webp",
+            "width": 1080
+          }
+        ]
+      }
+    },
+    {
+      "id": "rec-claymath-riemann-20261231",
+      "tier": "short",
+      "mode": "read",
+      "kind": "primærtekst",
+      "status": "classic",
+      "title": "Riemann Hypothesis",
+      "creator": "Clay Mathematics Institute",
+      "provider": "Clay Mathematics Institute",
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis/",
+      "note": "Instituttets egen beskrivelse af det problem, Alpøge og Claude hævder at have løst, skrevet før AI kom nær det.",
+      "topics": [
+        "matematik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-photography-blackdiamond-20261231",
+      "tier": "short",
+      "mode": "experience",
+      "kind": "udstilling",
+      "status": "available",
+      "title": "Photography Now! Contemporary Danish Photography Today",
+      "creator": "Det Kongelige Bibliotek",
+      "provider": "Det Kongelige Bibliotek (Black Diamond)",
+      "url": "https://www.kb.dk/en/events/exhibitions/photography-now-contemporary-danish-photography-today",
+      "availability": "Åbent til 24. januar 2027, Black Diamond, København",
+      "note": "Viser blandt andet en serie af Jacob Holdt fra 1970'erne, der aldrig før har været udstillet offentligt.",
+      "topics": [
+        "fotografi",
+        "kultur"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-openai-math-bsd-20261231",
+      "tier": "short",
+      "mode": "read",
+      "kind": "forskningsmanuskript",
+      "status": "new",
+      "title": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+      "creator": "OpenAI",
+      "provider": "GitHub (openai/math)",
+      "url": "https://github.com/openai/math",
+      "note": "De otte manuskripter bag dagens BSD-påstand, lagt op 27. december - Lean-beviserne er endnu ikke tjekket af nogen uden for OpenAI.",
+      "topics": [
+        "ai",
+        "matematik"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-qwen-image-35-20261231",
+      "tier": "short",
+      "mode": "try",
+      "kind": "værktøj",
+      "status": "new",
+      "title": "qwen-image-3.5",
+      "creator": "Alibaba Qwen",
+      "provider": "Alibaba Cloud Model Studio",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "note": "API-adgang til modellen, der ifølge Alibaba holder konsistens gennem over 100 redigeringsrunder af samme billede.",
+      "topics": [
+        "ai",
+        "produkt"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 85,
+    "freshness": 80,
+    "novelty": 85,
+    "perspectiveBalance": 75,
+    "render": 100
+  }
+}
