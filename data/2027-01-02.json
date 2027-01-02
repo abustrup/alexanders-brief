@@ -1,0 +1,1366 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily",
+  "runId": "brief-2027-01-02",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T06:00:00Z",
+  "readingMinutes": 8,
+  "title": "Alexanders Brief – 2. januar 2027",
+  "dek": "Ni historier om nyt angreb på Irans øverste leder, dansk tech-skat, amerikansk AI-lov og en stor nytårsstorm i Californien.",
+  "profileWeights": {
+    "importance": 25,
+    "decisionValue": 20,
+    "novelty": 15,
+    "sourceQuality": 15,
+    "personalRelevance": 15,
+    "contrast": 10
+  },
+  "stories": [
+    {
+      "id": "story-iranwar-01",
+      "eventKey": "us-israel-iran-strikes-supreme-leader-2027-01",
+      "materialFacts": [
+        "Saeed Jalili, rådgiver for Irans øverste leder, blev dræbt med hustru og søn",
+        "En bunker knyttet til øverste leder Mojtaba Khamenei blev ramt i Mashhad",
+        "Iran svarede med missiler; FN's generalsekretær kalder angrebene et folkeretsbrud"
+      ],
+      "section": "Verden",
+      "headline": "US-Israel strikes target Iran's supreme leader and other officials",
+      "primarySourceUrl": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+      "subheadline": "Angreb om nytår dræbte en rådgiver for Irans øverste leder og ramte en bunker knyttet til ham.",
+      "body": [
+        "Amerikanske og israelske styrker angreb flere iranske byer omkring nytår. Saeed Jalili, rådgiver for øverste leder Mojtaba Khamenei og tidligere atomforhandler, blev dræbt med hustru og søn. En bunker knyttet til Khamenei blev ramt i Mashhad; hans tilstand er ukendt. Iran svarede med missiler."
+      ],
+      "whyItMatters": "Det er den kraftigste optrapning siden forgængeren Ali Khamenei blev dræbt i februar 2026; FN kalder angrebene et folkeretsbrud.",
+      "counterpoint": "Demokratiske senatorer kræver, at Kongressen begrænser Trumps krigsbeføjelser, og flere varsler en rigsretssag.",
+      "topics": [
+        "geopolitik",
+        "krig",
+        "mellemoesten"
+      ],
+      "entities": [
+        "Iran",
+        "Israel",
+        "USA",
+        "Mojtaba Khamenei",
+        "Saeed Jalili",
+        "Donald Trump"
+      ],
+      "isLead": true,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 92,
+        "decisionValue": 55,
+        "novelty": 78,
+        "sourceQuality": 80,
+        "contrast": 60
+      },
+      "claims": [
+        {
+          "text": "Saeed Jalili, hans hustru og søn blev dræbt i nye amerikansk-israelske angreb",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "En bunker knyttet til øverste leder Mojtaba Khamenei blev angrebet i Mashhad; hans status er uoplyst",
+          "sourceUrls": [
+            "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "US-Israel strikes target Iran's supreme leader and other officials",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+          "publishedAt": "2027-01-02T03:52:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/01-813d271d.jpg",
+        "credit": "Foto: EPA via Al Jazeera",
+        "alt": "Iransk kvinde holder plakat med Irans øverste leder, ayatollah Mojtaba Khamenei, under protest i Teheran efter angrebene",
+        "sourceUrl": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+        "origin": "article",
+        "fingerprint": "a38999a34bc7ceec2389b1274bc7ce8e21a924aa89c78f8e292c202f89c3cf8f6c246a650c5bc78d64666b441c9bc30e",
+        "lookedAt": "a38999a34bc7ceec2389b1274bc7ce8e21a924aa89c78f8e292c202f89c3cf8f6c246a650c5bc78d64666b441c9bc30e",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/epa_6b385a2a8a77-1798855210.jpg?resize=1920%2C1440",
+        "focus": {
+          "x": 0.61,
+          "y": 0.62
+        },
+        "width": 1600,
+        "height": 1200,
+        "face": 0.23,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/01-813d271d-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/01-813d271d-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-techskat-01",
+      "eventKey": "denmark-tech-tax-datacenter-law-frederiksen-2027-01",
+      "materialFacts": [
+        "Frederiksen varslede tech-skat og strammere datacenterlovgivning i nytårstalen",
+        "Mere end hver fjerde pensionskrone finansierer ifølge statsministeren techselskaber i Silicon Valley",
+        "DI's direktør kalder en tech-skat en dårlig idé"
+      ],
+      "section": "Danmark",
+      "headline": "Statsminister Mette Frederiksens nytårstale 1. januar 2027",
+      "primarySourceUrl": "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/",
+      "subheadline": "Frederiksen varslede en tech-skat og strammere regler for datacentre.",
+      "body": [
+        "I nytårstalen sagde Mette Frederiksen, at Danmark vil indføre en tech-skat og stramme lovgivningen for datacentre, fordi landet ikke skal være \"hele verdens serverhal\". Hun pegede på, at mere end hver fjerde danske pensionskrone finansierer techselskaber i Silicon Valley, og kaldte det uholdbart."
+      ],
+      "whyItMatters": "Skatten skal give omkring 1 mia. kr. årligt fra 2029, oven på en plan for datacentre der allerede er forsinket.",
+      "counterpoint": "DI-direktør Lars Sandahl Sørensen kalder tech-skatten en dårlig idé, der rammer bredere end de store platforme.",
+      "topics": [
+        "danmark",
+        "industripolitik",
+        "teknologi"
+      ],
+      "entities": [
+        "Mette Frederiksen",
+        "Danmark",
+        "Dansk Industri",
+        "Lars Sandahl Sørensen"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 62,
+        "decisionValue": 58,
+        "novelty": 55,
+        "sourceQuality": 85,
+        "contrast": 55
+      },
+      "claims": [
+        {
+          "text": "Frederiksen varslede tech-skat og strammere datacenterlovgivning i nytårstalen",
+          "sourceUrls": [
+            "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "DI's direktør Lars Sandahl Sørensen kalder en tech-skat en dårlig idé",
+          "sourceUrls": [
+            "https://www.limfjordupdate.dk/mette-frederiksen-varsler-tech-skat-og-mobilforbud-og-vil-styrke-velfaerden/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Statsminister Mette Frederiksens nytårstale 1. januar 2027",
+          "publisher": "Statsministeriet",
+          "url": "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/",
+          "publishedAt": "2027-01-01T18:30:00Z",
+          "kind": "primary"
+        },
+        {
+          "title": "Mette Frederiksen varsler tech-skat og mobilforbud",
+          "publisher": "Limfjord Update",
+          "url": "https://www.limfjordupdate.dk/mette-frederiksen-varsler-tech-skat-og-mobilforbud-og-vil-styrke-velfaerden/",
+          "publishedAt": "2027-01-01T20:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/02-f1040ef4.jpg",
+        "credit": "Kilde: Statsministeriet",
+        "alt": "Statsminister Mette Frederiksen under sin nytårstale 1. januar 2027",
+        "sourceUrl": "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/",
+        "origin": "article",
+        "fingerprint": "6e4e4633331353434ece872333335253cece232933339292cf4fa3293131b393c5476969293131b187836d6d69793939",
+        "lookedAt": "6e4e4633331353434ece872333335253cece232933339292cf4fa3293131b393c5476969293131b187836d6d69793939",
+        "originalUrl": "https://stm.dk/media/5l5dwtkz/nytaarstale-2027.jpg?width=1200&height=630&v=1dd9a1709799070",
+        "focus": {
+          "x": 0.5,
+          "y": 0
+        },
+        "width": 945,
+        "height": 630,
+        "face": 0.32,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/02-f1040ef4-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/02-f1040ef4-945.webp",
+            "width": 945
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-raiseact-01",
+      "eventKey": "ny-raise-act-ai-incident-reporting-2027-01",
+      "materialFacts": [
+        "RAISE Act trådte i kraft 1. januar og dækker seks store AI-laboratorier",
+        "Kritiske hændelser skal meldes inden for 72 timer, akut fare inden for 24 timer",
+        "Gentagne brud kan koste op til 3 mio. dollar i bøde"
+      ],
+      "section": "Teknologi",
+      "headline": "New York's RAISE Act Takes Effect, Imposing 72-Hour AI Incident Reporting",
+      "primarySourceUrl": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "subheadline": "AI-laboratorier skal nu melde sikkerhedshændelser til New York inden for 72 timer.",
+      "body": [
+        "New Yorks delstatslov RAISE Act trådte i kraft 1. januar og pålægger AI-selskaber, heriblandt OpenAI, Anthropic, Google og Meta, at offentliggøre sikkerhedsplaner, registrere sig og melde kritiske hændelser inden for 72 timer. Ved akut livsfare skal myndighederne underrettes inden for 24 timer."
+      ],
+      "whyItMatters": "Loven er strengere end Californiens regel med 15 dage, og koster op til 3 mio. dollar i bøde.",
+      "analysis": "Det er første gang en delstat selv kræver så hurtig indberetning, uden at vente på en føderal lov.",
+      "topics": [
+        "ai",
+        "ai-safety",
+        "usa"
+      ],
+      "entities": [
+        "New York",
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "Meta"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 58,
+        "decisionValue": 62,
+        "novelty": 60,
+        "sourceQuality": 75,
+        "contrast": 40
+      },
+      "claims": [
+        {
+          "text": "RAISE Act trådte i kraft 1. januar 2027 med krav om indberetning af sikkerhedshændelser inden for 72 timer",
+          "sourceUrls": [
+            "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "New York's RAISE Act Takes Effect, Imposing 72-Hour AI Incident Reporting",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "publishedAt": "2027-01-01T12:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/03-9af36d79.jpg",
+        "credit": "Foto: Michael M. Santiago / Getty Images",
+        "alt": "Arkivfoto: New Yorks guvernør Kathy Hochul, hvis delstat har indført RAISE Act om AI-sikkerhed",
+        "sourceUrl": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "origin": "article",
+        "fingerprint": "1c4e5adbda581c0e2e4edbdbdbd91c2c66db5bdb99991c1ddbdb5b991998183d999999191c9c981d9898991898989c15",
+        "lookedAt": "1c4e5adbda581c0e2e4edbdbdbd91c2c66db5bdb99991c1ddbdb5b991998183d999999191c9c981d9898991898989c15",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+        "focus": {
+          "x": 0.5,
+          "y": 0
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.24,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/03-9af36d79-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/03-9af36d79-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-japandef-01",
+      "eventKey": "japan-record-defense-budget-fy2027-2026-12",
+      "materialFacts": [
+        "Japans forsvarsbudget for 2027 er på 13,39 billioner yen, op 48,2 procent",
+        "Det er trettende år i træk med budgetrekord og første gang over 10 billioner yen",
+        "Budgettet er første år i et femårigt program på 66,3 billioner yen"
+      ],
+      "section": "Forsvar",
+      "headline": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
+      "primarySourceUrl": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
+      "subheadline": "Japans forsvarsbudget stiger 48 procent og passerer for første gang 10 billioner yen.",
+      "body": [
+        "Japans regering godkendte 25. december et forsvarsbudget på 13,39 billioner yen, omkring 570 mia. kr., for 2027 – en stigning på 48,2 procent. Det er trettende år i træk med en budgetrekord og første år i et femårigt program på i alt 66,3 billioner yen. Pengene går blandt andet til droner og AI-baseret krigsførelse."
+      ],
+      "whyItMatters": "Budgettet skal nu godkendes af parlamentet, hvor regeringskoalitionen har flertal, så godkendelsen ventes at være en formalitet.",
+      "topics": [
+        "forsvar",
+        "asien"
+      ],
+      "entities": [
+        "Japan",
+        "Sanae Takaichi"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 55,
+        "decisionValue": 45,
+        "novelty": 50,
+        "sourceQuality": 70,
+        "contrast": 30
+      },
+      "claims": [
+        {
+          "text": "Japans regering godkendte et forsvarsbudget på 13,39 billioner yen for 2027, op 48,2 procent",
+          "sourceUrls": [
+            "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Japanese Cabinet Approves Record $82 Billion Defense Budget Proposal",
+          "publisher": "USNI News",
+          "url": "https://news.usni.org/2026/12/29/japanese-cabinet-approves-record-82-billion-defense-budget-proposal",
+          "publishedAt": "2026-12-29T12:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/04-4c6fd9b9.jpg",
+        "credit": "Foto: Cabinet Secretariat, Japan",
+        "alt": "Japans premierminister Sanae Takaichi, hvis regering har godkendt et rekordstort forsvarsbudget",
+        "sourceUrl": "https://realtruth.media/japan-cabinet-approves-record-828b-defense-budget/",
+        "origin": "coverage",
+        "fingerprint": "dbd2d2c3c3cb07e2d9d2d3c3c3cb9760a39393c3c3c923e0a3a3a3a3838925a22b29292101896423292921200909a4e5",
+        "lookedAt": "dbd2d2c3c3cb07e2d9d2d3c3c3cb9760a39393c3c3c923e0a3a3a3a3838925a22b29292101896423292921200909a4e5",
+        "originalUrl": "https://newssite-bucket.s3.amazonaws.com/images/IMG_6588.6eab029a.fill-800x500.jpg",
+        "focus": {
+          "x": 0.71,
+          "y": 0.09
+        },
+        "width": 750,
+        "height": 500,
+        "face": 0.23,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/04-4c6fd9b9-750.webp",
+            "width": 750
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-castorm-01",
+      "eventKey": "california-newyear-storm-flooding-2027-01",
+      "materialFacts": [
+        "Over 400 ejendomme evakueret i LA-området, heriblandt 227 tæt på Palisades' brandzone",
+        "Mindst 34 vandredninger i Los Angeles County på 36 timer",
+        "Rose Parade og Rose Bowl udsat til lørdag"
+      ],
+      "section": "Klima",
+      "headline": "Life-threatening flooding rain spreading across Southern California",
+      "primarySourceUrl": "https://www.foxla.com/live-blog/news/la-rain-new-years-day-2027",
+      "subheadline": "En kraftig nytårsstorm tvang hundredvis til at evakuere og udsatte Rose Parade i Californien.",
+      "body": [
+        "En vinterstorm ramte det sydlige Californien nytårsdag med skybrud, tornadoer og sne i bjergene. Mere end 400 ejendomme i Los Angeles-området, heriblandt 227 tæt på Palisades' brandzone, fik påbud om evakuering. Redningsfolk gennemførte mindst 34 vandredninger i Los Angeles County på 36 timer, og både Rose Parade og Rose Bowl blev udsat til lørdag."
+      ],
+      "whyItMatters": "Vejrtjenesten satte Los Angeles i højeste risikoklasse for skybrudsoversvømmelse, og flere evakuerede er overlevende fra branden i 2025.",
+      "topics": [
+        "klima",
+        "katastrofe",
+        "usa"
+      ],
+      "entities": [
+        "Californien",
+        "Los Angeles"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 48,
+        "decisionValue": 30,
+        "novelty": 45,
+        "sourceQuality": 65,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Over 400 ejendomme evakueret i LA-området, Rose Parade og Rose Bowl udsat",
+          "sourceUrls": [
+            "https://www.foxla.com/live-blog/news/la-rain-new-years-day-2027"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Life-threatening flooding rain spreading across Southern California",
+          "publisher": "Fox LA",
+          "url": "https://www.foxla.com/live-blog/news/la-rain-new-years-day-2027",
+          "publishedAt": "2027-01-01T12:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/05-407c8128.jpg",
+        "credit": "Foto: Getty Images / FOX 11 Los Angeles",
+        "alt": "Oversvømmet flodleje i Los Angeles, efter kraftig regn skabte livsfarlige oversvømmelser nytårsdag 2027",
+        "sourceUrl": "https://www.foxla.com/live-blog/news/la-rain-new-years-day-2027",
+        "origin": "article",
+        "fingerprint": "5e87ef8f154e48e04787eb0e944a4aca46afef0f324a4a4a4a69ef0f325bcbcb4b6d4f0b339389894cdbcf09b1f18d8c",
+        "lookedAt": "5e87ef8f154e48e04787eb0e944a4aca46afef0f324a4a4a4a69ef0f325bcbcb4b6d4f0b339389894cdbcf09b1f18d8c",
+        "originalUrl": "https://images.foxtv.com/static.foxla.com/www.foxla.com/content/uploads/2026/12/1200/630/gettyimages-2311816743.jpg?ve=1&tl=1",
+        "focus": {
+          "x": 0.42,
+          "y": 0.56
+        },
+        "width": 945,
+        "height": 630,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/05-407c8128-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/05-407c8128-945.webp",
+            "width": 945
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-catariff-01",
+      "eventKey": "trump-canada-auto-tariff-35percent-2026-12",
+      "materialFacts": [
+        "Trump hæver tolden på canadiske biler og bildele fra 25 til 35 procent",
+        "Ordren træder i kraft senest en uge efter offentliggørelse i det føderale register",
+        "Tolden ligger under de 50 procent, Trump tidligere har truet med"
+      ],
+      "section": "Erhverv",
+      "headline": "Trump signs order to hike auto tariffs on Canada to 35%",
+      "primarySourceUrl": "https://www.autonews.com/manufacturing/automakers/anc-trump-raises-canada-tariffs-1231/",
+      "subheadline": "Trump hæver tolden på canadiske biler og bildele fra 25 til 35 procent.",
+      "body": [
+        "Den amerikanske præsident underskrev 31. december en ordre, der hæver tolden på canadiske personbiler og bildele fra 25 til 35 procent. Ordren begrundes med, at Canada ifølge Det Hvide Hus undergraver den amerikanske bilindustris nationale sikkerhed. Tolden træder i kraft senest en uge efter offentliggørelse i det føderale register."
+      ],
+      "whyItMatters": "Det er en optrapning af handelskrigen med Canada, men ligger under de 50 procent, Trump tidligere har truet med i det nye år.",
+      "topics": [
+        "handel",
+        "usa",
+        "oekonomi"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Canada",
+        "USA"
+      ],
+      "isLead": false,
+      "isOutsideProfile": true,
+      "scores": {
+        "importance": 50,
+        "decisionValue": 40,
+        "novelty": 48,
+        "sourceQuality": 68,
+        "contrast": 35
+      },
+      "claims": [
+        {
+          "text": "Trump underskrev ordre om at hæve tolden på canadiske biler og bildele fra 25 til 35 procent",
+          "sourceUrls": [
+            "https://www.autonews.com/manufacturing/automakers/anc-trump-raises-canada-tariffs-1231/"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Trump signs order to hike auto tariffs on Canada to 35%",
+          "publisher": "Automotive News",
+          "url": "https://www.autonews.com/manufacturing/automakers/anc-trump-raises-canada-tariffs-1231/",
+          "publishedAt": "2026-12-31T12:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/06-f156a3ae.jpg",
+        "credit": "Foto: Jonathan Ernst / Reuters",
+        "alt": "USA's præsident Donald Trump og Canadas premierminister Mark Carney, der er uenige om handelspolitik, ved G20-topmødet",
+        "sourceUrl": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+        "origin": "coverage",
+        "fingerprint": "e47637856756c4e4e47235a567d3c6e4647125a4e7d3d2c675752404a693d3c2f5e42604a61393c3a4a6660673531381",
+        "lookedAt": "e47637856756c4e4e47235a567d3c6e4647125a4e7d3d2c675752404a693d3c2f5e42604a61393c3a4a6660673531381",
+        "originalUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg",
+        "focus": {
+          "x": 0.655,
+          "y": 0.09
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.39,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/06-f156a3ae-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/06-f156a3ae-1600.webp",
+            "width": 1600
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-sharonai-01",
+      "eventKey": "sharonai-gpu-contract-export-curbs-2026-12",
+      "materialFacts": [
+        "Sharon AI indgik en GPU-kontrakt på 920 mio. dollar for 10,6 MW over 4,75 år",
+        "Stramme eksportregler tvang selskabet til at opsige aftaler for over 2,5 mia. dollar",
+        "Sharon AI har samtidig hentet 330 mio. dollar i ny finansiering"
+      ],
+      "section": "Erhverv",
+      "headline": "Sharon AI lands US$920 million GPU deal after US export curbs",
+      "primarySourceUrl": "https://www.digitimes.com/news/a20261231VL230/gpu-capacity-stark.html",
+      "subheadline": "Sharon AI måtte omlægge GPU-aftaler for over 2,5 mia. dollar efter skærpede eksportregler.",
+      "body": [
+        "Cloud-selskabet Sharon AI har indgået en ny GPU-kontrakt på 920 mio. dollar, der dækker 10,6 megawatt regnekraft over 4,75 år, efter at stramme amerikanske eksportregler tvang selskabet til at opsige tidligere aftaler for mere end 2,5 mia. dollar. Kunden skal forudbetale 25 procent af kontraktens værdi. Sharon AI har samtidig hentet 330 mio. dollar i ny finansiering."
+      ],
+      "whyItMatters": "Sagen viser, hvor hurtigt amerikanske eksportregler for AI-chips kan vælte om på aftaler, der allerede er underskrevet.",
+      "topics": [
+        "ai",
+        "industripolitik"
+      ],
+      "entities": [
+        "Sharon AI"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 35,
+        "decisionValue": 45,
+        "novelty": 42,
+        "sourceQuality": 70,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Sharon AI indgik en GPU-kontrakt på 920 mio. dollar for 10,6 MW kapacitet over 4,75 år",
+          "sourceUrls": [
+            "https://www.sec.gov/Archives/edgar/data/0002068385/000149315226058705/ex99-1.htm"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sharon AI lands US$920 million GPU deal after US export curbs",
+          "publisher": "DigiTimes",
+          "url": "https://www.digitimes.com/news/a20261231VL230/gpu-capacity-stark.html",
+          "publishedAt": "2026-12-31T12:00:00Z",
+          "kind": "reporting"
+        },
+        {
+          "title": "SharonAI Holdings Inc. - Form 8-K - FY2026",
+          "publisher": "U.S. Securities and Exchange Commission",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002068385/000149315226058705/ex99-1.htm",
+          "publishedAt": "2026-12-31T12:00:00Z",
+          "kind": "primary"
+        }
+      ],
+      "imageRejected": [
+        {
+          "url": "https://img.digitimes.com/newsshow/20261231vl230_files/2_b.jpg",
+          "fingerprint": "969e8e868e0fcf8e969e0fa60f1f4f8e961f1f27071f4d0f168d2727070f8f9f161e2726270f1f9e1e1f67672717271f",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "id": "story-anthropicsec-01",
+      "eventKey": "anthropic-security-priority-2027-cyberattack-2026-12",
+      "materialFacts": [
+        "Anthropic blokerede forsøg på indbrud i selskabets systemer",
+        "Ingen kildekode, modelvægte eller kunde-/medarbejderdata blev ramt",
+        "Optræning af næste topmodel er udskudt til januar for at styrke sikkerheden"
+      ],
+      "section": "Teknologi",
+      "headline": "After Spyware Debacle, Anthropic Makes Security Top Priority For 2027",
+      "primarySourceUrl": "https://finance.yahoo.com/technology/ai/articles/spyware-debacle-anthropic-makes-security-043619190.html",
+      "subheadline": "Anthropic stoppede hackingforsøg og udskyder optræningen af sin næste model.",
+      "body": [
+        "Anthropic oplyser at have blokeret forsøg på at bryde ind i selskabets systemer omkring samme tid, som Google afslørede tyveri af kode fra to Gemini-modeller. Ingen kildekode, modelvægte eller kunde- og medarbejderdata blev ifølge selskabet ramt. Topchef Dario Amodei gør nu sikkerhed til årets vigtigste prioritet og har udskudt optræningen af den næste topmodel til januar."
+      ],
+      "whyItMatters": "Amodei støtter lovgivning, der binder adgang til regnekraft til sikkerhedsmilepæle, selv om det kan bremse udviklingen.",
+      "topics": [
+        "ai",
+        "ai-safety"
+      ],
+      "entities": [
+        "Anthropic",
+        "Dario Amodei",
+        "Google"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 40,
+        "decisionValue": 50,
+        "novelty": 45,
+        "sourceQuality": 62,
+        "contrast": 25
+      },
+      "claims": [
+        {
+          "text": "Anthropic blokerede hackingforsøg og gør sikkerhed til topprioritet i 2027",
+          "sourceUrls": [
+            "https://finance.yahoo.com/technology/ai/articles/spyware-debacle-anthropic-makes-security-043619190.html"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "After Spyware Debacle, Anthropic Makes Security Top Priority For 2027",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/spyware-debacle-anthropic-makes-security-043619190.html",
+          "publishedAt": "2026-12-31T12:00:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/08-5bf0240b.jpg",
+        "credit": "Kilde: The Next Web",
+        "alt": "Anthropic-direktør Dario Amodei taler ved World Economic Forum i Davos i januar 2026",
+        "sourceUrl": "https://theoutpost.ai/news-story/anthropic-s-ceo-says-security-comes-first-in-2027-even-if-it-slows-ai-models-39073/",
+        "origin": "coverage",
+        "fingerprint": "79f3d3039393c3497991c303b9919381e909810939319185092981493931319549394148703430b28c30405cb4647072",
+        "lookedAt": "79f3d3039393c3497991c303b9919381e909810939319185092981493931319549394148703430b28c30405cb4647072",
+        "originalUrl": "https://cdn.theoutpost.ai/files/article_577187_dario_amodei_anthropic_wef_davos_2026_the_day_afte_1798762209256_3060941bff.jpg",
+        "focus": {
+          "x": 0.975,
+          "y": 0.445
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0.28,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/08-5bf0240b-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/08-5bf0240b-1012.webp",
+            "width": 1012
+          }
+        ]
+      }
+    },
+    {
+      "id": "story-ukrainetruce-01",
+      "eventKey": "ukraine-russia-newyear-truce-ends-2027-01",
+      "materialFacts": [
+        "48-timers nytårsvåbenhvile udløb klokken 23.01 lokal tid",
+        "Ukraine siger seks civile, heriblandt et barn, blev dræbt trods våbenhvilen",
+        "Ny våbenhvile og fangeudveksling er planlagt 6.-8. januar"
+      ],
+      "section": "Verden",
+      "headline": "New Year truce between Ukraine and Russia comes to an end",
+      "primarySourceUrl": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/",
+      "subheadline": "Nytårsvåbenhvilen udløb med seks dræbte civile trods aftalen, siger Ukraine.",
+      "body": [
+        "Den amerikansk mæglede nytårsvåbenhvile mellem Rusland og Ukraine udløb klokken 23.01 lokal tid efter to døgn. Ukraine siger, at russiske brud på våbenhvilen dræbte seks civile, heriblandt et barn, og sårede 15. Ukraine registrerede 5.726 formodede russiske brud, mens Rusland hævder 4.007 ukrainske brud på aftalen."
+      ],
+      "whyItMatters": "En ny amerikansk mæglet våbenhvile er aftalt 6.-8. januar til ortodoks jul, og en fangeudveksling af 500 mod 500 er planlagt omkring 7. januar.",
+      "topics": [
+        "geopolitik",
+        "krig",
+        "europa"
+      ],
+      "entities": [
+        "Ukraine",
+        "Rusland"
+      ],
+      "isLead": false,
+      "isOutsideProfile": false,
+      "scores": {
+        "importance": 60,
+        "decisionValue": 35,
+        "novelty": 40,
+        "sourceQuality": 65,
+        "contrast": 20
+      },
+      "claims": [
+        {
+          "text": "Nytårsvåbenhvilen udløb; Ukraine siger seks civile dræbt trods våbenhvilen",
+          "sourceUrls": [
+            "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "sources": [
+        {
+          "title": "New Year truce between Ukraine and Russia comes to an end",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/",
+          "publishedAt": "2027-01-02T00:05:00Z",
+          "kind": "reporting"
+        }
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/09-4e80f789.jpg",
+        "credit": "Foto: RTÉ",
+        "alt": "Ødelagte bygninger i Kyiv, hvor krigen fortsætter efter nytårsvåbenhvilen mellem Ukraine og Rusland",
+        "sourceUrl": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/",
+        "origin": "article",
+        "fingerprint": "c1a76485c9cc43c1c566e48488dccad127e684848a94dec0836606048a8c96db474616542bac969be78632960d2c2633",
+        "lookedAt": "c1a76485c9cc43c1c566e48488dccad127e684848a94dec0836606048a8c96db474616542bac969be78632960d2c2633",
+        "originalUrl": "https://www.rte.ie/images/002596bb-1600.jpg",
+        "focus": {
+          "x": 0.62,
+          "y": 0.44
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/09-4e80f789-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/09-4e80f789-1350.webp",
+            "width": 1350
+          }
+        ]
+      }
+    }
+  ],
+  "signals": [
+    {
+      "text": "Cuba says 'responsible dialogue' possible after Trump strikes",
+      "headline": "Cuba says 'responsible dialogue' possible after Trump strikes",
+      "url": "https://www.yahoo.com/news/politics/articles/cuba-says-responsible-dialogue-possible-152901906.html",
+      "publisher": "Yahoo News / AP",
+      "section": "Verden",
+      "publishedAt": "2026-12-31T15:29:00Z",
+      "line": "Cubas vicudenrigsminister siger, der er kommunikation men ingen forhandling med USA efter angreb på et skibsværft i Havana.",
+      "entities": [
+        "Cuba",
+        "Carlos Fernández de Cossío",
+        "Donald Trump"
+      ],
+      "topics": [
+        "geopolitik",
+        "usa"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s01-05f9782e.jpg",
+        "credit": "Foto: AP",
+        "alt": "Cubansk militaerkoeretoej og soldater ved Havanas Jose Marti-monument, dage efter de amerikanske angreb mod et skibsvaerft i byen",
+        "sourceUrl": "https://www.pbs.org/newshour/nation/cuba-signals-potential-for-dialogue-after-u-s-strikes-as-havana-sees-increased-military-presence",
+        "origin": "coverage",
+        "fingerprint": "6b6b5d73969272b0698bcd630a92707949abdc610b975079692eeaed8bbf13792b2aaaec892b31d06b2baae6a9293530",
+        "lookedAt": "6b6b5d73969272b0698bcd630a92707949abdc610b975079692eeaed8bbf13792b2aaaec892b31d06b2baae6a9293530",
+        "originalUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/AP26365699949549-1200x800.jpg",
+        "focus": {
+          "x": 0.23,
+          "y": 0.87
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s01-05f9782e-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s01-05f9782e-1200.webp",
+            "width": 1200
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://s.yimg.com/lo/mysterio/api/9e801581323376c7f3898dd45795758b10b32b84826a66aef345066c89bcf45f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hill_articles_341%2Fa7108d24101b0c0ba1f75b5bf653a314.jpg_up.jpg",
+          "fingerprint": "b1e1f9e6ac32179fe1616cc70c7a131f62606cc6457b3b1762644ec344507b13e06ccacb44d2f919eace8b8b86b2d8b8",
+          "reason": "wrong-person"
+        }
+      ]
+    },
+    {
+      "text": "Taiwan Air Force F-16s collide and catch fire at Tucson International Airport",
+      "headline": "Taiwan Air Force F-16s collide and catch fire at Tucson International Airport",
+      "url": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force",
+      "publisher": "Fox News",
+      "section": "Forsvar",
+      "publishedAt": "2026-12-29T18:00:00Z",
+      "line": "En flyveleder bad det ene F-16 standse på rullebanen, hvorefter et andet kørte bagi; begge piloter undersluppet uskadt.",
+      "entities": [
+        "Taiwan",
+        "Tucson International Airport"
+      ],
+      "topics": [
+        "forsvar",
+        "usa"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s02-f29840a9.jpg",
+        "credit": "Kilde: Fox News",
+        "alt": "Taiwan Air Force F-16s collide and catch fire at Tucson International Airport",
+        "sourceUrl": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force",
+        "origin": "article",
+        "fingerprint": "786c67969c3ac601ace6469e3e3b8754aca6d62e3e3b1f96e696c22e3e7b59879693cb2f36f959873313c96f77fc49d8",
+        "lookedAt": "786c67969c3ac601ace6469e3e3b8754aca6d62e3e3b1f96e696c22e3e7b59879693cb2f36f959873313c96f77fc49d8",
+        "originalUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/f16s-taiwan-arizona-crash-fire.jpg",
+        "focus": {
+          "x": 0.49,
+          "y": 0.5
+        },
+        "width": 1080,
+        "height": 720,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s02-f29840a9-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s02-f29840a9-1080.webp",
+            "width": 1080
+          }
+        ]
+      }
+    },
+    {
+      "text": "OpenAI's compute bill could top $90B in 2027 and add IPO pressure",
+      "headline": "OpenAI's compute bill could top $90B in 2027 and add IPO pressure",
+      "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
+      "publisher": "The Next Web",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-28T10:00:00Z",
+      "line": "Regnekraftregningen ventes at æde 86 procent af OpenAIs omsætning i 2027, hvilket presser selskabet mod en børsnotering i første halvår.",
+      "entities": [
+        "OpenAI",
+        "Greg Brockman"
+      ],
+      "topics": [
+        "ai",
+        "oekonomi"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s03-9efd69fb.jpg",
+        "credit": "Kilde: The Next Web",
+        "alt": "OpenAI's compute bill could top $90B in 2027 and add IPO pressure",
+        "sourceUrl": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
+        "origin": "article",
+        "fingerprint": "664298991213a8bc63d29818113129a85398181a1435292893b8383814342c68103a383c3435346c58383c3cb4b5344c",
+        "lookedAt": "664298991213a8bc63d29818113129a85398181a1435292893b8383814342c68103a383c3435346c58383c3cb4b5344c",
+        "originalUrl": "https://media.thenextweb.com/2026/12/sarah-friar-openai-cfo-davos-panel-wef-2026.jpg",
+        "focus": {
+          "x": 0.455,
+          "y": 0.47
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0.58,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s03-9efd69fb-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s03-9efd69fb-1012.webp",
+            "width": 1012
+          }
+        ]
+      }
+    },
+    {
+      "text": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+      "headline": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+      "url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+      "publisher": "The Quantum Insider",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-18T09:00:00Z",
+      "line": "Et genbrugt 27-qubit IBM-chip skal i januar køre med tredjeparts styreelektronik fra Quantum Machines i et åbent testanlæg i Albuquerque.",
+      "entities": [
+        "IBM",
+        "Quantum Machines",
+        "Elevate Quantum",
+        "Albuquerque"
+      ],
+      "topics": [
+        "quantum",
+        "teknologi"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s04-62611c2e.jpg",
+        "credit": "Kilde: IBM Newsroom",
+        "alt": "Indvielse af en IBM Quantum System Two i Illinois i november 2026; IBM leverer samme slags kvanteteknologi til testbaenken i New Mexico",
+        "sourceUrl": "https://newsroom.ibm.com/2026-11-06-ibm-unveils-its-most-advanced-quantum-computer-in-chicago-marking-a-milestone-for-illinoiss-quantum-future",
+        "origin": "coverage",
+        "fingerprint": "c2961bc941cc1d15c2175b4cc84e4c153633dd4cca844cb432319dddcaa4c6963279949cc92585d47a0c160cda544595",
+        "lookedAt": "c2961bc941cc1d15c2175b4cc84e4c153633dd4cca844cb432319dddcaa4c6963279949cc92585d47a0c160cda544595",
+        "originalUrl": "https://newsroom.ibm.com/image/File.jpg",
+        "focus": {
+          "x": 0.53,
+          "y": 0.385
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0.08,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s04-62611c2e-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s04-62611c2e-1600.webp",
+            "width": 1600
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-18_19-26.png",
+          "fingerprint": "dcb8d8996ae80001b874901a6aea0000f85890124ae80000f84ab193cacc1000708a5632cbc8100014595432ab883680",
+          "reason": "logo-or-card"
+        }
+      ]
+    },
+    {
+      "text": "Novo Nordisk wins FDA approval for weight loss injection Glemway",
+      "headline": "Novo Nordisk wins FDA approval for weight loss injection Glemway",
+      "url": "https://qz.com/novo-nordisk-fda-approval-glemway-weight-loss-injection-121826",
+      "publisher": "Quartz",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "line": "Glemway viste 22,7 procent gennemsnitligt vægttab i studiet REDEFINE 1 og lanceres i USA i januar.",
+      "entities": [
+        "Novo Nordisk"
+      ],
+      "topics": [
+        "biotek",
+        "danmark"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s05-932647c1.jpg",
+        "credit": "Kilde: Novo Nordisk",
+        "alt": "Glemway, Novo Nordisks nye ugentlige vaegttabsinjektion, som FDA netop har godkendt",
+        "sourceUrl": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+        "origin": "coverage",
+        "fingerprint": "0044004f5f180000008110cfdf181000005018cfcd3c000808201acdcd1c000808801dadac5d00080c005dada55c0000",
+        "lookedAt": "0044004f5f180000008110cfdf181000005018cfcd3c000808201acdcd1c000808801dadac5d00080c005dada55c0000",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108573912-1797547292121-Glemway.jpg?v=1797548907&w=1200&h=675",
+        "focus": {
+          "x": 0.8,
+          "y": 0.5
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s05-932647c1-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s05-932647c1-1012.webp",
+            "width": 1012
+          }
+        ]
+      }
+    },
+    {
+      "text": "The S&P 500 Ends a Winning Year With a Losing Streak Not Seen Since 2011",
+      "headline": "The S&P 500 Ends a Winning Year With a Losing Streak Not Seen Since 2011",
+      "url": "https://pro.thestreet.com/market-commentary/the-sp-500-ends-a-winning-year-with-a-losing-streak-not-seen-since-2011",
+      "publisher": "TheStreet",
+      "section": "Erhverv",
+      "publishedAt": "2026-12-31T21:00:00Z",
+      "line": "Den amerikanske 10-årige rente steg til 5,20 procent, det højeste årsskifte-niveau siden 1999.",
+      "entities": [
+        "S&P 500"
+      ],
+      "topics": [
+        "oekonomi",
+        "usa"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s06-f03e5d3a.jpg",
+        "credit": "Foto: Getty Images",
+        "alt": "Boersmaeglere paa gulvet i New York Stock Exchange i slutningen af december 2026, da S&P 500 afsluttede aaret med en taberstime",
+        "sourceUrl": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+        "origin": "coverage",
+        "fingerprint": "315118341c3139f4701958745c3039b5d0987a7e5c30353590987afa5cb8347438b8e9badcb8347438f9e93b5e1c7474",
+        "lookedAt": "315118341c3139f4701958745c3039b5d0987a7e5c30353590987afa5cb8347438b8e9badcb8347438f9e93b5e1c7474",
+        "originalUrl": "https://image.cnbcfm.com/api/v1/image/108579600-1798742035948-108579600-1798731206148-gettyimages-2312405779-anotherday54819199_u5szugux.jpeg?v=1798742055&w=1200&h=675",
+        "focus": {
+          "x": 0.715,
+          "y": 0
+        },
+        "width": 1012,
+        "height": 675,
+        "face": 0.33,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s06-f03e5d3a-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s06-f03e5d3a-1012.webp",
+            "width": 1012
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://wp.thestreetpro.com/wp-content/uploads/2026/07/7-17-26-selloff-shutterstock_1888251439.jpg",
+          "fingerprint": "0e246c6c6c0c0c2c0f644e4d6c544c3c06464e4c4c564c1c4646c6cdcc4e968ed757c58dcdc733859396869c9c963b36",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "text": "River AI's Team of Four Takes On China's Open Models",
+      "headline": "River AI's Team of Four Takes On China's Open Models",
+      "url": "https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/",
+      "publisher": "IMPLICATOR.ai",
+      "section": "Teknologi",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "line": "Fire personer byggede den åbne 2,66 billioner-parameter-model River-1-Base på 60 dage for cirka 7,5 mio. dollar i regnekraft.",
+      "entities": [
+        "River AI",
+        "Igor Babuschkin"
+      ],
+      "topics": [
+        "ai"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s07-bcdd5b19.jpg",
+        "credit": "Kilde: River AI",
+        "alt": "Igor Babuschkin, medstifter og topchef for River AI",
+        "sourceUrl": "https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/",
+        "origin": "coverage",
+        "fingerprint": "7676ea8a5ac888c4766a4a0a1bd88884f2eb4d1b1bd98820e3cd4d3d19999c20cd8d8dad399d9c088c8424242cbc9e9d",
+        "lookedAt": "7676ea8a5ac888c4766a4a0a1bd88884f2eb4d1b1bd98820e3cd4d3d19999c20cd8d8dad399d9c088c8424242cbc9e9d",
+        "originalUrl": "https://techcrunch.com/wp-content/uploads/2026/08/River-AI-Igor-Babuschkin.jpeg",
+        "focus": {
+          "x": 0.455,
+          "y": 0.445
+        },
+        "width": 1080,
+        "height": 720,
+        "face": 0.56,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s07-bcdd5b19-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s07-bcdd5b19-1080.webp",
+            "width": 1080
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://www.implicator.ai/content/images/2026/12/20261231-120944-river_four_rowers.webp",
+          "fingerprint": "6cccc6e186da36e6ccd662c186db32b68e96638027c912369693e190278d9b621351e411434c99e111a4cc11514e3939",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "text": "Why the world's best coffee could taste worse in the future",
+      "headline": "Why the world's best coffee could taste worse in the future",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+      "publisher": "ScienceDaily",
+      "section": "Klima",
+      "publishedAt": "2027-01-01T09:00:00Z",
+      "line": "En stigning på 1 grad i nattetemperaturen sænker kaffens smagsscore med 0,25 point, viser ny forskning.",
+      "entities": [
+        "Frontiers in Plant Science"
+      ],
+      "topics": [
+        "klima",
+        "videnskab"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s08-79c21009.jpg",
+        "credit": "Kilde: Frontiers",
+        "alt": "Arbejdere plukker kaffekirsebaer paa en arabica-farm i regionen Antigua i Guatemala, det slags gaard studiet undersoeger",
+        "sourceUrl": "https://www.frontiersin.org/news/2026/12/02/frontiers-plant-science-climate-change-coffee-cheaper",
+        "origin": "source",
+        "fingerprint": "d8ce64e3a3a3c6a2cbe6e4f3a3a3c3ebcbe6e0f1216183c38ae6e0f14141a183abe2c0b150d0a8a1e5e2e0249590a848",
+        "lookedAt": "d8ce64e3a3a3c6a2cbe6e4f3a3a3c3ebcbe6e0f1216183c38ae6e0f14141a183abe2c0b150d0a8a1e5e2e0249590a848",
+        "originalUrl": "https://images.ctfassets.net/mrbo2ykgx5lt/GO491jA0yY9UtvMk7MSFF/5d9f6ee17e25ceb6eb011c8b04931c2c/frontiers-plant-science-climate-change-sensory-quality-coffee-worsening.png?&w=1200&h=630&fm=jpg&f=center",
+        "focus": {
+          "x": 0,
+          "y": 0.495
+        },
+        "width": 945,
+        "height": 630,
+        "face": 0.13,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s08-79c21009-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s08-79c21009-945.webp",
+            "width": 945
+          }
+        ]
+      },
+      "imageRejected": [
+        {
+          "url": "https://www.sciencedaily.com/images/1920/woman-drinking-bad-tasting-coffee.webp",
+          "fingerprint": "cfcfcfd9f9f8ed6fcfcfc7d9bcf8e4cdcfcfc7d8bcf8f4e4ce87cb98bcfcf8e487879bba3c3cfcf4878799396e3efcfc",
+          "reason": "stock-or-ai"
+        }
+      ]
+    },
+    {
+      "text": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "headline": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+      "publisher": "Defense News",
+      "section": "Forsvar",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "line": "Dronerne skal kunne røntgenscanne en mistænkt atombombe på fem kilometers afstand, noget intet system i dag kan.",
+      "entities": [
+        "Pentagon",
+        "Defense Threat Reduction Agency"
+      ],
+      "topics": [
+        "forsvar",
+        "usa"
+      ],
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s09-3aa1cd01.jpg",
+        "credit": "Kilde: DroneXL",
+        "alt": "Amerikansk ammunitionsrydder tilslutter en baerbar roentgenkilde, den slags teknologi Pentagon nu vil saette paa droner",
+        "sourceUrl": "https://dronexl.co/2026/12/30/pentagon-dtra-x-ray-drones-inspect-nuclear-bombs-sbir/",
+        "origin": "coverage",
+        "fingerprint": "d5cce8f3fb6e5b4bd4e4e8f3fbeedbc994c8f5fbf3ceb9ddd6ecf6f9f5cfad95cca4f6b8b5dfcd6c86f4f37a36d79f6c",
+        "lookedAt": "d5cce8f3fb6e5b4bd4e4e8f3fbeedbc994c8f5fbf3ceb9ddd6ecf6f9f5cfad95cca4f6b8b5dfcd6c86f4f37a36d79f6c",
+        "originalUrl": "https://cdn.dronexl.co/wp-content/uploads/2026/12/air-force-eod-portable-x-ray-source-eglin.webp",
+        "focus": {
+          "x": 0.52,
+          "y": 0.04
+        },
+        "width": 922,
+        "height": 615,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s09-3aa1cd01-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/s09-3aa1cd01-922.webp",
+            "width": 922
+          }
+        ]
+      }
+    }
+  ],
+  "column": {
+    "authoredBy": "ai",
+    "slug": "statens-billige-venturekapital",
+    "title": "Statens billige venturekapital",
+    "thesis": "EIFOs voksende vægt på forsvar og råstoffer er en forsikringspræmie i lavere afkast, ikke et afkastvalg.",
+    "horizon": "Når EIFO offentliggør afkast opdelt på strategiske segmenter",
+    "body": [
+      "Afkastkravet er blandet, ikke delt på segment, så præmien er usynlig til et regnskab skiller de strategiske brancher fra resten."
+    ],
+    "uncertainty": "Jeg tager fejl, hvis EIFOs strategiske segmenter (forsvar, råstoffer, geotermi) leverer samme eller højere afkast end resten af porteføljen, når tallene engang splittes ud.",
+    "topics": [
+      "venturekapital",
+      "industripolitik"
+    ],
+    "claims": [
+      {
+        "text": "EIFOs strategisk vigtige subsegmenter, heriblandt forsvar og kritiske råstoffer, steg næsten 50 procent fra 2024 til 2025, til næsten 7 mia. kr.",
+        "sourceUrls": [
+          "https://eifo.dk/media/pzbdcep5/eifo-aarsrapport-2025.pdf"
+        ],
+        "confidence": "medium"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Årsrapport 2025",
+        "publisher": "EIFO",
+        "url": "https://eifo.dk/media/pzbdcep5/eifo-aarsrapport-2025.pdf",
+        "publishedAt": "2026-12-01T09:00:00Z",
+        "kind": "primary"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "id": "rec-barbaraforever-01",
+      "tier": "featured",
+      "mode": "watch",
+      "kind": "documentary",
+      "status": "upcoming",
+      "title": "Barbara Forever",
+      "creator": "Brydie O'Connor",
+      "provider": "MUBI",
+      "url": "https://mubi.com/films/barbara-forever",
+      "availability": "MUBI-abonnement, global premiere 8. januar 2027",
+      "commitment": "ca. 95 min",
+      "description": "Et arkivdrevet portræt af den banebrydende lesbiske filmskaber Barbara Hammer, bygget på hendes egne optagelser og lydbånd. Vandt Teddy Award for bedste dokumentar i Berlin og redigeringsprisen i Sundance.",
+      "topics": [
+        "kunst",
+        "film"
+      ],
+      "isFeatured": true,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/r01-53280c04.jpg",
+        "credit": "MUBI",
+        "alt": "Plakat for dokumentaren Barbara Forever med arkivbillede af Barbara Hammer",
+        "sourceUrl": "https://mubi.com/films/barbara-forever",
+        "originalUrl": "https://images.mubicdn.net/images/film/461872/cache-1170236-1796658211/image-w1280.jpg",
+        "focus": {
+          "x": 0.5,
+          "y": 0.645
+        },
+        "width": 1200,
+        "height": 675,
+        "face": 0.34,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/r01-53280c04-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/r01-53280c04-1280.webp",
+            "width": 1280
+          }
+        ]
+      }
+    },
+    {
+      "id": "rec-willison-2026llms-01",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "creator": "Simon Willison",
+      "provider": "simonwillison.net",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "note": "Willisons fjerde årlige gennemgang: agenter der kører værktøjer i en løkke blev den egenskab, der for alvor gjorde 2026 til agenternes år.",
+      "topics": [
+        "ai"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-cockburn-bubbletrouble-01",
+      "tier": "short",
+      "mode": "read",
+      "kind": "essay",
+      "status": "new",
+      "title": "Bubble Trouble",
+      "creator": "Andrew Cockburn",
+      "provider": "Harper's Magazine",
+      "url": "https://harpers.org/archive/2027/01/bubble-trouble-andrew-cockburn-ai-economy/",
+      "availability": "Kræver Harper's-abonnement",
+      "note": "Et langt, skeptisk essay om hvorfor AI-investeringsboomets regnestykke ikke går op, fra januarnummeret 2027.",
+      "topics": [
+        "ai",
+        "oekonomi"
+      ],
+      "isFeatured": false,
+      "image": {
+        "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/r03-5aa13a05.jpg",
+        "credit": "Kilde: Harper's Magazine",
+        "alt": "Billede til \"Bubble Trouble\"",
+        "sourceUrl": "https://harpers.org/archive/2027/01/bubble-trouble-andrew-cockburn-ai-economy/",
+        "originalUrl": "https://wp.harpers.org/wp-content/uploads/2027/01/Cut10Transparent.png",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "width": 1200,
+        "height": 800,
+        "face": 0,
+        "variants": [
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/r03-5aa13a05-640.webp",
+            "width": 640
+          },
+          {
+            "url": "https://abustrup.github.io/alexanders-brief/img/2027-01-02/r03-5aa13a05-1200.webp",
+            "width": 1200
+          }
+        ],
+        "kind": "cover"
+      }
+    },
+    {
+      "id": "rec-acquired-lego-01",
+      "tier": "short",
+      "mode": "listen",
+      "kind": "podcast",
+      "status": "available",
+      "title": "LEGO",
+      "creator": "Ben Gilbert og David Rosenthal",
+      "provider": "Acquired",
+      "url": "https://www.acquired.fm/episodes/lego",
+      "commitment": "ca. 4 timer",
+      "note": "Acquireds sæsonfinale gennemgår, hvordan LEGO blev verdens største legetøjsselskab ved at sælge et system frem for et produkt.",
+      "topics": [
+        "forretning",
+        "historie"
+      ],
+      "isFeatured": false
+    },
+    {
+      "id": "rec-opencode-01",
+      "tier": "short",
+      "mode": "try",
+      "kind": "developer tool",
+      "status": "available",
+      "title": "OpenCode",
+      "creator": "Anomaly",
+      "provider": "opencode.ai",
+      "url": "https://opencode.ai/",
+      "commitment": "selvbetjent, gratis og open source (MIT)",
+      "note": "En open source kodeagent, der kobler en AI-model til terminal og repository og virker med over 200 LLM-udbydere.",
+      "topics": [
+        "ai",
+        "udvikling"
+      ],
+      "isFeatured": false
+    }
+  ],
+  "quality": {
+    "sourceCoverage": 78,
+    "freshness": 85,
+    "novelty": 62,
+    "perspectiveBalance": 70,
+    "render": 100
+  }
+}
